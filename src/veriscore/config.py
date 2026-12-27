@@ -33,6 +33,7 @@ class FeatureConfig(_Strict):
     legacy: bool = True
     linguistic: bool = True
     factual: bool = True
+    interactions: Literal["legacy", "guarded"] = "guarded"
     variance_threshold: float = Field(1e-8, ge=0)
     clip_quantiles: tuple[float, float] = (0.005, 0.995)
     collinearity_threshold: float = Field(0.98, gt=0, le=1)

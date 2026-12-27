@@ -18,6 +18,12 @@ where half-up and ties-to-even differ. `scripts/audit_data.py` repeats this chec
 splitting. Track A is stratified by band. Track B also keeps each prompt cluster in a single fold.
 
 ## 3. Method
+**Features.** Three groups are computed per essay without fitting: 22 surface features with 176
+interactions of 11 of them (`legacy.py`), readability, lexical diversity, cohesion and syntax proxies
+(`linguistic.py`), and Task 1 figures checked against the image description (`factual.py`).
+Imputation, clipping and column selection are learned on training folds only (`selection.py`).
+Syllables come from a rule-based counter, so values do not depend on an optional dictionary.
+
 See the module docstrings in `losses.py`, `awp.py`, `factual.py` and `conformal.py`.
 
 ## 4. Results

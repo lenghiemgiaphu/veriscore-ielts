@@ -3,8 +3,8 @@
 Automated Essay Scoring for IELTS Writing Task 1 and Task 2, with rubric-aware ordinal neural
 scorers, factual grounding for Task 1, and conformal band intervals.
 
-**Status:** data ingestion, audit and cross-validation splits work (Phase 1). Models are not
-implemented or trained yet.
+**Status:** data ingestion, audit, cross-validation splits and feature extraction work (Phases 1-2).
+Models are not implemented or trained yet.
 This is a research project, not an official IELTS product.
 
 ```mermaid

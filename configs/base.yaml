@@ -16,6 +16,7 @@ features:
   legacy: true
   linguistic: true
   factual: true
+  interactions: guarded  # legacy: raw products and x/(y+1e-6), as in baseline_v1
   variance_threshold: 1.0e-8
   clip_quantiles: [0.005, 0.995]
   collinearity_threshold: 0.98

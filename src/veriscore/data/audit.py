@@ -15,7 +15,7 @@ import pandas as pd
 from veriscore.calibration.rounding import round_half_up_band
 from veriscore.data.ingest import RUBRIC_COLUMNS, PreparedData, detect_mode, find_duplicates
 from veriscore.data.splits import cluster_prompts
-from veriscore.features.factual import extract_numbers, is_supported
+from veriscore.features.factual import ground
 
 # IELTS asks for at least 150 words in Task 1 and 250 in Task 2.
 MIN_WORDS = {"task1": 150, "task2": 250}
@@ -34,12 +34,11 @@ def numeric_discrepancies(frame: pd.DataFrame, precision_floor: float = 0.5) -> 
     """
     rows = []
     for row in frame[frame["image_description"] != ""].itertuples():
-        reference = extract_numbers(row.image_description)
-        essay = {(m.kind, m.value): m for m in extract_numbers(row.essay)}
-        described = {(m.kind, m.value): m for m in reference}
-        unsupported = [m for m in essay.values() if not is_supported(m, reference)]
-        unused = [m for m in described.values() if not is_supported(m, essay.values())]
-        figures = sum(m.kind != "year" for m in essay.values())
+        result = ground(row.essay, row.image_description)
+        supported = {(m.kind, m.value) for m, ok in result.mentions if ok}
+        essay = {(m.kind, m.value): m for m, _ in result.mentions}
+        unsupported = [m for key, m in essay.items() if key not in supported]
+        figures = sum(kind != "year" for kind, _ in essay)
         wrong = sum(m.kind != "year" for m in unsupported)
         precision = (figures - wrong) / figures if figures else None
         rows.append(
@@ -48,9 +47,11 @@ def numeric_discrepancies(frame: pd.DataFrame, precision_floor: float = 0.5) -> 
                 "figures": figures,
                 "precision": None if precision is None else round(precision, 4),
                 "unsupported": sorted({m.text.strip() for m in unsupported}),
-                "not_mentioned": sorted({m.text.strip() for m in unused}),
+                "not_mentioned": sorted({m.text.strip() for m in result.missing}),
                 "flagged": bool(
-                    reference and figures >= MIN_FIGURES and precision < precision_floor
+                    result.recall is not None
+                    and figures >= MIN_FIGURES
+                    and precision < precision_floor
                 ),
             }
         )

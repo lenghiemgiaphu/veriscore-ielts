@@ -3,6 +3,7 @@ name: baseline_v1
 features:
   linguistic: false
   factual: false
+  interactions: legacy
 neural:
   max_length: 640
   pooling: [attention]
