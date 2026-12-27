@@ -24,24 +24,41 @@ interactions of 11 of them (`legacy.py`), readability, lexical diversity, cohesi
 Imputation, clipping and column selection are learned on training folds only (`selection.py`).
 Syllables come from a rule-based counter, so values do not depend on an optional dictionary.
 
+**Remaining dependency in the stack.** Each learner that scores a fold is fitted without it. Blend
+weights, learned rounding thresholds and conformal quantiles are fitted on rows outside the fold, but
+those rows were scored by models that saw it. The same holds for neural scores used as features. This
+is standard stacking, it can make cross-validated results slightly optimistic, and only an untouched
+test set removes it.
+
 See the module docstrings in `losses.py`, `awp.py`, `factual.py` and `conformal.py`.
 
+**Implementation choices.** These differ from, or add to, the usual recipes:
+- Learned rounding thresholds use exact coordinate descent, because MAE is piecewise constant in them.
+- With fewer than 10 rows outside a fold, blend weights are uniform and rounding is half-up.
+- LightGBM and XGBoost sample 80% of rows and columns, so that different seeds give different models.
+- The number of boosting rounds is chosen on 15% of the training fold, then the model is fitted again
+  on the whole fold.
+- Coverage of labelled essays is measured by cross-conformal prediction, which has no finite-sample
+  guarantee. New essays get CV+ intervals.
+- Interval scales are 0.25 bands plus the spread between models and the width of the quantile learners.
+  The constant keeps rows on which the models agree by chance from widening every interval.
+- On Track B the bootstrap resamples prompt clusters. Wilcoxon treats rows as independent, so prefer
+  the bootstrap interval there.
+
+**Not implemented:** LoRA, weight averaging (EMA), late fusion of numeric features into the neural
+model, and parser- or grammar-checker-based features.
+
 ## 4. Results
-| Model | Track A MAE | Track B MAE | Δ vs baseline_v1 (95% CI) | Wilcoxon p |
-|---|---|---|---|---|
-| TF-IDF + Ridge | TBD (awaiting GPU run) | TBD (awaiting GPU run) | TBD (awaiting GPU run) | TBD (awaiting GPU run) |
-| baseline_v1 | TBD (awaiting GPU run) | TBD (awaiting GPU run) | reference | reference |
-| DeBERTa-v3 multi-task | TBD (awaiting GPU run) | TBD (awaiting GPU run) | TBD (awaiting GPU run) | TBD (awaiting GPU run) |
-| ModernBERT | TBD (awaiting GPU run) | TBD (awaiting GPU run) | TBD (awaiting GPU run) | TBD (awaiting GPU run) |
-| Full stack | TBD (awaiting GPU run) | TBD (awaiting GPU run) | TBD (awaiting GPU run) | TBD (awaiting GPU run) |
+<!-- veriscore:results:start -->
+TBD (awaiting GPU run)
+<!-- veriscore:results:end -->
 
 ## 5. Ablations
-| Removed component | ΔMAE (A) | ΔMAE (B) |
-|---|---|---|
-| Monotonicity penalty | TBD (awaiting GPU run) | TBD (awaiting GPU run) |
-| Rubric coupling | TBD (awaiting GPU run) | TBD (awaiting GPU run) |
-| AWP | TBD (awaiting GPU run) | TBD (awaiting GPU run) |
-| Factual features | TBD (awaiting GPU run) | TBD (awaiting GPU run) |
+One component is changed at a time, on identical rows and folds.
+
+<!-- veriscore:ablations:start -->
+TBD (awaiting GPU run)
+<!-- veriscore:ablations:end -->
 
 ## 6. Error analysis and conclusions
 TBD (awaiting GPU run)

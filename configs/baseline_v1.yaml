@@ -11,6 +11,8 @@ neural:
   multi_sample_dropout: 1
   llrd: 1.0
 losses:
+  sub_score_weight: 0.0
+  huber_weight: 0.0
   monotonicity_weight: 0.0
   coupling_weight: 0.0
 awp:

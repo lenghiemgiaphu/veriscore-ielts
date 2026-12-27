@@ -28,7 +28,7 @@ neural:
   last_n_layers: 4
   multi_sample_dropout: 5
   dropout: 0.2
-  head: cumulative
+  head: cumulative  # independent thresholds; ablations: coral (shared slope), corn
   epochs: 4
   batch_size: 4
   grad_accum_steps: 4
@@ -39,7 +39,12 @@ neural:
   warmup_ratio: 0.1
   max_grad_norm: 1.0
   gradient_checkpointing: true
+  checkpoint_selection: inner_val  # val_fold selects on the scored fold (optimistic OOF)
+  inner_val_fraction: 0.15
+  early_stopping_patience: 2
 losses:
+  sub_score_weight: 0.5  # weight of TR, CC, LR and GRA relative to the overall band
+  huber_weight: 0.1
   monotonicity_weight: 0.1
   coupling_weight: 0.2
   uncertainty_weighting: false
@@ -53,9 +58,12 @@ tabular:
   lgb_meta_seeds: [42, 2024, 777]
   quantiles: [0.05, 0.5, 0.95]
   use_gpu: auto
+  learning_rate: 0.01
+  n_estimators: 2000
+  early_stopping_rounds: 100
 ensemble:
   method: slsqp
-  nested_folds: 5
+  objective: mae  # weights for a fold are always fitted on the other CV folds
   rounding: [half_up, opt_rounder]
 conformal:
   method: cv_plus

@@ -56,7 +56,7 @@ class NeuralConfig(_Strict):
     last_n_layers: int = Field(4, ge=1)
     multi_sample_dropout: int = Field(5, ge=1)
     dropout: float = Field(0.2, ge=0, lt=1)
-    head: Literal["cumulative", "corn"] = "cumulative"
+    head: Literal["cumulative", "coral", "corn"] = "cumulative"
     epochs: int = Field(4, ge=1)
     batch_size: int = Field(4, ge=1)
     grad_accum_steps: int = Field(4, ge=1)
@@ -67,9 +67,16 @@ class NeuralConfig(_Strict):
     warmup_ratio: float = Field(0.1, ge=0, lt=1)
     max_grad_norm: float = Field(1.0, gt=0)
     gradient_checkpointing: bool = True
+    # "inner_val" selects the epoch on rows held out of the training fold, so the scored fold
+    # stays unseen. "val_fold" selects on the scored fold and makes its OOF scores optimistic.
+    checkpoint_selection: Literal["inner_val", "val_fold"] = "inner_val"
+    inner_val_fraction: float = Field(0.15, gt=0, lt=0.5)
+    early_stopping_patience: int = Field(2, ge=1)
 
 
 class LossConfig(_Strict):
+    sub_score_weight: float = Field(0.5, ge=0)
+    huber_weight: float = Field(0.1, ge=0)
     monotonicity_weight: float = Field(0.1, ge=0)
     coupling_weight: float = Field(0.2, ge=0)
     uncertainty_weighting: bool = False
@@ -92,11 +99,14 @@ class TabularConfig(_Strict):
     lgb_meta_seeds: list[int] = Field(default_factory=lambda: [42, 2024, 777], min_length=1)
     quantiles: list[float] = Field(default_factory=lambda: [0.05, 0.5, 0.95])
     use_gpu: Literal["auto", "always", "never"] = "auto"
+    learning_rate: float = Field(0.01, gt=0)
+    n_estimators: int = Field(2000, ge=1)
+    early_stopping_rounds: int = Field(100, ge=1)
 
 
 class EnsembleConfig(_Strict):
     method: Literal["slsqp"] = "slsqp"
-    nested_folds: int = Field(5, ge=2)
+    objective: Literal["mae", "mae_qwk"] = "mae"
     rounding: list[Literal["half_up", "opt_rounder"]] = Field(
         default_factory=lambda: ["half_up"], min_length=1
     )

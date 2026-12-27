@@ -1,5 +1,6 @@
 extends: base.yaml
 name: v2_modernbert
+# Intended for 24 GB or more (L4, A100). On a 16 GB T4 use batch_size 2 with grad_accum_steps 8.
 neural:
   backbone: answerdotai/ModernBERT-large
   max_length: 1024

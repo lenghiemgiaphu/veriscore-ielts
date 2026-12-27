@@ -1,5 +1,11 @@
 extends: base.yaml
 name: v2_deberta_multitask
+# Sized for a 16 GB T4: micro-batches of 2 with gradient checkpointing, effective batch size 16.
+# AWP keeps one extra copy of the perturbed weights. If memory runs out, use batch_size 1 with
+# grad_accum_steps 16, or turn AWP off. With 24 GB or more, 4 x 4 is faster.
 neural:
   backbone: microsoft/deberta-v3-large
   max_length: 1024
+  batch_size: 2
+  grad_accum_steps: 8
+  gradient_checkpointing: true

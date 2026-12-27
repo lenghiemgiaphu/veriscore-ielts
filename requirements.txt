@@ -2,6 +2,7 @@ torch>=2.3.0
 transformers>=4.48.0,<5
 tokenizers
 sentencepiece
+safetensors>=0.4
 protobuf
 numpy>=1.26
 pandas>=2.1
@@ -16,8 +17,6 @@ pydantic>=2.6
 pyyaml>=6.0
 fastapi>=0.110
 uvicorn[standard]>=0.29
-python-multipart>=0.0.9
-streamlit>=1.33
+streamlit>=1.51
 plotly>=5.20
 matplotlib>=3.8
-shap>=0.45

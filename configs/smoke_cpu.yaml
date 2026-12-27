@@ -1,5 +1,7 @@
 extends: base.yaml
 name: smoke_cpu
+data:
+  artifacts_dir: artifacts/smoke  # keeps smoke folds and results away from real runs
 cv:
   n_splits: 2
 neural:
@@ -10,8 +12,8 @@ tabular:
   models: [lightgbm_mae, ridge]
   lgb_meta_seeds: [42]
   use_gpu: never
-ensemble:
-  nested_folds: 2
+  n_estimators: 50
+  early_stopping_rounds: 10
 evaluation:
   bootstrap_samples: 100
 runtime:

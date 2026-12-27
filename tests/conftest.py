@@ -7,6 +7,8 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
+from scripts.make_synthetic_data import synthetic_frame
+
 ROOT = Path(__file__).resolve().parents[1]
 SAMPLE_CSV = ROOT / "data" / "sample_essays.csv"
 TOPICS = ("recycling", "museum visits", "coffee exports", "bus travel", "housing costs")
@@ -53,3 +55,37 @@ def sample_csv() -> Path:
     if not SAMPLE_CSV.exists():
         pytest.skip("data/sample_essays.csv not provided")
     return SAMPLE_CSV
+
+
+@pytest.fixture(scope="session")
+def learnable_frame() -> pd.DataFrame:
+    """60 synthetic labelled rows with a learnable signal. Not real essays."""
+    return synthetic_frame()
+
+
+@pytest.fixture
+def tiny_encoder(tmp_path) -> Path:
+    """Folder with a randomly initialized ModernBERT and a word-level tokenizer."""
+    from tokenizers import Tokenizer, models, pre_tokenizers
+    from transformers import ModernBertConfig, PreTrainedTokenizerFast
+
+    from veriscore.models.neural import _load_backbone
+
+    special = ["[PAD]", "[UNK]", "[CLS]", "[SEP]", "[MASK]"]
+    words = ["Public", "transport", "is", "important", "city", "PROMPT", "IMAGE", "ESSAY"]
+    raw = Tokenizer(
+        models.WordLevel({w: i for i, w in enumerate(special + words)}, unk_token="[UNK]")
+    )
+    raw.pre_tokenizer = pre_tokenizers.Whitespace()
+    tokenizer = PreTrainedTokenizerFast(
+        tokenizer_object=raw, pad_token="[PAD]", unk_token="[UNK]", cls_token="[CLS]",
+        sep_token="[SEP]", mask_token="[MASK]",
+    )
+    encoder = ModernBertConfig(
+        vocab_size=13, hidden_size=16, num_hidden_layers=2, num_attention_heads=2,
+        intermediate_size=24, max_position_embeddings=128, pad_token_id=0, cls_token_id=2,
+        sep_token_id=3,
+    )
+    _load_backbone("", encoder).save_pretrained(tmp_path / "encoder")
+    tokenizer.save_pretrained(tmp_path / "encoder")
+    return tmp_path / "encoder"

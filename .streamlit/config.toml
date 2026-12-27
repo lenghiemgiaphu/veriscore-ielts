@@ -1,0 +1,17 @@
+# Surfaces and inks match app/charts.py, whose colors were checked against them.
+[theme.light]
+primaryColor = "#2370cd"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f5f8"
+textColor = "#191919"
+borderColor = "#d5dae1"
+
+[theme.dark]
+primaryColor = "#338ced"
+backgroundColor = "#191919"
+secondaryBackgroundColor = "#242629"
+textColor = "#efefef"
+borderColor = "#3c4046"
+
+[browser]
+gatherUsageStats = false
