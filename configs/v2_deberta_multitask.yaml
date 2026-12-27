@@ -1,0 +1,5 @@
+extends: base.yaml
+name: v2_deberta_multitask
+neural:
+  backbone: microsoft/deberta-v3-large
+  max_length: 1024

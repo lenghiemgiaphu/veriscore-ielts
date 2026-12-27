@@ -1,0 +1,6 @@
+extends: base.yaml
+name: v2_modernbert
+neural:
+  backbone: answerdotai/ModernBERT-large
+  max_length: 1024
+  encoder_lr: 2.0e-5

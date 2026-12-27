@@ -1,0 +1,15 @@
+extends: base.yaml
+name: ensemble_stack
+tabular:
+  models:
+    - xgboost_mae
+    - xgboost_quantile
+    - lightgbm_mae
+    - lightgbm_multiclass
+    - lightgbm_quantile
+    - catboost_mae
+    - ridge
+    - elasticnet
+    - ordinal_mlp
+ensemble:
+  neural_runs: [v2_deberta_multitask, v2_modernbert]

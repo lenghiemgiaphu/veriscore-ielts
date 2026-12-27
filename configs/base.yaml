@@ -1,0 +1,70 @@
+name: base
+seed: 42
+data:
+  csv_path: data/sample_essays.csv
+  artifacts_dir: artifacts
+  rare_class_min: 5
+  prompt_similarity_threshold: 0.9
+  near_duplicate_threshold: 0.85  # Jaccard over word 3-grams; duplicates are dropped before CV
+  rubric_min_coverage: 0.5        # share of rows with all four sub-scores for full-rubric mode
+  numeric_precision_floor: 0.5    # Task 1 audit flag: share of essay figures found in the image
+cv:
+  n_splits: 5
+  seed: 42
+  tracks: [A, B]
+features:
+  legacy: true
+  linguistic: true
+  factual: true
+  variance_threshold: 1.0e-8
+  clip_quantiles: [0.005, 0.995]
+  collinearity_threshold: 0.98
+neural:
+  enabled: true
+  backbone: microsoft/deberta-v3-large
+  max_length: 1024
+  pooling: [weighted_layer, attention, masked_mean]
+  last_n_layers: 4
+  multi_sample_dropout: 5
+  dropout: 0.2
+  head: cumulative
+  epochs: 4
+  batch_size: 4
+  grad_accum_steps: 4
+  encoder_lr: 1.0e-5
+  head_lr: 5.0e-5
+  weight_decay: 0.01
+  llrd: 0.9
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+losses:
+  monotonicity_weight: 0.1
+  coupling_weight: 0.2
+  uncertainty_weighting: false
+awp:
+  enabled: true
+  adv_lr: 1.0e-4
+  adv_eps: 1.0e-2
+  start_epoch: 1
+tabular:
+  models: [xgboost_mae, lightgbm_mae, catboost_mae, ridge, ordinal_mlp]
+  lgb_meta_seeds: [42, 2024, 777]
+  quantiles: [0.05, 0.5, 0.95]
+  use_gpu: auto
+ensemble:
+  method: slsqp
+  nested_folds: 5
+  rounding: [half_up, opt_rounder]
+conformal:
+  method: cv_plus
+  alpha: 0.10
+  locally_adaptive: true
+evaluation:
+  bootstrap_samples: 2000
+  ece_bins: 10
+  reference_model: baseline_v1
+runtime:
+  device: auto
+  precision: auto
+  num_workers: 2

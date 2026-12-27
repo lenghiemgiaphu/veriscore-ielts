@@ -1,0 +1,20 @@
+extends: base.yaml
+name: baseline_v1
+features:
+  linguistic: false
+  factual: false
+neural:
+  max_length: 640
+  pooling: [attention]
+  last_n_layers: 1
+  multi_sample_dropout: 1
+  llrd: 1.0
+losses:
+  monotonicity_weight: 0.0
+  coupling_weight: 0.0
+awp:
+  enabled: false
+tabular:
+  models: [xgboost_mae, lightgbm_mae, catboost_mae]
+ensemble:
+  rounding: [half_up]
