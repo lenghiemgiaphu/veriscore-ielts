@@ -26,6 +26,8 @@ logger = logging.getLogger(__name__)
 
 REQUIRED_COLUMNS: tuple[str, ...] = ("prompt", "essay", "overall")
 OPTIONAL_COLUMNS: tuple[str, ...] = ("id", "image_description", "task_type")
+# Below this many essays, results only show that the code runs.
+SMALL_SAMPLE = 100
 RUBRIC_COLUMNS: tuple[str, ...] = ("tr", "cc", "lr", "gra")
 CANONICAL_COLUMNS: tuple[str, ...] = (
     "id", "task_type", "prompt", "image_description", "essay", "overall", *RUBRIC_COLUMNS,

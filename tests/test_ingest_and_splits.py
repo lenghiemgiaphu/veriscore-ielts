@@ -382,7 +382,11 @@ def test_audit_cli_data_override(tiny_frame, tmp_path, repo_root) -> None:
     assert audit_main(["--config", str(config), "--data", str(good)]) == 0
     report = json.loads((tmp_path / "out" / "data_audit.json").read_text(encoding="utf-8"))
     assert report["source"][0]["file"] == "good.csv"
-    assert (tmp_path / "out" / "data_audit.md").exists()
+    assert report["small_sample"] is True  # a valid format, but far too few essays
+    markdown = (tmp_path / "out" / "data_audit.md").read_text(encoding="utf-8")
+    assert "Too few essays to train on: 20" in markdown
+    report["small_sample"] = False
+    assert "Too few essays" not in render_markdown(report)
     with pytest.raises(FileNotFoundError):
         audit_main(["--config", str(config)])
 

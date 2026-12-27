@@ -13,7 +13,13 @@ import numpy as np
 import pandas as pd
 
 from veriscore.calibration.rounding import round_half_up_band
-from veriscore.data.ingest import RUBRIC_COLUMNS, PreparedData, detect_mode, find_duplicates
+from veriscore.data.ingest import (
+    RUBRIC_COLUMNS,
+    SMALL_SAMPLE,
+    PreparedData,
+    detect_mode,
+    find_duplicates,
+)
 from veriscore.data.splits import cluster_prompts
 from veriscore.features.factual import ground
 
@@ -128,6 +134,7 @@ def audit_dataset(
         "status": "fail" if data.issues else "pass",
         "n_rows": len(frame),
         "n_rows_after_dedup": len(frame) - len(duplicates),
+        "small_sample": len(frame) - len(duplicates) < SMALL_SAMPLE,
         "mode": detect_mode(frame, rubric_min_coverage),
         "ignored_columns": data.ignored_columns,
         "invalid_values": [asdict(issue) for issue in data.issues],
@@ -180,6 +187,15 @@ def render_markdown(report: dict[str, Any]) -> str:
         "",
         f"**Status: {report['status'].upper()}**",
         "",
+        *(
+            [
+                f"**Too few essays to train on: {report['n_rows_after_dedup']}.** The format is "
+                f"checked, but results on fewer than {SMALL_SAMPLE} essays are never reported.",
+                "",
+            ]
+            if report["small_sample"]
+            else []
+        ),
         "| Check | Result |",
         "|---|---|",
         f"| Rows (after deduplication) | {report['n_rows']} ({report['n_rows_after_dedup']}) |",

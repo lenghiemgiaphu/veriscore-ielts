@@ -37,7 +37,7 @@ from veriscore.calibration.conformal import CVPlusConformal, cross_conformal_int
 from veriscore.calibration.ensemble import nested_blend
 from veriscore.calibration.rounding import nested_round, round_half_up_band
 from veriscore.config import FeatureConfig, ProjectConfig
-from veriscore.data.ingest import Dataset
+from veriscore.data.ingest import SMALL_SAMPLE, Dataset
 from veriscore.data.splits import Track, load_or_create_folds
 from veriscore.evaluation.explain import calibration_table, fold_contributions, global_importance
 from veriscore.evaluation.metrics import (
@@ -58,8 +58,6 @@ from veriscore.utils.io import load_parquet, row_id_hash, save_json, save_parque
 
 logger = logging.getLogger(__name__)
 
-# Below this many essays the numbers only show that the code runs.
-SMALL_SAMPLE = 100
 # Added to every scale, in bands. Models can agree and still be wrong: without it, one such row has
 # a huge scaled residual and widens every interval. It is fixed in advance, never fitted.
 BASE_SCALE = 0.25

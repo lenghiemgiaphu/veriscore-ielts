@@ -308,6 +308,8 @@ def test_real_checkpoints(artifacts, learnable_frame, tiny_encoder) -> None:
     assert service.tier is ModelTier.FULL_ENSEMBLE
     sample = learnable_frame[20:24]
     loaded = service._neural["fake"][0].predict(sample)
+    # The service picks the device itself; fp16 on a GPU differs from fp32 on a CPU by about 0.001.
+    config.runtime.device = config.runtime.precision = "auto"
     expected = predict(path, sample, config)
     np.testing.assert_allclose(loaded.bands, expected.bands, rtol=1e-5)
     np.testing.assert_allclose(loaded.probabilities, expected.probabilities, rtol=1e-5)
