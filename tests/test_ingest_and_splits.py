@@ -412,6 +412,6 @@ def test_sample_file_meets_the_acceptance_criteria(sample_csv, tmp_path) -> None
 
 def test_all_configs_load(repo_root) -> None:
     paths = sorted((repo_root / "configs").glob("*.yaml"))
-    assert len(paths) == 6
+    assert len(paths) == 8
     for path in paths:
         assert load_config(path).name == path.stem

@@ -72,6 +72,9 @@ class NeuralConfig(_Strict):
     checkpoint_selection: Literal["inner_val", "val_fold"] = "inner_val"
     inner_val_fraction: float = Field(0.15, gt=0, lt=0.5)
     early_stopping_patience: int = Field(2, ge=1)
+    # False deletes the weights of a fold once its held-out rows are scored. Results, resuming and
+    # ablations still work, but the run cannot score new essays.
+    keep_checkpoints: bool = True
 
 
 class LossConfig(_Strict):

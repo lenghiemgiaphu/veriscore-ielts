@@ -1,0 +1,21 @@
+extends: v2_deberta_multitask.yaml
+name: gpu_check
+# Checks on synthetic rows that the real backbone downloads, trains and fits in GPU memory, before
+# hours are spent on real data. The scores mean nothing. `make gpu-check` makes every essay longer
+# than max_length, and AWP is on from the first epoch, so batches are as large as they can get.
+data:
+  artifacts_dir: artifacts/gpu_check
+cv:
+  n_splits: 2
+  tracks: [A]
+neural:
+  epochs: 1
+awp:
+  start_epoch: 0
+tabular:
+  models: [lightgbm_mae, ridge]
+  lgb_meta_seeds: [42]
+  n_estimators: 50
+  early_stopping_rounds: 10
+evaluation:
+  bootstrap_samples: 100

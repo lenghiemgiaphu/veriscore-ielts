@@ -1,0 +1,5 @@
+extends: gpu_check.yaml
+name: gpu_check_modernbert
+neural:
+  backbone: answerdotai/ModernBERT-large
+  encoder_lr: 2.0e-5

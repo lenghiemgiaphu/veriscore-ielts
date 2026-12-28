@@ -3,12 +3,14 @@
 All results in the docs come from this procedure. Until it has been run they stay `TBD`.
 
 ## 1. Requirements
-- An NVIDIA GPU. `v2_deberta_multitask` is sized for 16 GB. `v2_modernbert` expects 24 GB; on 16 GB
-  set `batch_size: 2` and `grad_accum_steps: 8` in `configs/v2_modernbert.yaml`.
-- These sizes are estimates and have not been measured on a GPU. If memory runs out, use
-  `batch_size: 1` with `grad_accum_steps: 16`, or set `awp.enabled: false`.
-- Disk: every run keeps one checkpoint per fold and track, so ten per model with the default five
-  folds. A checkpoint of a large backbone takes about 1.7 GB.
+- An NVIDIA GPU. The configurations are sized for 16 GB.
+- These sizes are estimates and have not been measured on a GPU. `make gpu-check` tests them. If
+  memory runs out, use `batch_size: 1` with `grad_accum_steps: 16`, or set `awp.enabled: false`.
+- Disk: about 2 GB for `artifacts/` plus the downloaded backbones. The weights of a fold (about
+  1.7 GB) are deleted once its held-out rows are scored, because `configs/base.yaml` sets
+  `keep_checkpoints: false`. Results, ablations and resuming do not need them, but the API and the
+  dashboard then cannot score new essays with the neural models. To serve them, set
+  `keep_checkpoints: true` before training: about 17 GB per model with five folds and two tracks.
 - Internet access for the first download of the backbones.
 
 ## 2. Set up
@@ -19,7 +21,13 @@ make test
 ```
 In a notebook (Colab, Kaggle) put `!` before each command and `%cd` instead of `cd`. Install into the
 existing environment so that its CUDA build of PyTorch is kept. Copy `artifacts/` to persistent
-storage before the session ends.
+storage before the session ends. For Kaggle, follow [KAGGLE.md](KAGGLE.md).
+
+Before using real data, train both backbones briefly on synthetic rows of the maximum length:
+```bash
+make gpu-check
+```
+It fails within minutes if a download, the GPU or the memory is a problem. Its scores mean nothing.
 
 ## 3. Add the data
 Put the full CSV at `data/train.csv` (any path works through `DATA=`). `data/` is ignored by git.
@@ -40,7 +48,7 @@ make train-v2 DATA=data/train.csv
 make ablations DATA=data/train.csv
 make report
 ```
-- An interrupted run continues: folds that already have a matching checkpoint are not trained again.
+- An interrupted run continues: finished folds are not trained again if data and settings are unchanged.
 - `artifacts/folds_track_{a,b}.parquet` are written once. If the data changes, the run stops with a
   mismatch error. Move `artifacts/` away to start over.
 - `make ablations` varies the tabular part only. The neural ablations retrain a model per variant,

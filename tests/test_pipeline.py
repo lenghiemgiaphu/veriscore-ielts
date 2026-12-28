@@ -123,6 +123,7 @@ def test_train_stack_and_serve(learnable_frame, config, tmp_path, tiny_encoder) 
     neural = config.neural
     neural.enabled, neural.backbone, neural.epochs = True, str(tiny_encoder), 1
     neural.max_length, neural.last_n_layers, neural.batch_size = 48, 2, 8
+    neural.keep_checkpoints = True
     config.awp.enabled, config.awp.start_epoch = True, 0
     config.cv.tracks, config.name = ["B"], "v2_tiny"
     data = Dataset(learnable_frame, "full_rubric")
@@ -140,6 +141,19 @@ def test_train_stack_and_serve(learnable_frame, config, tmp_path, tiny_encoder) 
         assert service.tier is ModelTier.FULL_ENSEMBLE, service.fallback_reason
         analysis = service.analyze(request)
         assert analysis.prediction.rubric is not None and analysis.attributions
+
+    # Without weights the results are the same, but the service has to say why it cannot score.
+    before = load_parquet(tmp_path / "experiments/ensemble_tiny/track_b/predictions.parquet")
+    config.name, config.ensemble.neural_runs, neural.keep_checkpoints = "v2_tiny", [], False
+    pipeline.run_pipeline(data, config)
+    config.name, config.ensemble.neural_runs = "ensemble_tiny", ["v2_tiny"]
+    pipeline.run_pipeline(data, config)
+    assert not list(tmp_path.glob("neural/**/*.safetensors"))
+    after = load_parquet(tmp_path / "experiments/ensemble_tiny/track_b/predictions.parquet")
+    np.testing.assert_array_equal(after["raw"], before["raw"])
+    service = ScoringService(tmp_path, "ensemble_tiny")
+    assert service.tier is ModelTier.HEURISTIC_FALLBACK
+    assert "were not kept" in service.fallback_reason
 
 
 def test_training_without_a_gpu_fails_early(learnable_frame, config, monkeypatch) -> None:

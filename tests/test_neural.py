@@ -25,6 +25,7 @@ from veriscore.models.neural import (
 )
 from veriscore.models.train_neural import (
     CheckpointError,
+    WeightsDiscardedError,
     inner_split,
     load_oof,
     optimizer_step,
@@ -439,6 +440,71 @@ def test_resume_and_tampered_checkpoint(frame, project, monkeypatch) -> None:
     assert trained == [0, 1, 1, 0, 1]
     run_cv(frame.assign(essay=frame["essay"] + " w59"), folds, project, "A")
     assert trained == [0, 1, 1, 0, 1, 0, 1]
+
+
+def test_weights_can_be_discarded(frame, project, monkeypatch) -> None:
+    trained = []
+    monkeypatch.setattr(
+        training, "train_fold",
+        lambda *args: trained.append(args[3]) or train_fold(*args),
+    )
+    project.neural.epochs = 1
+    folds = make_folds(frame, "A", n_splits=2)
+    kept = run_cv(frame, folds, project, "A")
+    assert trained == [0, 1]
+
+    # Turning the option on reuses the finished folds and frees their space.
+    project.neural.keep_checkpoints = False
+    root = training.run_dir(project, "A")
+    first = run_cv(frame, folds, project, "A")
+    np.testing.assert_array_equal(first.predictions, kept.predictions)
+    assert trained == [0, 1] and not list(root.rglob("*.safetensors"))
+    with pytest.raises(WeightsDiscardedError):
+        predict(root / "fold_0", frame[:2], project)
+
+    # Resumes from the saved scores, also if it was stopped just before deleting the weights.
+    (root / "oof.parquet").unlink()
+    (root / "fold_1" / "model.safetensors").write_bytes(b"left over")
+    again = run_cv(frame, folds, project, "A")
+    assert trained == [0, 1] and not list(root.rglob("*.safetensors"))
+    np.testing.assert_array_equal(again.predictions, first.predictions)
+    np.testing.assert_array_equal(again.probabilities, first.probabilities)
+
+    # Damaged scores, changed held-out text or settings are never reused.
+    scores = root / "fold_0" / "predictions.parquet"
+    scores.write_bytes(scores.read_bytes()[:-1] + b"x")
+    run_cv(frame, folds, project, "A")
+    assert trained == [0, 1, 0]
+    project.losses.huber_weight = 0.3
+    run_cv(frame, folds, project, "A")
+    assert trained == [0, 1, 0, 0, 1]
+    project.neural.keep_checkpoints = True  # the weights are wanted again
+    run_cv(frame, folds, project, "A")
+    assert trained == [0, 1, 0, 0, 1, 0, 1] and len(list(root.rglob("*.safetensors"))) == 2
+
+
+def test_interrupted_before_scores_are_registered(frame, project, monkeypatch) -> None:
+    """A crash while the scores are being saved must leave the weights in place."""
+    project.neural.epochs, project.neural.keep_checkpoints = 1, False
+    folds = make_folds(frame, "A", n_splits=2)
+
+    def crash(*args):
+        raise OSError("disk full")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(training, "_save_oof", crash)
+        with pytest.raises(OSError, match="disk full"):
+            run_cv(frame, folds, project, "A")
+    root = training.run_dir(project, "A")
+    assert (root / "fold_0" / "model.safetensors").is_file()
+
+    trained = []
+    monkeypatch.setattr(
+        training, "train_fold",
+        lambda *args: trained.append(args[3]) or train_fold(*args),
+    )
+    run_cv(frame, folds, project, "A")
+    assert trained == [1]
 
 
 def test_oof_file_round_trip(frame, project) -> None:

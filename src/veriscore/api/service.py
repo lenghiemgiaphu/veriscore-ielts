@@ -52,7 +52,12 @@ from veriscore.features.factual import GroundingResult, ground
 from veriscore.features.linguistic import mtld
 from veriscore.features.text import STOPWORDS, paragraphs, sentences, tokens
 from veriscore.models.losses import TARGETS
-from veriscore.models.train_neural import Checkpoint, CheckpointError, checkpoint_hash
+from veriscore.models.train_neural import (
+    Checkpoint,
+    CheckpointError,
+    WeightsDiscardedError,
+    checkpoint_hash,
+)
 from veriscore.pipeline import BundleError, ScoredRows, ScoringBundle, feature_table, load_bundle
 from veriscore.utils.hw import detect_hardware
 
@@ -178,6 +183,9 @@ class ScoringService:
                 continue
             try:
                 neural = self._load_neural(bundle)
+            except WeightsDiscardedError:
+                problems.append(f"{label}: its neural weights were not kept after training")
+                continue
             except Exception as error:
                 logger.warning("cannot load the neural checkpoints of %s: %s", label, error)
                 problems.append(

@@ -30,8 +30,8 @@ neural:
   dropout: 0.2
   head: cumulative  # independent thresholds; ablations: coral (shared slope), corn
   epochs: 4
-  batch_size: 4
-  grad_accum_steps: 4
+  batch_size: 2  # with 8 steps: 16 essays per update, sized for 16 GB; 4 x 4 is faster on 24 GB
+  grad_accum_steps: 8
   encoder_lr: 1.0e-5
   head_lr: 5.0e-5
   weight_decay: 0.01
@@ -42,6 +42,9 @@ neural:
   checkpoint_selection: inner_val  # val_fold selects on the scored fold (optimistic OOF)
   inner_val_fraction: 0.15
   early_stopping_patience: 2
+  # false: delete the weights of a fold once its held-out rows are scored. This saves about 1.7 GB
+  # per fold and track, but the API and dashboard then cannot use the neural model.
+  keep_checkpoints: false
 losses:
   sub_score_weight: 0.5  # weight of TR, CC, LR and GRA relative to the overall band
   huber_weight: 0.1

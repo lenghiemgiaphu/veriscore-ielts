@@ -10,8 +10,13 @@ Layout under ``artifacts/neural/<config name>/track_<a|b>/``::
     fold_<k>/model.safetensors     best epoch
     fold_<k>/backbone/, tokenizer/ architecture and tokenizer, enough to load without a download
     fold_<k>/manifest.json         SHA-256, config snapshot, row hashes and training history
+    fold_<k>/predictions.parquet   held-out scores, only with ``keep_checkpoints: false``
 
 The manifest is written last, so a fold without one is unfinished and is trained again.
+
+With ``keep_checkpoints: false`` the weights of a fold are deleted after its held-out scores are
+saved and recorded in the manifest, in that order. An interrupted run therefore never loses a
+finished fold, and at most one fold's weights are on disk.
 """
 
 from __future__ import annotations
@@ -49,11 +54,16 @@ from veriscore.utils.seed import seed_everything
 logger = logging.getLogger(__name__)
 
 _WEIGHTS, _MANIFEST = "model.safetensors", "manifest.json"
+_FOLD_SCORES = "predictions.parquet"
 _DTYPES = {"fp16": torch.float16, "bf16": torch.bfloat16}
 
 
 class CheckpointError(RuntimeError):
     """A checkpoint is incomplete or its weights do not match the manifest."""
+
+
+class WeightsDiscardedError(CheckpointError):
+    """The fold is finished, but ran with ``keep_checkpoints: false``."""
 
 
 @dataclass(frozen=True)
@@ -226,8 +236,16 @@ def _cosine_with_warmup(step: int, warmup: int, total: int) -> float:
 
 def _training_settings(config: ProjectConfig) -> dict[str, Any]:
     """The part of the config that determines the weights of a fold."""
-    snapshot = config.model_dump(mode="json")
-    return {key: snapshot[key] for key in ("name", "seed", "neural", "losses", "awp")}
+    return _select_settings(config.model_dump(mode="json"))
+
+
+def _select_settings(snapshot: dict[str, Any]) -> dict[str, Any]:
+    settings = {key: snapshot.get(key) for key in ("name", "seed", "neural", "losses", "awp")}
+    # Keeping the weights does not change them.
+    settings["neural"] = {
+        key: value for key, value in snapshot["neural"].items() if key != "keep_checkpoints"
+    }
+    return settings
 
 
 def _rows_hash(frame: pd.DataFrame) -> str:
@@ -392,6 +410,7 @@ def load_checkpoint(path: Path) -> tuple[VeriScoreModel, Any, dict[str, Any]]:
 
     path = Path(path)
     manifest = _read_manifest(path)
+    _raise_if_discarded(path, manifest)
     weights = path / _WEIGHTS
     if not weights.is_file() or sha256_file(weights) != manifest["sha256"]:
         raise CheckpointError(f"{weights} does not match the SHA-256 in its manifest")
@@ -445,25 +464,62 @@ def checkpoint_hash(path: Path) -> str | None:
         return None
 
 
-def _can_resume(
+def _raise_if_discarded(path: Path, manifest: dict[str, Any]) -> None:
+    if "scores_sha256" in manifest and not (path / _WEIGHTS).is_file():
+        raise WeightsDiscardedError(f"{path}: the weights were not kept (neural.keep_checkpoints)")
+
+
+def _discard_weights(
+    path: Path, held_out: pd.DataFrame, fold: int, scores: NeuralPrediction
+) -> None:
+    """Save and register the held-out scores, then delete the weights."""
+    ids = held_out["id"].astype(str).tolist()
+    table = NeuralOOF(ids, np.full(len(ids), fold), scores.bands, scores.probabilities, [])
+    _save_oof(table, path / _FOLD_SCORES)
+    manifest = _read_manifest(path)
+    manifest["held_out_rows_hash"] = _rows_hash(held_out)
+    manifest["scores_sha256"] = sha256_file(path / _FOLD_SCORES)
+    save_json(manifest, path / _MANIFEST)
+    (path / _WEIGHTS).unlink()
+
+
+def _saved_scores(path: Path, held_out: pd.DataFrame) -> NeuralPrediction | None:
+    """Held-out scores of a fold whose weights were deleted, or None if they cannot be used."""
+    manifest = _read_manifest(path)
+    scores = path / _FOLD_SCORES
+    if (
+        "scores_sha256" not in manifest
+        or manifest["held_out_rows_hash"] != _rows_hash(held_out)
+        or not scores.is_file()
+        or sha256_file(scores) != manifest["scores_sha256"]
+    ):
+        return None
+    saved = load_oof(scores, held_out["id"].astype(str).tolist())
+    return NeuralPrediction(saved.predictions, saved.probabilities)
+
+
+def _same_training(
     path: Path, train: pd.DataFrame, selection: pd.DataFrame, config: ProjectConfig
 ) -> bool:
-    """A finished fold is reused only if config, rows and weights are all unchanged."""
+    """Whether a finished fold was trained with these settings on these rows."""
     try:
         manifest = _read_manifest(path)
     except CheckpointError:
         return False
-    saved = {key: manifest["config"].get(key) for key in _training_settings(config)}
     if (
-        saved != _training_settings(config)
+        _select_settings(manifest["config"]) != _training_settings(config)
         or manifest["train_rows_hash"] != _rows_hash(train)
         or manifest["selection_rows_hash"] != _rows_hash(selection)
     ):
         logger.warning("%s was trained with other settings or rows; training it again", path)
         return False
+    return True
+
+
+def _weights_intact(path: Path) -> bool:
     weights = path / _WEIGHTS
-    if not weights.is_file() or sha256_file(weights) != manifest["sha256"]:
-        logger.warning("%s does not match its manifest; training it again", weights)
+    if not weights.is_file() or sha256_file(weights) != _read_manifest(path)["sha256"]:
+        logger.warning("%s is missing or does not match its manifest; training it again", weights)
         return False
     return True
 
@@ -476,6 +532,8 @@ def run_cv(
     frame: pd.DataFrame, folds: pd.DataFrame, config: ProjectConfig, track: Track
 ) -> NeuralOOF:
     """Train every fold, reload its best checkpoint and predict the held-out rows.
+
+    With ``keep_checkpoints: false`` the weights are deleted as soon as those rows are scored.
 
     ``folds`` comes from ``load_or_create_folds`` and must have the row order of ``frame``.
     """
@@ -506,13 +564,23 @@ def run_cv(
             fit, selected = training[fit], training[selected]
         else:
             fit, selected = training, held_out
-        train, selection = frame.iloc[fit], frame.iloc[selected]
+        train, selection, scored = frame.iloc[fit], frame.iloc[selected], frame.iloc[held_out]
         path = out_dir / f"fold_{fold}"
-        if _can_resume(path, train, selection, config):
-            logger.info("fold %d is finished; reusing %s", fold, path)
+        keep = config.neural.keep_checkpoints
+        finished = _same_training(path, train, selection, config)
+        result = _saved_scores(path, scored) if finished and not keep else None
+        if result is not None:
+            logger.info("fold %d is finished; reusing its saved scores", fold)
+            # Left over if the previous run stopped just before deleting them.
+            (path / _WEIGHTS).unlink(missing_ok=True)
         else:
-            path = train_fold(train, selection, config, fold, out_dir)
-        result = predict(path, frame.iloc[held_out], config)
+            if finished and _weights_intact(path):
+                logger.info("fold %d is finished; reusing %s", fold, path)
+            else:
+                path = train_fold(train, selection, config, fold, out_dir)
+            result = predict(path, scored, config)
+            if not keep:
+                _discard_weights(path, scored, fold, result)
         predictions[held_out], probabilities[held_out] = result.bands, result.probabilities
         paths.append(path)
         if torch.cuda.is_available():
