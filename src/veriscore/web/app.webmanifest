@@ -1,0 +1,10 @@
+{
+  "name": "VeriScore: học viết IELTS",
+  "short_name": "VeriScore",
+  "lang": "vi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e4eaf4",
+  "theme_color": "#2a45c8",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

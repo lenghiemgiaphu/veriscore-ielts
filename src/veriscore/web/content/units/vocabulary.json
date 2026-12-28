@@ -1,0 +1,669 @@
+{
+  "id": "vocabulary",
+  "title": "Từ vựng",
+  "summary": "Dùng từ đa dạng, tự nhiên và chính xác mà không cần từ hiếm.",
+  "lessons": [
+    {
+      "id": "lr-repetition",
+      "title": "Tránh lặp từ",
+      "goal": "Bạn biết khi nào nên thay một từ đã dùng, thay bằng cách nào, và khi nào nên giữ nguyên.",
+      "minutes": 8,
+      "criterion": "lr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Đọc đoạn văn dưới đây. Cụm từ nào bị lặp nhiều đến mức làm bạn thấy mệt?",
+          "passage": "Many cities have a noise problem. The noise problem affects people's sleep. To solve the noise problem, councils should make rules about the noise problem.",
+          "options": [
+            {
+              "text": "rules",
+              "feedback": "“Rules” chỉ xuất hiện một lần nên không gây cảm giác lặp."
+            },
+            {
+              "text": "noise problem",
+              "correct": true,
+              "feedback": "Đúng, cụm này xuất hiện bốn lần chỉ trong ba câu."
+            },
+            {
+              "text": "people's sleep",
+              "feedback": "Cụm này chỉ xuất hiện một lần, ở câu thứ hai."
+            },
+            {
+              "text": "many cities",
+              "feedback": "Cụm này chỉ mở đầu đoạn văn rồi không quay lại nữa."
+            }
+          ],
+          "explain": "Lặp một cụm từ ở mọi câu khiến bài viết nặng nề và cho thấy vốn từ hẹp. Bài học này cho bạn ba cách xử lý."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Cách viết nào gộp hai câu sau tự nhiên nhất và không còn lặp?",
+          "passage": "Many cities have a noise problem. The noise problem affects people's sleep.",
+          "options": [
+            {
+              "text": "Many cities have a noise problem, which affects people's sleep.",
+              "correct": true,
+              "feedback": "“Which” thay cho cả ý phía trước, nên bạn không cần nhắc lại cụm từ cũ."
+            },
+            {
+              "text": "Many cities have a noise problem. The loudness matter affects people's sleep.",
+              "feedback": "“Loudness matter” là cụm ghép từ từng từ đồng nghĩa, người bản ngữ không nói như vậy."
+            },
+            {
+              "text": "Many cities have a noise problem. They affect people's sleep.",
+              "feedback": "“They” là số nhiều nên người đọc sẽ hiểu là các thành phố, không phải vấn đề tiếng ồn."
+            },
+            {
+              "text": "Many cities have a noise problem. The noise problem has an effect on people's sleep.",
+              "feedback": "Câu này chỉ đổi động từ, còn “noise problem” vẫn bị lặp."
+            }
+          ],
+          "explain": "Cách tránh lặp tốt nhất nhiều khi không phải là tìm từ mới mà là **nối hai câu lại**."
+        },
+        {
+          "kind": "info",
+          "title": "Ba cách tránh lặp",
+          "body": "**Đại từ** (pronoun): dùng *it, they, this* thay cho danh từ đã nhắc.\n\n**Từ đồng nghĩa** (synonym): dùng từ khác có nghĩa đủ gần trong ngữ cảnh đó.\n\n**Đổi cấu trúc**: gộp câu hoặc dùng *this* + danh từ tóm tắt.\n\nHãy thử đại từ trước, vì cách này đơn giản và ít rủi ro nhất.",
+          "example": "Community gardens are popular. They give neighbours a reason to meet."
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép mỗi từ với cách nói khác có nghĩa tương đương.",
+          "pairs": [
+            [
+              "teenagers",
+              "adolescents"
+            ],
+            [
+              "employees",
+              "members of staff"
+            ],
+            [
+              "elderly people",
+              "older citizens"
+            ],
+            [
+              "cars",
+              "private vehicles"
+            ],
+            [
+              "shops",
+              "retailers"
+            ]
+          ],
+          "explain": "Từ đồng nghĩa tốt phải chỉ **cùng một nhóm đối tượng**. Hãy học theo cặp như thế này để dùng ngay khi viết."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Từ nào thay được cho *children* ở đầu câu thứ hai mà không làm đổi nghĩa?",
+          "passage": "Many children spend hours on their tablets. ... may sleep badly as a result.",
+          "options": [
+            {
+              "text": "These infants",
+              "feedback": "“Infants” là trẻ sơ sinh hoặc trẻ rất nhỏ, hẹp hơn nhiều so với “children”."
+            },
+            {
+              "text": "These childish people",
+              "feedback": "“Childish” nghĩa là trẻ con, thiếu chín chắn. Đây là lời chê chứ không chỉ độ tuổi."
+            },
+            {
+              "text": "These adults",
+              "feedback": "“Adults” là người lớn, trái nghĩa với từ cần thay."
+            },
+            {
+              "text": "These youngsters",
+              "correct": true,
+              "feedback": "“Youngsters” chỉ trẻ em và thiếu niên nói chung, nên giữ được nghĩa của câu."
+            }
+          ],
+          "explain": "Trước khi thay từ, hãy tự hỏi: từ mới có chỉ **đúng nhóm người hoặc vật** đó không, và có kèm thái độ khen chê nào không?"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Điền đại từ thay cho *online courses* vào hai chỗ trống.",
+          "template": "Online courses are cheaper than campus degrees, and ___ can be taken at any time. However, students need self-discipline to finish ___.",
+          "answers": [
+            "they",
+            "them"
+          ],
+          "distractors": [
+            "it",
+            "its"
+          ],
+          "explain": "*Online courses* là số nhiều nên dùng **they** khi làm chủ ngữ và **them** khi đứng sau động từ. Luôn kiểm tra đại từ có khớp số ít, số nhiều với danh từ gốc không."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Một bạn lo rằng cụm *minimum wage* (lương tối thiểu) bị lặp ở câu thứ hai. Bạn khuyên thế nào?",
+          "passage": "The government should raise the minimum wage. A higher minimum wage would help cleaners and kitchen staff.",
+          "options": [
+            {
+              "text": "Đổi thành “A higher smallest salary”",
+              "feedback": "“Smallest salary” là mức lương thấp nhất ai đó nhận được, không phải mức do luật quy định."
+            },
+            {
+              "text": "Đổi thành “A higher it”",
+              "feedback": "Đại từ “it” không thể đứng sau tính từ “higher” như một danh từ."
+            },
+            {
+              "text": "Giữ nguyên “minimum wage”",
+              "correct": true,
+              "feedback": "Đây là thuật ngữ có nghĩa cố định. Lặp lại giúp người đọc biết bạn vẫn nói về đúng chính sách đó."
+            },
+            {
+              "text": "Đổi thành “A higher lowest money”",
+              "feedback": "Cụm này sai ngữ pháp và không ai hiểu là lương tối thiểu."
+            }
+          ],
+          "explain": "**Lặp là đúng** khi đó là thuật ngữ hoặc từ khóa của đề mà không có từ nào thay chính xác. Rõ nghĩa quan trọng hơn đa dạng."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **những câu** có từ bị lặp không cần thiết ngay trong câu đó.",
+          "segments": [
+            {
+              "text": "Public libraries give people free access to books.",
+              "feedback": "Câu này không lặp từ nào."
+            },
+            {
+              "text": "Libraries are useful because libraries are free and libraries are quiet.",
+              "correct": true,
+              "feedback": "“Libraries” xuất hiện ba lần. Có thể viết: Libraries are useful because they are free and quiet."
+            },
+            {
+              "text": "They also offer a warm place to study in winter.",
+              "feedback": "“They” đã thay cho “libraries” rất gọn."
+            },
+            {
+              "text": "Some students go there because the students' homes are too noisy for the students.",
+              "correct": true,
+              "feedback": "“Students” xuất hiện ba lần. Có thể viết: Some students go there because their homes are too noisy."
+            },
+            {
+              "text": "For these reasons, councils should keep them open.",
+              "feedback": "“Them” thay cho “libraries” và vẫn rõ nghĩa."
+            }
+          ],
+          "explain": "Khi soát bài, hãy nhìn từng câu: nếu một danh từ xuất hiện hai lần trở lên trong cùng một câu, thường có thể thay bằng **đại từ** hoặc bỏ đi."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Dùng *this* + danh từ để tóm tắt ý của câu trước. Chọn danh từ phù hợp cho từng chỗ trống.",
+          "template": "Visitor numbers rose sharply last year. This ___ put pressure on local hotels. Some owners then asked staff to work longer hours, but this ___ was unpopular with workers.",
+          "answers": [
+            "growth",
+            "decision"
+          ],
+          "distractors": [
+            "decline",
+            "grew",
+            "decide"
+          ],
+          "explain": "**This + danh từ** gói cả câu trước vào một từ: *rose* thành *this growth*, *asked staff to work longer* thành *this decision*. Sau *this* phải là danh từ, không phải động từ."
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết lại đoạn dưới đây thành một hoặc hai câu để *plastic bags* không còn bị lặp. Hãy dùng ít nhất một từ thay thế như *they*, *these* hoặc *which*.",
+          "passage": "Plastic bags are harmful. Plastic bags kill sea animals, and plastic bags take many years to break down.",
+          "checks": [
+            {
+              "label": "Có ít nhất 10 từ",
+              "type": "min_words",
+              "value": 10
+            },
+            {
+              "label": "Có một từ thay thế, ví dụ they, them, these, which, this",
+              "type": "includes_any",
+              "value": [
+                "they",
+                "them",
+                "their",
+                "these",
+                "those",
+                "this",
+                "that",
+                "which",
+                "it",
+                "its",
+                "such"
+              ]
+            }
+          ],
+          "sample": "Plastic bags are harmful because they kill sea animals and take many years to break down.",
+          "explain": "Một đại từ và một từ nối thường đủ để xóa hết chỗ lặp. Hãy đọc lại câu của bạn: *plastic bags* còn xuất hiện mấy lần?"
+        }
+      ]
+    },
+    {
+      "id": "lr-collocation",
+      "title": "Những từ hay đi cùng nhau",
+      "goal": "Bạn nhận ra và dùng đúng các cụm từ tự nhiên như make progress hay pose a threat.",
+      "minutes": 8,
+      "criterion": "lr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bạn muốn nói trên cầu có rất nhiều xe. Câu nào nghe tự nhiên?",
+          "options": [
+            {
+              "text": "There was strong traffic on the bridge.",
+              "feedback": "“Strong” đi với gió, cà phê hay lập luận, không đi với “traffic”."
+            },
+            {
+              "text": "There was big traffic on the bridge.",
+              "feedback": "Người Việt dễ dịch thẳng thành “big”, nhưng tiếng Anh không ghép “big” với “traffic”."
+            },
+            {
+              "text": "There was heavy traffic on the bridge.",
+              "correct": true,
+              "feedback": "“Heavy traffic” là cụm cố định để nói đường đông xe."
+            },
+            {
+              "text": "There was crowded traffic on the bridge.",
+              "feedback": "“Crowded” tả một nơi đông người, ví dụ “a crowded bus”, không tả “traffic”."
+            }
+          ],
+          "explain": "Ngữ pháp của cả bốn câu đều ổn, nhưng chỉ một câu là cách người bản ngữ thật sự nói. Đó là chuyện của **collocation**."
+        },
+        {
+          "kind": "info",
+          "title": "Collocation là gì?",
+          "body": "**Collocation** là những từ thường đi cùng nhau theo thói quen. Tiếng Việt cũng vậy: ta nói “chó mực” nhưng “mèo mun”, dù cả hai đều là màu đen.\n\nBạn không suy ra được collocation từ nghĩa của từng từ. Cách tốt nhất là học **cả cụm**.",
+          "example": "Heavy rain caused long delays, but the repair team made good progress."
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép mỗi động từ với phần còn lại của cụm.",
+          "pairs": [
+            [
+              "make",
+              "progress in maths"
+            ],
+            [
+              "do",
+              "research into sleep"
+            ],
+            [
+              "pose",
+              "a threat to wildlife"
+            ],
+            [
+              "take",
+              "responsibility for a mistake"
+            ],
+            [
+              "raise",
+              "awareness of a disease"
+            ]
+          ],
+          "explain": "Chú ý **make progress** nhưng **do research**. Hai động từ này đều có thể dịch là “làm”, nên bạn cần nhớ theo cụm."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Chọn động từ đúng cho từng cụm.",
+          "template": "The factory ___ a serious threat to the river, so the council must ___ action quickly.",
+          "answers": [
+            "poses",
+            "take"
+          ],
+          "distractors": [
+            "does",
+            "do",
+            "give"
+          ],
+          "explain": "**Pose a threat to** nghĩa là gây ra mối đe dọa cho ai hoặc cái gì. **Take action** nghĩa là hành động để giải quyết vấn đề."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **những câu** có cụm từ dùng sai.",
+          "segments": [
+            {
+              "text": "The city has made great progress in reducing waste.",
+              "feedback": "“Make progress” là cụm đúng."
+            },
+            {
+              "text": "However, residents still do many mistakes when they sort rubbish.",
+              "correct": true,
+              "feedback": "Phải là “make mistakes”, không phải “do mistakes”."
+            },
+            {
+              "text": "Schools can play an important role in teaching this skill.",
+              "feedback": "“Play a role in” là cụm đúng."
+            },
+            {
+              "text": "Learning it early brings a strong influence on adult habits.",
+              "correct": true,
+              "feedback": "Phải là “has a strong influence on”. “Influence” không đi với “bring” trong nghĩa này."
+            },
+            {
+              "text": "With more support, the town could reach its recycling target.",
+              "feedback": "“Reach a target” là cụm đúng."
+            }
+          ],
+          "explain": "Hai lỗi này đến từ việc dịch từng từ. Hãy nhớ **make a mistake** và **have an influence on**."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Chọn **tất cả** các cụm tự nhiên trong tiếng Anh.",
+          "options": [
+            {
+              "text": "high prices",
+              "correct": true,
+              "feedback": "“Price” đi với “high” hoặc “low”."
+            },
+            {
+              "text": "expensive prices",
+              "feedback": "Món hàng thì “expensive”, còn giá thì “high”."
+            },
+            {
+              "text": "heavy rain",
+              "correct": true,
+              "feedback": "“Heavy rain” là mưa to."
+            },
+            {
+              "text": "strong rain",
+              "feedback": "“Strong” đi với “wind”, còn mưa to là “heavy rain”."
+            },
+            {
+              "text": "high unemployment",
+              "correct": true,
+              "feedback": "Tỉ lệ thất nghiệp cũng dùng “high” hoặc “low”."
+            }
+          ],
+          "explain": "Các danh từ chỉ mức độ như *price, cost, rate, unemployment* thường đi với **high** và **low**."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu dưới đây hơi lạ, vì *cause* thường đi với điều xấu (cause problems, cause damage). Cách sửa nào đúng?",
+          "passage": "The new road caused many benefits for local farmers.",
+          "options": [
+            {
+              "text": "The new road resulted many benefits for local farmers.",
+              "feedback": "“Result” cần giới từ “in”: resulted in many benefits."
+            },
+            {
+              "text": "The new road brought many benefits to local farmers.",
+              "correct": true,
+              "feedback": "“Bring benefits to” là cụm đúng và có sắc thái tích cực."
+            },
+            {
+              "text": "The new road did many benefits for local farmers.",
+              "feedback": "“Do” không đi với “benefits”."
+            },
+            {
+              "text": "The new road led many benefits to local farmers.",
+              "feedback": "“Lead” cần “to” ngay sau nó: led to many benefits."
+            }
+          ],
+          "explain": "Collocation còn mang sắc thái. **Cause** thường đi với hậu quả xấu, còn lợi ích thì dùng **bring** hoặc **offer**."
+        },
+        {
+          "kind": "info",
+          "title": "Ghi cả cụm, kèm giới từ",
+          "body": "Khi gặp một danh từ mới, bạn hãy ghi luôn **động từ đứng trước** và **giới từ đứng sau**.\n\nThay vì ghi “threat: mối đe dọa”, hãy ghi *pose a threat to something*. Lần sau viết bài, bạn chỉ cần lấy nguyên cụm ra dùng.",
+          "example": "take responsibility for / play a role in / have an influence on"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Điền giới từ còn thiếu trong mỗi cụm.",
+          "template": "Smoking has a harmful effect ___ the lungs, and there is a clear link ___ smoking and heart disease.",
+          "answers": [
+            "on",
+            "between"
+          ],
+          "distractors": [
+            "for",
+            "of",
+            "by"
+          ],
+          "explain": "**An effect on** something và **a link between** A **and** B. Khi thấy *and* nối hai vế ở sau *link*, hãy nghĩ ngay đến *between*."
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết một hoặc hai câu về **ô nhiễm không khí**. Dùng ít nhất một cụm: *pose a threat to*, *take action*, *have an effect on*, *raise awareness of*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 12 từ",
+              "type": "min_words",
+              "value": 12
+            },
+            {
+              "label": "Có danh từ của ít nhất một cụm: threat, action, effect hoặc awareness",
+              "type": "includes_any",
+              "value": [
+                "threat",
+                "threats",
+                "action",
+                "actions",
+                "effect",
+                "effects",
+                "awareness"
+              ]
+            }
+          ],
+          "sample": "Dirty air poses a serious threat to young children, so city leaders should take action to limit traffic near schools.",
+          "explain": "Ứng dụng chỉ kiểm tra được danh từ có mặt hay không. Bạn hãy tự soát động từ và giới từ quanh danh từ đó, ví dụ **pose** a threat **to**."
+        }
+      ]
+    },
+    {
+      "id": "lr-precision",
+      "title": "Chọn từ chính xác",
+      "goal": "Bạn thay được những từ chung chung như good, bad, thing bằng từ cụ thể mà không cần dùng từ hiếm.",
+      "minutes": 8,
+      "criterion": "lr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Câu nào cho bạn biết **cụ thể nhất** điện thoại ảnh hưởng đến trẻ em ra sao?",
+          "options": [
+            {
+              "text": "Phones are bad for children.",
+              "feedback": "“Bad” không cho biết xấu ở điểm nào: sức khỏe, học tập hay tiền bạc?"
+            },
+            {
+              "text": "Phones have a lot of different effects on children these days.",
+              "feedback": "“A lot of different effects” không nêu được một ảnh hưởng nào."
+            },
+            {
+              "text": "Late-night phone use leaves many children too tired to concentrate in class.",
+              "correct": true,
+              "feedback": "Câu này nói rõ hành vi nào, ai bị ảnh hưởng và hậu quả là gì."
+            },
+            {
+              "text": "In my opinion, phones are really a very bad thing for a lot of children in many ways.",
+              "feedback": "Câu dài hơn nhưng không thêm thông tin nào, vì “bad thing” và “many ways” đều mơ hồ."
+            }
+          ],
+          "explain": "Từ chính xác giúp người đọc **hình dung được sự việc**. Câu dài hay câu ngắn không quan trọng bằng điều đó."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **hai cụm** mơ hồ nhất trong đoạn này.",
+          "segments": [
+            {
+              "text": "Tourism is",
+              "feedback": "Phần này chỉ nêu chủ đề."
+            },
+            {
+              "text": "a good thing",
+              "correct": true,
+              "feedback": "Tốt ở điểm nào? Có thể thay bằng “a major source of income”."
+            },
+            {
+              "text": "for coastal towns.",
+              "feedback": "Cụm này nói rõ là thị trấn ven biển."
+            },
+            {
+              "text": "It creates seasonal jobs in hotels,",
+              "feedback": "Đây là một lợi ích cụ thể."
+            },
+            {
+              "text": "but it also causes",
+              "feedback": "Phần này chỉ nối sang ý ngược lại."
+            },
+            {
+              "text": "bad stuff",
+              "correct": true,
+              "feedback": "Không rõ là chuyện gì, và “stuff” quá thân mật với bài luận. Có thể thay bằng “water shortages”."
+            },
+            {
+              "text": "in summer, when the population doubles.",
+              "feedback": "Cụm này nêu rõ thời điểm và lý do."
+            }
+          ],
+          "explain": "Với các từ như *good, bad, thing, stuff*, hãy tự hỏi: **cụ thể là gì?** Câu trả lời chính là từ bạn nên viết."
+        },
+        {
+          "kind": "info",
+          "title": "Hỏi “tốt thế nào?”",
+          "body": "*Good, bad, thing* và *a lot of* không sai, nhưng chúng để người đọc tự đoán.\n\nHãy hỏi thêm một câu: tốt **ở điểm nào**, xấu **với ai**, thứ đó **tên là gì**? Trả lời xong, bạn thường có ngay một từ quen thuộc mà chính xác hơn.",
+          "example": "The new clinic is good. → The new clinic is close to public transport."
+        },
+        {
+          "kind": "match",
+          "prompt": "Những thứ dưới đây đều “tốt”, nhưng tốt theo cách khác nhau. Ghép mỗi thứ với tính từ chính xác.",
+          "pairs": [
+            [
+              "Một nhân viên luôn đúng hẹn và giữ lời",
+              "reliable"
+            ],
+            [
+              "Một bữa ăn đủ chất",
+              "nutritious"
+            ],
+            [
+              "Một chiếc máy giặt tốn rất ít điện nước",
+              "efficient"
+            ],
+            [
+              "Một loại thuốc chữa được bệnh",
+              "effective"
+            ],
+            [
+              "Một khóa học có học phí vừa túi tiền",
+              "affordable"
+            ]
+          ],
+          "explain": "Phân biệt hai từ dễ nhầm: **effective** là đạt được kết quả mong muốn, còn **efficient** là làm được việc mà ít tốn thời gian, tiền bạc hay năng lượng."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Chọn động từ chính xác cho từng chỗ trống.",
+          "template": "Old buses ___ thick smoke into the air. Replacing them would ___ the health of people who live near main roads.",
+          "answers": [
+            "release",
+            "improve"
+          ],
+          "distractors": [
+            "go",
+            "good",
+            "increase"
+          ],
+          "explain": "**Release** nghĩa là thải ra. Với *health*, ta nói **improve**, vì *increase* thường đi với những gì tăng lên được như số lượng hay mức độ."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Bốn câu cùng muốn nói một ý. Câu nào hợp với bài luận nhất?",
+          "options": [
+            {
+              "text": "Governments should help poor families pay for childcare.",
+              "correct": true,
+              "feedback": "Từ quen thuộc, đúng nghĩa và người đọc hiểu ngay."
+            },
+            {
+              "text": "Governments should succour indigent clans with childcare.",
+              "feedback": "“Succour” và “indigent” hiếm gặp, còn “clans” là dòng tộc nên sai nghĩa."
+            },
+            {
+              "text": "Governments should do good stuff about childcare for poor families.",
+              "feedback": "“Do good stuff” quá thân mật và không nói rõ chính phủ làm gì."
+            },
+            {
+              "text": "Governments should ameliorate penurious families with their childcare.",
+              "feedback": "“Ameliorate” nghĩa là cải thiện một tình trạng, không dùng với người như thế này."
+            }
+          ],
+          "explain": "Mục tiêu là từ **đúng**, không phải từ **lạ**. Nếu bạn chưa thấy từ đó được dùng trong câu thật nhiều lần, hãy chọn từ mình chắc chắn."
+        },
+        {
+          "kind": "order",
+          "prompt": "Sắp xếp các câu từ **chung chung nhất** đến **cụ thể nhất**.",
+          "items": [
+            "The new park is good.",
+            "The new park is good for families.",
+            "The new park gives families a safe place to play.",
+            "The new park gives families a safe, traffic-free place to play after school."
+          ],
+          "explain": "Mỗi bước trả lời thêm một câu hỏi: tốt cho ai, tốt thế nào, an toàn ra sao và vào lúc nào. Bạn có thể dùng chuỗi câu hỏi này cho bất kỳ câu nào."
+        },
+        {
+          "kind": "fill",
+          "prompt": "*A lot of* có thể thay bằng cụm chính xác hơn. Chọn danh từ đúng cho mỗi chỗ trống.",
+          "template": "The museum attracts a large ___ of visitors, which brings in a considerable ___ of money for the town.",
+          "answers": [
+            "number",
+            "amount"
+          ],
+          "distractors": [
+            "many",
+            "much"
+          ],
+          "explain": "**A number of** đi với danh từ đếm được số nhiều (*visitors*). **An amount of** đi với danh từ không đếm được (*money*)."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu dưới đây khẳng định quá mức. Cách viết nào chính xác hơn?",
+          "passage": "Everyone knows that all young people hate reading.",
+          "options": [
+            {
+              "text": "All young people always prefer their phones to books.",
+              "feedback": "“All” và “always” vẫn là khẳng định tuyệt đối, chỉ cần một ngoại lệ là sai."
+            },
+            {
+              "text": "Young people and books are a complicated thing these days.",
+              "feedback": "“A complicated thing” không cho biết mối quan hệ đó ra sao."
+            },
+            {
+              "text": "Young people totally abhor books, as everybody knows.",
+              "feedback": "“Abhor” nghĩa là ghê tởm, còn mạnh hơn “hate”, và “everybody knows” không phải bằng chứng."
+            },
+            {
+              "text": "Many teenagers spend less time on books than on social media.",
+              "correct": true,
+              "feedback": "“Many” chừa chỗ cho ngoại lệ, và câu nêu rõ so sánh thời gian cho việc gì."
+            }
+          ],
+          "explain": "Chính xác cũng có nghĩa là **không nói quá**. Các từ *many, some, often, tend to* giúp ý của bạn khó bị bác bỏ hơn."
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết lại câu dưới đây cho cụ thể: tập thể dục giúp **ai**, và giúp **điều gì**? Không dùng *good*, *bad*, *thing*, *a lot of*.",
+          "passage": "Exercise is good and it has a lot of good things for people.",
+          "checks": [
+            {
+              "label": "Có ít nhất 10 từ",
+              "type": "min_words",
+              "value": 10
+            },
+            {
+              "label": "Không có good, bad, thing, things, stuff, a lot of",
+              "type": "excludes_all",
+              "value": [
+                "good",
+                "bad",
+                "thing",
+                "things",
+                "stuff",
+                "a lot of",
+                "lots of"
+              ]
+            }
+          ],
+          "sample": "Regular exercise strengthens the heart and helps office workers sleep better at night.",
+          "explain": "Hãy so câu của bạn với câu mẫu: người đọc có biết **ai** được lợi và **lợi ích là gì** không? Nếu có, câu của bạn đã đủ chính xác."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+[
+ {
+  "id": "car-free-centres",
+  "task": "task2",
+  "title": "Trung tâm không ô tô",
+  "topic": "Đô thị",
+  "level": 1,
+  "prompt": "Some city councils plan to keep private cars out of the city centre. To what extent do you agree or disagree?",
+  "visual": null,
+  "image_description": "",
+  "questions": [
+   "Ai được lợi và ai gặp khó khi trung tâm không có ô tô?",
+   "Người dân sẽ đi lại bằng gì thay thế?",
+   "Bạn có muốn ngoại lệ nào không, ví dụ xe cứu thương hay xe giao hàng?"
+  ],
+  "outline": [
+   "Mở bài: diễn đạt lại đề và nói rõ bạn đồng ý đến mức nào.",
+   "Thân bài 1: lý do mạnh nhất, kèm một ví dụ cụ thể.",
+   "Thân bài 2: lý do thứ hai, hoặc một trở ngại và cách giải quyết.",
+   "Kết bài: nhắc lại quan điểm và gom hai lý do."
+  ]
+ },
+ {
+  "id": "live-alone",
+  "task": "task2",
+  "title": "Sống một mình",
+  "topic": "Đô thị",
+  "level": 2,
+  "prompt": "In many large cities, more adults are choosing to live alone. What are the reasons for this? Is it a positive or a negative development?",
+  "visual": null,
+  "image_description": "",
+  "questions": [
+   "Điều gì khiến người ta chọn sống một mình: công việc, tiền bạc hay sở thích?",
+   "Sống một mình ảnh hưởng thế nào đến từng người và đến thành phố?",
+   "Bạn nghiêng về tích cực hay tiêu cực?"
+  ],
+  "outline": [
+   "Mở bài: nêu xu hướng và trả lời ngắn cả hai câu hỏi.",
+   "Thân bài 1: một hoặc hai lý do, mỗi lý do có giải thích.",
+   "Thân bài 2: đánh giá tích cực hay tiêu cực, kèm ví dụ.",
+   "Kết bài: trả lời lại cả hai câu hỏi trong một hoặc hai câu."
+  ]
+ },
+ {
+  "id": "phones-at-school",
+  "task": "task2",
+  "title": "Điện thoại trong trường",
+  "topic": "Giáo dục",
+  "level": 1,
+  "prompt": "Some schools do not allow students to use mobile phones at any time during the school day. Do the advantages of this rule outweigh the disadvantages?",
+  "visual": null,
+  "image_description": "",
+  "questions": [
+   "Lợi ích lớn nhất cho việc học là gì?",
+   "Học sinh và phụ huynh mất gì khi không có điện thoại?",
+   "Bên nào nặng hơn, và vì sao?"
+  ],
+  "outline": [
+   "Mở bài: giới thiệu quy định và nói bên nào nặng hơn.",
+   "Thân bài 1: bên bạn cho là yếu hơn, công nhận một điểm.",
+   "Thân bài 2: bên mạnh hơn, giải thích vì sao nó quan trọng hơn.",
+   "Kết bài: kết luận bên nào nặng hơn, không thêm ý mới."
+  ]
+ },
+ {
+  "id": "practical-or-academic",
+  "task": "task2",
+  "title": "Kỹ năng sống hay kiến thức",
+  "topic": "Giáo dục",
+  "level": 2,
+  "prompt": "Some people think schools should spend more time on practical skills such as cooking and managing money. Others believe schools should concentrate on academic subjects. Discuss both views and give your own opinion.",
+  "visual": null,
+  "image_description": "",
+  "questions": [
+   "Vì sao có người muốn trường dạy nấu ăn và quản lý tiền?",
+   "Vì sao người khác muốn tập trung vào các môn học thuật?",
+   "Bạn đứng về phía nào, hay muốn kết hợp thế nào cho cụ thể?"
+  ],
+  "outline": [
+   "Mở bài: nêu hai quan điểm và ý kiến của bạn.",
+   "Thân bài 1: quan điểm thứ nhất và lý do của họ.",
+   "Thân bài 2: quan điểm thứ hai và lý do của họ.",
+   "Kết bài: ý kiến của bạn và lý do quyết định."
+  ]
+ },
+ {
+  "id": "throwaway-products",
+  "task": "task2",
+  "title": "Đồ dùng một lần",
+  "topic": "Môi trường",
+  "level": 2,
+  "prompt": "Many everyday products are thrown away after being used only once. What problems does this cause, and what can be done to solve them?",
+  "visual": null,
+  "image_description": "",
+  "questions": [
+   "Đồ dùng một lần gây hại ở giai đoạn nào: sản xuất, sử dụng hay vứt bỏ?",
+   "Ai có thể thay đổi: chính phủ, doanh nghiệp hay người mua?",
+   "Mỗi giải pháp của bạn giải quyết đúng vấn đề nào?"
+  ],
+  "outline": [
+   "Mở bài: nêu hiện tượng và nói bài sẽ bàn vấn đề và giải pháp.",
+   "Thân bài 1: một hoặc hai vấn đề, có hậu quả cụ thể.",
+   "Thân bài 2: giải pháp tương ứng với từng vấn đề.",
+   "Kết bài: tóm tắt giải pháp bạn thấy quan trọng nhất."
+  ]
+ },
+ {
+  "id": "ai-at-work",
+  "task": "task2",
+  "title": "Máy móc thay con người",
+  "topic": "Công nghệ",
+  "level": 3,
+  "prompt": "Computers can now do many tasks that used to need trained employees. Some people welcome this change, while others are worried about it. Discuss both views and give your own opinion.",
+  "visual": null,
+  "image_description": "",
+  "questions": [
+   "Công việc nào được lợi khi máy làm phần lặp lại?",
+   "Nhóm lao động nào chịu rủi ro nhiều nhất?",
+   "Ý kiến của bạn có phụ thuộc điều kiện nào không, ví dụ có đào tạo lại?"
+  ],
+  "outline": [
+   "Mở bài: giới thiệu thay đổi, hai thái độ và ý kiến của bạn.",
+   "Thân bài 1: vì sao một số người hoan nghênh.",
+   "Thân bài 2: vì sao những người khác lo ngại.",
+   "Kết bài: ý kiến của bạn cùng điều kiện đi kèm."
+  ]
+ },
+ {
+  "id": "four-day-week",
+  "task": "task2",
+  "title": "Tuần làm bốn ngày",
+  "topic": "Công việc",
+  "level": 2,
+  "prompt": "Companies should let their staff work four days a week for the same pay. To what extent do you agree or disagree?",
+  "visual": null,
+  "image_description": "",
+  "questions": [
+   "Năng suất có thể giữ nguyên trong bốn ngày không?",
+   "Ngành nào khó áp dụng, ví dụ bệnh viện hay nhà hàng?",
+   "Bạn đồng ý hoàn toàn hay chỉ một phần?"
+  ],
+  "outline": [
+   "Mở bài: diễn đạt lại đề và nêu mức độ đồng ý.",
+   "Thân bài 1: lợi ích cho nhân viên hoặc công ty, có ví dụ.",
+   "Thân bài 2: lý do thứ hai, hoặc giới hạn của ý tưởng.",
+   "Kết bài: khẳng định lại quan điểm."
+  ]
+ },
+ {
+  "id": "sugar-tax",
+  "task": "task2",
+  "title": "Thuế đồ uống có đường",
+  "topic": "Sức khỏe",
+  "level": 3,
+  "prompt": "Governments should put a high tax on sugary drinks in order to improve public health. To what extent do you agree or disagree?",
+  "visual": null,
+  "image_description": "",
+  "questions": [
+   "Giá cao có thật sự làm người ta uống ít đi không?",
+   "Khoản thuế này ảnh hưởng đến ai nhiều nhất?",
+   "Có cách nào hiệu quả hơn hoặc nên đi kèm không?"
+  ],
+  "outline": [
+   "Mở bài: diễn đạt lại đề và nêu quan điểm.",
+   "Thân bài 1: lý do chính, giải thích thuế thay đổi hành vi ra sao.",
+   "Thân bài 2: ý ngược lại và cách bạn trả lời, hoặc lý do thứ hai.",
+   "Kết bài: tóm lại quan điểm và lý do."
+  ]
+ },
+ {
+  "id": "travel-to-work",
+  "task": "task1",
+  "title": "Đi làm bằng gì",
+  "topic": "Đô thị",
+  "level": 1,
+  "prompt": "The line graph shows how people in one city travelled to work between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "type": "line",
+   "title": "Main way of travelling to work in one city",
+   "unit": "%",
+   "x": [
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020"
+   ],
+   "series": [
+    {
+     "name": "Car",
+     "values": [
+      62,
+      58,
+      51,
+      45,
+      38
+     ]
+    },
+    {
+     "name": "Bus",
+     "values": [
+      24,
+      25,
+      24,
+      26,
+      25
+     ]
+    },
+    {
+     "name": "Bicycle",
+     "values": [
+      4,
+      7,
+      14,
+      20,
+      27
+     ]
+    }
+   ]
+  },
+  "image_description": "Main way of travelling to work in one city. Car: 62% in 2000, 58% in 2005, 51% in 2010, 45% in 2015, 38% in 2020. Bus: 24% in 2000, 25% in 2005, 24% in 2010, 26% in 2015, 25% in 2020. Bicycle: 4% in 2000, 7% in 2005, 14% in 2010, 20% in 2015, 27% in 2020.",
+  "questions": [
+   "Đường nào tăng, đường nào giảm, đường nào gần như đứng yên?",
+   "Phương tiện nào cao nhất ở đầu và ở cuối giai đoạn?",
+   "Có hai đường nào cắt nhau không?"
+  ],
+  "outline": [
+   "Mở bài: một câu nói hình cho biết điều gì, ở đâu, khi nào.",
+   "Tổng quan: hai đặc điểm lớn nhất, chưa cần số liệu.",
+   "Chi tiết 1: ô tô, với số đầu và số cuối.",
+   "Chi tiết 2: xe đạp và xe buýt, so sánh với nhau."
+  ]
+ },
+ {
+  "id": "library-visits",
+  "task": "task1",
+  "title": "Lượt đến thư viện",
+  "topic": "Giáo dục",
+  "level": 2,
+  "prompt": "The line graph shows the number of visits to two public libraries between 2012 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "type": "line",
+   "title": "Visits per year to two public libraries",
+   "unit": "thousand",
+   "x": [
+    "2012",
+    "2014",
+    "2016",
+    "2018",
+    "2020",
+    "2022"
+   ],
+   "series": [
+    {
+     "name": "Central Library",
+     "values": [
+      90,
+      94,
+      98,
+      95,
+      40,
+      78
+     ]
+    },
+    {
+     "name": "Riverside Library",
+     "values": [
+      30,
+      36,
+      45,
+      55,
+      25,
+      60
+     ]
+    }
+   ]
+  },
+  "image_description": "Visits per year to two public libraries. Central Library: 90 thousand in 2012, 94 thousand in 2014, 98 thousand in 2016, 95 thousand in 2018, 40 thousand in 2020, 78 thousand in 2022. Riverside Library: 30 thousand in 2012, 36 thousand in 2014, 45 thousand in 2016, 55 thousand in 2018, 25 thousand in 2020, 60 thousand in 2022.",
+  "questions": [
+   "Có năm nào cả hai thư viện cùng thay đổi mạnh không?",
+   "Khoảng cách giữa hai thư viện rộng ra hay hẹp lại?",
+   "Thư viện nào cuối giai đoạn cao hơn lúc đầu?"
+  ],
+  "outline": [
+   "Mở bài: một câu nói hình cho biết điều gì, ở đâu, khi nào.",
+   "Tổng quan: hai đặc điểm lớn nhất, chưa cần số liệu.",
+   "Chi tiết 1: giai đoạn 2012 đến 2018.",
+   "Chi tiết 2: năm 2020 và mức phục hồi năm 2022."
+  ]
+ },
+ {
+  "id": "household-recycling",
+  "task": "task1",
+  "title": "Tỉ lệ tái chế",
+  "topic": "Môi trường",
+  "level": 1,
+  "prompt": "The bar chart compares the share of four materials that was recycled in one country in 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "type": "bar",
+   "title": "Share of each material that was recycled",
+   "unit": "%",
+   "x": [
+    "Paper",
+    "Glass",
+    "Metal",
+    "Plastic"
+   ],
+   "series": [
+    {
+     "name": "2010",
+     "values": [
+      55,
+      48,
+      40,
+      12
+     ]
+    },
+    {
+     "name": "2020",
+     "values": [
+      72,
+      62,
+      43,
+      25
+     ]
+    }
+   ]
+  },
+  "image_description": "Share of each material that was recycled. 2010: 55% for Paper, 48% for Glass, 40% for Metal, 12% for Plastic. 2020: 72% for Paper, 62% for Glass, 43% for Metal, 25% for Plastic.",
+  "questions": [
+   "Vật liệu nào được tái chế nhiều nhất ở cả hai năm?",
+   "Vật liệu nào tăng nhiều nhất và ít nhất?",
+   "Nhựa khác các vật liệu còn lại ở điểm nào?"
+  ],
+  "outline": [
+   "Mở bài: một câu nói hình cho biết điều gì, ở đâu, khi nào.",
+   "Tổng quan: hai đặc điểm lớn nhất, chưa cần số liệu.",
+   "Chi tiết 1: giấy và thủy tinh, hai mức cao nhất.",
+   "Chi tiết 2: kim loại và nhựa, so sánh mức tăng."
+  ]
+ },
+ {
+  "id": "screen-time",
+  "task": "task1",
+  "title": "Thời gian dùng màn hình",
+  "topic": "Công nghệ",
+  "level": 2,
+  "prompt": "The bar chart shows how many hours per week three age groups spent on four online activities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "type": "bar",
+   "title": "Hours per week spent on online activities",
+   "unit": "hours",
+   "x": [
+    "Messaging",
+    "Video",
+    "Games",
+    "News"
+   ],
+   "series": [
+    {
+     "name": "Age 16 to 24",
+     "values": [
+      12,
+      14,
+      9,
+      2
+     ]
+    },
+    {
+     "name": "Age 25 to 44",
+     "values": [
+      9,
+      8,
+      5,
+      4
+     ]
+    },
+    {
+     "name": "Age 45 to 64",
+     "values": [
+      6,
+      5,
+      2,
+      7
+     ]
+    }
+   ]
+  },
+  "image_description": "Hours per week spent on online activities. Age 16 to 24: 12 hours for Messaging, 14 hours for Video, 9 hours for Games, 2 hours for News. Age 25 to 44: 9 hours for Messaging, 8 hours for Video, 5 hours for Games, 4 hours for News. Age 45 to 64: 6 hours for Messaging, 5 hours for Video, 2 hours for Games, 7 hours for News.",
+  "questions": [
+   "Hoạt động nào giảm dần theo tuổi?",
+   "Hoạt động nào đi ngược xu hướng đó?",
+   "Nên nhóm theo hoạt động hay theo độ tuổi thì dễ so sánh hơn?"
+  ],
+  "outline": [
+   "Mở bài: một câu nói hình cho biết điều gì, ở đâu, khi nào.",
+   "Tổng quan: hai đặc điểm lớn nhất, chưa cần số liệu.",
+   "Chi tiết 1: nhắn tin, video và trò chơi theo tuổi.",
+   "Chi tiết 2: tin tức, hoạt động có xu hướng ngược lại."
+  ]
+ },
+ {
+  "id": "water-use",
+  "task": "task1",
+  "title": "Nước dùng trong nhà",
+  "topic": "Môi trường",
+  "level": 1,
+  "prompt": "The pie chart shows how water is used in an average home in one country. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "type": "pie",
+   "title": "Household water use",
+   "unit": "%",
+   "x": [
+    "Showers and baths",
+    "Toilets",
+    "Laundry",
+    "Kitchen",
+    "Garden"
+   ],
+   "series": [
+    {
+     "name": "Share",
+     "values": [
+      34,
+      26,
+      18,
+      14,
+      8
+     ]
+    }
+   ]
+  },
+  "image_description": "Household water use. Share: 34% for Showers and baths, 26% for Toilets, 18% for Laundry, 14% for Kitchen, 8% for Garden.",
+  "questions": [
+   "Hai phần lớn nhất cộng lại chiếm khoảng bao nhiêu?",
+   "Phần nào nhỏ nhất?",
+   "Bạn có thể gộp các mục nào thành một nhóm?"
+  ],
+  "outline": [
+   "Mở bài: một câu nói hình cho biết điều gì, ở đâu, khi nào.",
+   "Tổng quan: hai đặc điểm lớn nhất, chưa cần số liệu.",
+   "Chi tiết 1: các mục trong phòng tắm.",
+   "Chi tiết 2: giặt giũ, bếp và vườn."
+  ]
+ },
+ {
+  "id": "job-satisfaction",
+  "task": "task1",
+  "title": "Điều nhân viên coi trọng",
+  "topic": "Công việc",
+  "level": 3,
+  "prompt": "The table shows the percentage of employees in four industries who said that each factor was very important to them. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "type": "table",
+   "title": "Employees who called each factor very important",
+   "unit": "%",
+   "x": [
+    "Healthcare",
+    "Technology",
+    "Retail",
+    "Education"
+   ],
+   "series": [
+    {
+     "name": "Salary",
+     "values": [
+      64,
+      71,
+      78,
+      55
+     ]
+    },
+    {
+     "name": "Flexible hours",
+     "values": [
+      58,
+      75,
+      66,
+      49
+     ]
+    },
+    {
+     "name": "Training",
+     "values": [
+      61,
+      68,
+      32,
+      63
+     ]
+    },
+    {
+     "name": "Job security",
+     "values": [
+      80,
+      45,
+      70,
+      77
+     ]
+    }
+   ]
+  },
+  "image_description": "Employees who called each factor very important. Salary: 64% for Healthcare, 71% for Technology, 78% for Retail, 55% for Education. Flexible hours: 58% for Healthcare, 75% for Technology, 66% for Retail, 49% for Education. Training: 61% for Healthcare, 68% for Technology, 32% for Retail, 63% for Education. Job security: 80% for Healthcare, 45% for Technology, 70% for Retail, 77% for Education.",
+  "questions": [
+   "Mỗi ngành coi trọng điều gì nhất?",
+   "Ngành nào khác hẳn các ngành còn lại?",
+   "Con số nào thấp nhất cả bảng?"
+  ],
+  "outline": [
+   "Mở bài: một câu nói hình cho biết điều gì, ở đâu, khi nào.",
+   "Tổng quan: hai đặc điểm lớn nhất, chưa cần số liệu.",
+   "Chi tiết 1: hai ngành coi trọng sự ổn định công việc.",
+   "Chi tiết 2: công nghệ và bán lẻ, những điểm khác biệt."
+  ]
+ },
+ {
+  "id": "exercise-habits",
+  "task": "task1",
+  "title": "Thói quen tập thể dục",
+  "topic": "Sức khỏe",
+  "level": 2,
+  "prompt": "The table compares how often adults in three towns exercised in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "type": "table",
+   "title": "How often adults exercised in 2023",
+   "unit": "%",
+   "x": [
+    "Every day",
+    "Two or three times a week",
+    "Once a week",
+    "Never"
+   ],
+   "series": [
+    {
+     "name": "Ashford Bay",
+     "values": [
+      22,
+      41,
+      20,
+      17
+     ]
+    },
+    {
+     "name": "Millbrook",
+     "values": [
+      12,
+      30,
+      25,
+      33
+     ]
+    },
+    {
+     "name": "Stonehill",
+     "values": [
+      15,
+      36,
+      28,
+      21
+     ]
+    }
+   ]
+  },
+  "image_description": "How often adults exercised in 2023. Ashford Bay: 22% for Every day, 41% for Two or three times a week, 20% for Once a week, 17% for Never. Millbrook: 12% for Every day, 30% for Two or three times a week, 25% for Once a week, 33% for Never. Stonehill: 15% for Every day, 36% for Two or three times a week, 28% for Once a week, 21% for Never.",
+  "questions": [
+   "Câu trả lời nào phổ biến nhất ở cả ba thị trấn hay chỉ ở hai?",
+   "Thị trấn nào năng động nhất, dựa vào số nào?",
+   "Thị trấn nào có tỉ lệ không tập cao nhất?"
+  ],
+  "outline": [
+   "Mở bài: một câu nói hình cho biết điều gì, ở đâu, khi nào.",
+   "Tổng quan: hai đặc điểm lớn nhất, chưa cần số liệu.",
+   "Chi tiết 1: thị trấn năng động nhất.",
+   "Chi tiết 2: hai thị trấn còn lại, so sánh với nhau."
+  ]
+ },
+ {
+  "id": "making-paper",
+  "task": "task1",
+  "title": "Quy trình tái chế giấy",
+  "topic": "Môi trường",
+  "level": 3,
+  "prompt": "The diagram shows how used paper is turned into new paper. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "visual": {
+   "type": "process",
+   "title": "How used paper is recycled",
+   "unit": "",
+   "x": [
+    "Collection from homes",
+    "Sorting by quality",
+    "Mixing with water",
+    "Cleaning and removing ink",
+    "Pressing and drying",
+    "Rolling into new sheets"
+   ],
+   "series": []
+  },
+  "image_description": "How used paper is recycled. The stages are: (a) Collection from homes; (b) Sorting by quality; (c) Mixing with water; (d) Cleaning and removing ink; (e) Pressing and drying; (f) Rolling into new sheets.",
+  "questions": [
+   "Quy trình có mấy bước, bắt đầu và kết thúc ở đâu?",
+   "Bước nào nên viết ở thể bị động?",
+   "Có thể chia các bước thành hai giai đoạn thế nào?"
+  ],
+  "outline": [
+   "Mở bài: một câu nói sơ đồ mô tả quy trình gì.",
+   "Tổng quan: số bước, điểm bắt đầu và điểm kết thúc.",
+   "Chi tiết 1: từ thu gom đến trộn với nước.",
+   "Chi tiết 2: từ làm sạch đến cuộn thành giấy mới."
+  ]
+ }
+]

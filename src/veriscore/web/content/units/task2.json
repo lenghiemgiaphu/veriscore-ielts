@@ -1,0 +1,995 @@
+{
+  "id": "task2",
+  "title": "Viết Task 2",
+  "summary": "Đi từ mở bài tới kết luận: nêu quan điểm, viết đoạn, phát triển ý và trả lời đủ đề.",
+  "lessons": [
+    {
+      "id": "t2-thesis",
+      "title": "Mở bài với quan điểm rõ ràng",
+      "goal": "Bạn viết được mở bài hai câu: diễn đạt lại đề và nêu quan điểm.",
+      "minutes": 8,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Đọc đề bên dưới, rồi chọn câu cho bạn biết ngay người viết nghĩ gì.",
+          "passage": "Some people believe that every household should be charged according to how much rubbish it throws away. To what extent do you agree or disagree?",
+          "options": [
+            {
+              "text": "Rubbish is a serious problem in many countries, and people often talk about it.",
+              "feedback": "Câu này chỉ nói rác là vấn đề. Người viết có ủng hộ việc thu phí hay không thì ta chưa biết."
+            },
+            {
+              "text": "There are good and bad sides to this question, so opinions are divided.",
+              "feedback": "Câu này nói người khác nghĩ khác nhau, nhưng giấu ý kiến của chính người viết."
+            },
+            {
+              "text": "In my view, asking people to pay for the waste they create is fair.",
+              "correct": true,
+              "feedback": "Đúng. “In my view” và “is fair” cho biết người viết đứng về phía nào."
+            }
+          ],
+          "explain": "Người đọc nên biết quan điểm của bạn ngay trong mở bài, không phải chờ tới kết luận."
+        },
+        {
+          "kind": "info",
+          "title": "Mở bài chỉ cần hai việc",
+          "body": "Việc thứ nhất: **paraphrase**, tức là diễn đạt lại đề bằng lời của bạn mà giữ nguyên nghĩa.\n\nViệc thứ hai: **thesis**, tức là câu nêu quan điểm của cả bài. Các thân bài phía sau đều phải phục vụ câu này."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **thesis** trong mở bài này.",
+          "segments": [
+            {
+              "text": "It is sometimes suggested that families should pay for rubbish collection by weight.",
+              "feedback": "Đây là câu paraphrase: nó kể lại ý kiến trong đề, chưa phải ý kiến người viết."
+            },
+            {
+              "text": "In some towns, everyone currently pays the same fee.",
+              "feedback": "Câu này cho thêm bối cảnh, không nêu quan điểm."
+            },
+            {
+              "text": "I completely agree with this proposal because it rewards people who waste less.",
+              "correct": true,
+              "feedback": "Đúng. Câu này có quan điểm (completely agree) và lý do chính."
+            }
+          ],
+          "explain": "Để tìm thesis, hãy hỏi: câu nào trả lời trực tiếp câu hỏi của đề? *It is suggested that* là ý của người khác, *I agree* là ý của bạn."
+        },
+        {
+          "kind": "match",
+          "prompt": "Muốn paraphrase, bạn cần những cách nói tương đương. Nối các cụm có nghĩa gần nhau nhất.",
+          "pairs": [
+            [
+              "throw away rubbish",
+              "dispose of waste"
+            ],
+            [
+              "every household",
+              "each home"
+            ],
+            [
+              "be charged",
+              "have to pay"
+            ],
+            [
+              "according to how much",
+              "based on the amount"
+            ]
+          ],
+          "explain": "Hãy đổi cả cụm thay vì đổi từng từ. Từ khóa nào không có cách nói khác tự nhiên thì cứ giữ nguyên."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu nào paraphrase đề tốt nhất: đổi cách nói nhưng giữ nguyên nghĩa?\n\nĐề: *every household should be charged according to how much rubbish it throws away*",
+          "options": [
+            {
+              "text": "It is argued that each home should pay for waste collection based on the amount it produces.",
+              "correct": true,
+              "feedback": "Đúng. Từ ngữ đã đổi nhưng vẫn là: ai xả nhiều thì trả nhiều."
+            },
+            {
+              "text": "It is argued that each home should be asked to reduce the amount of waste it produces every year.",
+              "feedback": "Nghĩa đã đổi: đề nói về trả tiền theo lượng rác, câu này nói về việc giảm rác."
+            },
+            {
+              "text": "It is argued that every household should be charged according to how much rubbish it throws away.",
+              "feedback": "Phần sau “argued that” chép nguyên văn đề, nên chưa cho thấy vốn từ của bạn."
+            },
+            {
+              "text": "It is argued that only large homes should pay for the collection of the waste they produce.",
+              "feedback": "“Only large homes” là ý mới. Đề nói về mọi hộ gia đình."
+            }
+          ],
+          "explain": "Kiểm tra paraphrase bằng hai câu hỏi: nghĩa có còn nguyên không, và mình có đang chép lại đề không?"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành một thesis có quan điểm và lý do.",
+          "template": "I ___ agree with this idea ___ it would encourage families to recycle.",
+          "answers": [
+            "strongly",
+            "because"
+          ],
+          "distractors": [
+            "strong",
+            "although",
+            "despite"
+          ],
+          "explain": "Trước động từ *agree* cần trạng từ, nên là *strongly*. *Because* dẫn vào lý do, còn *although* và *despite* dẫn vào điều trái ngược."
+        },
+        {
+          "kind": "info",
+          "title": "Đồng ý một phần vẫn được",
+          "body": "Bạn không bắt buộc phải đồng ý hoặc phản đối hoàn toàn. Đồng ý một phần vẫn là quan điểm rõ, miễn là bạn nói được **đồng ý ở điểm nào** và **không đồng ý ở điểm nào**.",
+          "example": "I agree that the fee is fair in cities, but I do not think it would work in remote villages."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu nào là một thesis “đồng ý một phần” **rõ ràng**?",
+          "options": [
+            {
+              "text": "I agree and disagree with this idea at the same time.",
+              "feedback": "Người đọc không biết bạn đồng ý điểm nào, phản đối điểm nào."
+            },
+            {
+              "text": "I partly agree: the fee is fair, but poorer families need a discount.",
+              "correct": true,
+              "feedback": "Đúng. Đồng ý với khoản phí, nhưng thêm một giới hạn cụ thể."
+            },
+            {
+              "text": "It may be a good idea or a bad idea, as it depends on many different things.",
+              "feedback": "“Depends on many different things” mà không nói điều gì cụ thể thì chưa phải quan điểm."
+            }
+          ],
+          "explain": "Quan điểm trung gian cần một ranh giới cụ thể: với ai, ở đâu, hoặc trong điều kiện nào."
+        },
+        {
+          "kind": "order",
+          "prompt": "Ghép các mảnh thành một mở bài hai câu.",
+          "items": [
+            "It is often argued",
+            "that homes should pay for each bag of rubbish.",
+            "While this may seem strict,",
+            "I support the policy",
+            "because it makes people think before they buy."
+          ],
+          "explain": "Câu đầu diễn đạt lại đề. Câu sau nhắc nhanh một ý ngược (*While this may seem strict*), rồi nêu quan điểm và lý do."
+        },
+        {
+          "kind": "write",
+          "prompt": "Đề mới: *Some people believe that all teenagers should learn to cook at school. To what extent do you agree or disagree?*\n\nViết mở bài hai câu tiếng Anh: paraphrase đề, rồi nêu thesis. Dùng một cụm như *I agree*, *I disagree* hoặc *in my view*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 20 từ",
+              "type": "min_words",
+              "value": 20
+            },
+            {
+              "label": "Có một cụm nêu quan điểm, như I agree hoặc in my view",
+              "type": "includes_any",
+              "value": [
+                "agree",
+                "disagree",
+                "I believe",
+                "I think",
+                "I support",
+                "I oppose",
+                "I feel",
+                "I am convinced",
+                "I would argue",
+                "in my view",
+                "in my opinion",
+                "my view",
+                "my opinion",
+                "from my perspective"
+              ]
+            },
+            {
+              "label": "Không chép nguyên cụm “all teenagers should learn to cook at school”",
+              "type": "excludes_all",
+              "value": [
+                "all teenagers should learn to cook at school"
+              ]
+            }
+          ],
+          "sample": "It is sometimes said that schools should teach every young person how to prepare meals. I strongly agree, because this skill helps teenagers become healthier and more independent.",
+          "explain": "Mẫu này đổi *teenagers* thành *every young person* và *cook* thành *prepare meals*. Thesis nêu sẵn hai ý, *healthier* và *more independent*, để viết hai thân bài."
+        }
+      ]
+    },
+    {
+      "id": "t2-paragraph",
+      "title": "Một đoạn, một ý chính",
+      "goal": "Bạn viết được topic sentence và giữ cho cả đoạn chỉ nói về ý đó.",
+      "minutes": 8,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Đoạn văn bên dưới bị mất câu đầu. Câu nào hợp nhất để mở đoạn?",
+          "passage": "[...] Residents who cannot afford a gym membership can train in their local park at no cost. A student, for instance, can use the equipment after class without worrying about monthly fees.",
+          "options": [
+            {
+              "text": "Outdoor gyms first appeared many years ago.",
+              "feedback": "Câu này báo trước một đoạn về lịch sử, nhưng các câu sau nói về chi phí."
+            },
+            {
+              "text": "Free outdoor gyms help people on low incomes stay fit.",
+              "correct": true,
+              "feedback": "Đúng. Cả hai câu sau đều cho thấy người ít tiền vẫn tập được."
+            },
+            {
+              "text": "For example, my uncle goes to the park near his house every morning.",
+              "feedback": "Một ví dụ không thể mở đoạn khi chưa có ý nào để minh họa."
+            },
+            {
+              "text": "Modern cities face many problems, such as noise, traffic and pollution.",
+              "feedback": "Quá rộng. Các câu sau không nói gì về tiếng ồn, giao thông hay ô nhiễm."
+            }
+          ],
+          "explain": "Câu mở đoạn tốt báo trước đúng nội dung các câu phía sau: không rộng hơn và không lệch đi."
+        },
+        {
+          "kind": "info",
+          "title": "Topic sentence là gì?",
+          "body": "**Topic sentence** (câu chủ đề) là câu nêu ý chính của đoạn. Trong bài IELTS, đặt nó ở đầu đoạn giúp người đọc theo ý dễ nhất.\n\nMột topic sentence tốt có **chủ đề** và **điều bạn muốn khẳng định**. Trong câu dưới, *night buses* là chủ đề, phần còn lại là điều khẳng định.",
+          "example": "Night buses make cities safer for young people."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Đoạn này có một câu lạc khỏi ý chính. Chạm vào câu đó.",
+          "segments": [
+            {
+              "text": "Learning a musical instrument teaches children patience.",
+              "feedback": "Đây là topic sentence. Các câu khác được đo theo câu này."
+            },
+            {
+              "text": "A difficult piece can take weeks of daily practice before it sounds right.",
+              "feedback": "Câu này giải thích vì sao trẻ phải kiên nhẫn."
+            },
+            {
+              "text": "Violins are usually more expensive than guitars.",
+              "correct": true,
+              "feedback": "Đúng câu này. Giá nhạc cụ không liên quan tới sự kiên nhẫn."
+            },
+            {
+              "text": "Children who keep going learn that progress comes slowly.",
+              "feedback": "Câu này quay lại ý kiên nhẫn: tiến bộ đến từ từ."
+            }
+          ],
+          "explain": "Cùng nhắc tới nhạc cụ chưa đủ. Mỗi câu phải phục vụ điều topic sentence khẳng định, ở đây là *patience*."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Bạn muốn viết một đoạn về lợi ích của xe buýt đêm cho người đi làm. Topic sentence nào có độ rộng vừa phải?",
+          "options": [
+            {
+              "text": "Transport is important in every modern society.",
+              "feedback": "Quá rộng. Câu này dẫn được tới hàng chục đoạn khác nhau, không riêng xe buýt đêm."
+            },
+            {
+              "text": "The number 12 bus leaves the central station at 11.40 p.m.",
+              "feedback": "Quá hẹp. Đây là một chi tiết, không còn gì để phát triển thành đoạn."
+            },
+            {
+              "text": "Night buses help late-shift workers get home safely.",
+              "correct": true,
+              "feedback": "Đúng. Đủ cụ thể để có hướng, đủ rộng để giải thích và cho ví dụ."
+            }
+          ],
+          "explain": "Hãy thử hỏi “Vì sao?” hoặc “Như thế nào?” sau câu của bạn. Nếu trả lời được bằng hai, ba câu thì độ rộng đã vừa."
+        },
+        {
+          "kind": "order",
+          "prompt": "Sắp xếp thành một đoạn văn hoàn chỉnh.",
+          "items": [
+            "Community gardens bring neighbours together.",
+            "People who share a garden have to agree on what to plant and who will water it.",
+            "These small decisions give them a reason to talk every week.",
+            "In one apartment block, for example, such conversations turned two families who had never met into close friends."
+          ],
+          "explain": "Đoạn đi từ ý chính, tới giải thích, rồi tới ví dụ. Các cụm *These small decisions* và *such conversations* chỉ ngược về câu ngay trước."
+        },
+        {
+          "kind": "match",
+          "prompt": "Nối mỗi topic sentence với chi tiết thuộc về đoạn đó.",
+          "pairs": [
+            [
+              "A four-day week gives parents more family time.",
+              "They can collect their children from school every Friday."
+            ],
+            [
+              "A four-day week reduces a company's running costs.",
+              "The office uses far less electricity on the day it closes."
+            ],
+            [
+              "A four-day week improves the quality of work.",
+              "Rested employees make fewer mistakes."
+            ]
+          ],
+          "explain": "Cùng một chủ đề có thể cho ba đoạn khác nhau. Phần khẳng định trong topic sentence quyết định chi tiết nào được vào đoạn."
+        },
+        {
+          "kind": "info",
+          "title": "Thử đặt tên cho đoạn",
+          "body": "Viết xong một đoạn, hãy thử đặt cho nó một cái tên khoảng ba tới năm chữ, ví dụ “xe buýt đêm an toàn”.\n\nNếu bạn phải dùng chữ “và” để ghép hai chuyện khác nhau, có lẽ đoạn đang chứa hai ý chính."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Đoạn bên dưới có vấn đề gì, và nên sửa thế nào?",
+          "passage": "Teaching every child to swim saves lives. Children who can float and stay calm are less likely to drown in rivers or lakes. Swimming pools are very expensive to run. Heating the water costs a small town a large part of its budget.",
+          "options": [
+            {
+              "text": "Có hai ý chính, nên chuyển ý chi phí sang đoạn khác.",
+              "correct": true,
+              "feedback": "Đúng. Hai câu đầu nói về an toàn, hai câu sau nói về tiền."
+            },
+            {
+              "text": "Có quá ít từ nối, nên thêm “moreover” trước mỗi câu.",
+              "feedback": "Từ nối không biến hai ý khác nhau thành một. Đoạn vẫn nói về hai chuyện."
+            },
+            {
+              "text": "Thiếu câu nêu ý chính, nên thêm “Swimming is popular” ở đầu.",
+              "feedback": "Câu đầu đã nêu một ý chính rõ ràng. Câu thêm vào còn chung chung hơn."
+            }
+          ],
+          "explain": "Khi ý chính đổi, hãy sang đoạn mới. Mỗi ý khi đó có đủ chỗ để được giải thích."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành topic sentence này.",
+          "template": "Street markets ___ local farmers ___ customers can buy fresh food directly from them.",
+          "answers": [
+            "benefit",
+            "because"
+          ],
+          "distractors": [
+            "benefits",
+            "beneficial",
+            "despite"
+          ],
+          "explain": "*Street markets* là số nhiều nên động từ là *benefit*, không có -s. Phần sau là một lý do có chủ ngữ và động từ, nên dùng *because*."
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết **một** topic sentence tiếng Anh cho đoạn văn về một lợi ích của các chuyến đi thực tế ở trường (*school trips*). Chưa đưa ví dụ vào câu này.",
+          "checks": [
+            {
+              "label": "Có ít nhất 7 từ",
+              "type": "min_words",
+              "value": 7
+            },
+            {
+              "label": "Có tối đa 30 từ",
+              "type": "max_words",
+              "value": 30
+            },
+            {
+              "label": "Có nhắc tới chuyến đi, như trip hoặc visit",
+              "type": "includes_any",
+              "value": [
+                "trip",
+                "trips",
+                "visit",
+                "visits",
+                "visiting",
+                "excursion",
+                "excursions",
+                "outing",
+                "outings",
+                "tour",
+                "tours",
+                "travel",
+                "travelling",
+                "traveling"
+              ]
+            },
+            {
+              "label": "Không có for example hoặc for instance",
+              "type": "excludes_all",
+              "value": [
+                "for example",
+                "for instance"
+              ]
+            }
+          ],
+          "sample": "School trips help students remember what they have learned in class.",
+          "explain": "Câu mẫu có chủ đề (*school trips*) và một khẳng định duy nhất (*help students remember*). Thử hỏi “Vì sao?” sau câu của bạn để xem có viết tiếp được không."
+        }
+      ]
+    },
+    {
+      "id": "t2-develop",
+      "title": "Phát triển ý thay vì liệt kê",
+      "goal": "Bạn biến một ý ngắn thành lời giải thích và ví dụ cụ thể.",
+      "minutes": 8,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Ba đoạn đều nói gọi video có ích cho người lớn tuổi. Đoạn nào thuyết phục nhất?",
+          "options": [
+            {
+              "text": "Video calls help older people. They are cheap, fast, modern, convenient and fun. They save time and money, and they are also easy, useful and good for everyone.",
+              "feedback": "Đoạn này có gần mười lợi ích nhưng không giải thích lợi ích nào. Đây là liệt kê."
+            },
+            {
+              "text": "Video calls make older people feel less lonely, because they can share daily life with relatives. My grandmother, for instance, joins our Sunday dinner from her village.",
+              "correct": true,
+              "feedback": "Đúng. Chỉ một ý, nhưng có lý do và một cảnh cụ thể để hình dung."
+            },
+            {
+              "text": "Video calls help older people. Many companies offer this service today. The first video phones were large and expensive, and very few families were able to buy one.",
+              "feedback": "Các câu sau kể về công ty và lịch sử điện thoại, không chứng minh lợi ích cho người lớn tuổi."
+            }
+          ],
+          "explain": "Một ý được phát triển kỹ thuyết phục hơn nhiều ý chỉ được gọi tên."
+        },
+        {
+          "kind": "info",
+          "title": "Hai câu hỏi để phát triển ý",
+          "body": "Sau mỗi ý chính, hãy tự hỏi:\n\n**Vì sao điều này đúng?** Câu trả lời là phần giải thích.\n\n**Cụ thể là ai, ở đâu, khi nào?** Câu trả lời là phần ví dụ.\n\nTrả lời được cả hai, bạn đã có phần thân của một đoạn văn."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào câu **giải thích lý do chung**, không phải ý chính và không phải ví dụ.",
+          "segments": [
+            {
+              "text": "Working at night can damage people's health.",
+              "feedback": "Đây là ý chính. Nó khẳng định, nhưng chưa nói vì sao."
+            },
+            {
+              "text": "The human body expects to rest after dark, so daytime sleep is often short and light.",
+              "correct": true,
+              "feedback": "Đúng. Câu này cho biết vì sao làm đêm có hại, đúng với hầu hết mọi người."
+            },
+            {
+              "text": "A nurse who goes to bed at 8 a.m., for example, may be woken by traffic after four hours.",
+              "feedback": "“For example” cho thấy đây là ví dụ: một người cụ thể trong một tình huống cụ thể."
+            }
+          ],
+          "explain": "Giải thích nói về cơ chế chung, ví dụ cho thấy cơ chế đó trong một trường hợp. Đoạn văn mạnh thường có cả hai."
+        },
+        {
+          "kind": "match",
+          "prompt": "Nối mỗi ý chính với lời giải thích của nó.",
+          "pairs": [
+            [
+              "Paper books improve concentration.",
+              "No notifications interrupt the reader."
+            ],
+            [
+              "Repairing phones is better than replacing them.",
+              "Fewer new devices have to be manufactured."
+            ],
+            [
+              "Team sports teach cooperation.",
+              "Nobody can win without relying on others."
+            ]
+          ],
+          "explain": "Hãy thử đặt *because* giữa hai vế. Nếu câu ghép hợp lý, bạn đã tìm đúng lời giải thích."
+        },
+        {
+          "kind": "order",
+          "prompt": "Sắp xếp đoạn văn này theo mạch: ý chính, giải thích, ví dụ, kết quả.",
+          "items": [
+            "Homestays bring income to rural villages.",
+            "Guests pay local families directly for rooms and meals, so the money does not go to large hotel chains.",
+            "A couple in a mountain village, for instance, might earn enough in summer to repair their house.",
+            "If that couple can live well at home, their children have less reason to leave for the city."
+          ],
+          "explain": "*That couple* chỉ có nghĩa khi *A couple* đã xuất hiện. Câu kết quả đẩy ví dụ thêm một bước: điều đó dẫn tới đâu?"
+        },
+        {
+          "kind": "fill",
+          "prompt": "Chọn từ nối cho phần giải thích và phần ví dụ.",
+          "template": "Trees lower the temperature of a street ___ their leaves block direct sunlight. ___, a shaded bus stop feels much cooler than one in the open.",
+          "answers": [
+            "because",
+            "For instance"
+          ],
+          "distractors": [
+            "so",
+            "although",
+            "However"
+          ],
+          "explain": "Lá che nắng là **nguyên nhân** làm phố mát, nên dùng *because*. Trạm xe buýt là một trường hợp cụ thể, nên dùng *For instance*."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Ý chính: *Language apps can keep learners motivated.* Ví dụ nào cụ thể và đúng ý nhất?",
+          "options": [
+            {
+              "text": "For example, a learner with a 50-day record is unlikely to skip a day.",
+              "correct": true,
+              "feedback": "Đúng. Ta thấy một người, một con số trên ứng dụng và lý do người đó tiếp tục."
+            },
+            {
+              "text": "For example, many people around the world use these apps and really like them.",
+              "feedback": "“Many people” và “like them” quá chung, chưa cho thấy điều gì giữ họ học tiếp."
+            },
+            {
+              "text": "For example, some learners prefer to join an evening class with a teacher.",
+              "feedback": "Ví dụ này nói về lớp học buổi tối, không phải ứng dụng."
+            },
+            {
+              "text": "For example, language apps have a number of advantages for their users.",
+              "feedback": "Đây là một ý chung khác có gắn “For example”, chưa phải ví dụ."
+            }
+          ],
+          "explain": "Chữ *For example* không tự tạo ra ví dụ. Ví dụ cần một người, một nơi hoặc một tình huống mà người đọc hình dung được."
+        },
+        {
+          "kind": "info",
+          "title": "Không cần bịa số liệu",
+          "body": "Ví dụ có thể là một tình huống quen thuộc hoặc giả định hợp lý, chẳng hạn “một sinh viên sống xa nhà”.\n\nBạn không cần bịa ra nghiên cứu hay phần trăm. Một tình huống đời thường, gắn chặt với ý chính, thường tự nhiên và dễ viết hơn.",
+          "example": "A student who lives far from home, for instance, may not have time to cook every evening."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Đoạn bên dưới còn yếu ở điểm nào?",
+          "passage": "Post offices should open on Sundays. This would be good for society. It would be very useful, and it would also be beneficial for many people.",
+          "options": [
+            {
+              "text": "Chưa có câu nào nêu ý chính.",
+              "feedback": "Câu đầu đã nêu ý chính: bưu điện nên mở cửa Chủ nhật."
+            },
+            {
+              "text": "Có quá nhiều ví dụ cụ thể.",
+              "feedback": "Đoạn này không có ví dụ nào. “Useful” và “beneficial” chỉ là lời khen chung."
+            },
+            {
+              "text": "Chưa nói vì sao mở Chủ nhật có ích.",
+              "correct": true,
+              "feedback": "Đúng. “Good”, “useful” và “beneficial” lặp một ý mà không cho lý do nào."
+            }
+          ],
+          "explain": "Các từ như *good*, *useful*, *beneficial* chỉ đánh giá. Hãy viết tiếp *because* để buộc mình đưa ra lý do."
+        },
+        {
+          "kind": "write",
+          "prompt": "Ý chính: *Owning a pet teaches children responsibility.*\n\nViết tiếp hai câu tiếng Anh. Câu một giải thích vì sao, dùng *because*, *since*, *as* hoặc *so*. Câu hai cho một ví dụ, dùng *for example* hoặc *for instance*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 20 từ",
+              "type": "min_words",
+              "value": 20
+            },
+            {
+              "label": "Có từ nối chỉ lý do hoặc kết quả, như because hoặc so",
+              "type": "includes_any",
+              "value": [
+                "because",
+                "since",
+                "as",
+                "so",
+                "therefore",
+                "means",
+                "due to",
+                "this is why",
+                "reason"
+              ]
+            },
+            {
+              "label": "Có cụm giới thiệu ví dụ, như for example",
+              "type": "includes_any",
+              "value": [
+                "for example",
+                "for instance",
+                "such as",
+                "as an example",
+                "an example",
+                "e.g."
+              ]
+            }
+          ],
+          "sample": "This is because an animal depends on its owner every day, even when the owner is tired. For example, a ten-year-old who has to feed a cat before school learns to plan the morning carefully.",
+          "explain": "Câu đầu trả lời “Vì sao?”, câu sau trả lời “Cụ thể là ai, khi nào?”. Đọc lại bài của bạn và thử tìm hai câu trả lời đó."
+        }
+      ]
+    },
+    {
+      "id": "t2-balance",
+      "title": "Trả lời đủ đề, giữ một quan điểm",
+      "goal": "Bạn trả lời mọi phần của câu hỏi và không tự mâu thuẫn giữa bài.",
+      "minutes": 8,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Đọc đề và dàn ý bên dưới. Phần nào của đề chưa được trả lời?",
+          "passage": "Many young people now learn about history from short videos instead of books. Why is this happening? Is it a positive or a negative development?\n\nBody 1: Videos are free and easy to find.\n\nBody 2: Videos are short enough to watch on the bus.",
+          "options": [
+            {
+              "text": "Vì sao người trẻ thích học bằng video ngắn",
+              "feedback": "Cả hai thân bài đều trả lời phần này: video miễn phí và xem được trên xe buýt."
+            },
+            {
+              "text": "Đây là thay đổi tích cực hay tiêu cực",
+              "correct": true,
+              "feedback": "Đúng. Dàn ý có hai lý do nhưng không có lời đánh giá nào."
+            },
+            {
+              "text": "Cách làm cho sách lịch sử hấp dẫn hơn",
+              "feedback": "Đề không hỏi giải pháp, nên thiếu phần này không sao."
+            }
+          ],
+          "explain": "Hai lý do hay cũng không thay được câu trả lời còn thiếu. Mỗi câu hỏi trong đề cần có chỗ riêng trong bài."
+        },
+        {
+          "kind": "info",
+          "title": "Đếm việc trước khi viết",
+          "body": "Trước khi viết, hãy đếm xem đề giao mấy việc, rồi ghi mỗi việc cạnh một đoạn trong dàn ý.\n\nCác phần không cần dài bằng nhau, nhưng phần nào cũng cần được **phát triển**, không chỉ nhắc bằng một câu ở cuối bài."
+        },
+        {
+          "kind": "match",
+          "prompt": "Đề về du lịch có thể hỏi nhiều kiểu. Nối mỗi câu hỏi với câu trả lời đúng trọng tâm.",
+          "pairs": [
+            [
+              "Why do small beach towns attract so many visitors?",
+              "Cheap flights have made weekend trips affordable."
+            ],
+            [
+              "What problems does this cause?",
+              "Rubbish piles up faster than it can be collected."
+            ],
+            [
+              "What can be done about it?",
+              "Councils could limit the number of visitors per day."
+            ],
+            [
+              "Is tourism still positive overall?",
+              "In general, the jobs it creates are worth these costs."
+            ]
+          ],
+          "explain": "Bốn câu trả lời cùng chủ đề nhưng làm bốn việc khác nhau: nguyên nhân, vấn đề, giải pháp và đánh giá."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Người viết đổi ý giữa chừng. Chạm vào câu mâu thuẫn với quan điểm ở câu đầu.",
+          "segments": [
+            {
+              "text": "In my view, supermarkets should stop selling bottled water.",
+              "feedback": "Đây là quan điểm gốc. Hãy tìm câu đi ngược lại nó."
+            },
+            {
+              "text": "Empty plastic bottles often end up in rivers and seas.",
+              "feedback": "Đây là một lý do để ngừng bán, nên nó ủng hộ quan điểm."
+            },
+            {
+              "text": "Filling a reusable bottle at home is also much cheaper.",
+              "feedback": "Câu này cho thấy có cách thay thế tốt hơn, vẫn cùng phía với quan điểm."
+            },
+            {
+              "text": "For these reasons, shops should be free to sell as much bottled water as they like.",
+              "correct": true,
+              "feedback": "Đúng câu này. Bài đang muốn ngừng bán thì lại kết luận nên bán thoải mái."
+            }
+          ],
+          "explain": "Trước khi nộp bài, hãy đọc riêng thesis, các topic sentence và kết luận. Chúng phải cùng chỉ về một hướng."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Quan điểm: *Cities should build more bike lanes.* Câu nào nhắc tới ý ngược lại mà **vẫn giữ** quan điểm?",
+          "options": [
+            {
+              "text": "Bike lanes are useful, but cities should spend this money on car parks.",
+              "feedback": "Vế sau “but” là ý chính của câu, và nó chuyển sang ủng hộ bãi đỗ xe."
+            },
+            {
+              "text": "Some people like bike lanes, while others do not.",
+              "feedback": "Câu này kể hai phía nhưng không cho biết người viết đứng ở đâu."
+            },
+            {
+              "text": "Although bike lanes take up road space, they are worth building.",
+              "correct": true,
+              "feedback": "Đúng. Nhược điểm nằm ở vế “although”, quan điểm nằm ở vế chính."
+            }
+          ],
+          "explain": "Đặt ý ngược vào vế *although* hoặc *while*, và đặt ý của bạn vào vế chính. Người đọc sẽ nhớ vế chính."
+        },
+        {
+          "kind": "order",
+          "prompt": "Sắp xếp đoạn văn: nêu ý kiến trái ngược, công nhận một phần, rồi đưa lập luận của người viết.",
+          "items": [
+            "Some parents argue that video games waste children's time.",
+            "This can be true when a child plays alone for hours.",
+            "However, games played in teams teach planning and communication.",
+            "I therefore believe that playing for a limited time is beneficial."
+          ],
+          "explain": "Nhắc tới ý ngược không làm bài yếu đi. Nó chỉ gây rối khi bạn không quay lại với quan điểm của mình."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành câu nhượng bộ này.",
+          "template": "___ online classes are convenient, I ___ believe that young children learn best face to face.",
+          "answers": [
+            "Although",
+            "still"
+          ],
+          "distractors": [
+            "Despite",
+            "However",
+            "Because"
+          ],
+          "explain": "*Although* đứng trước mệnh đề có chủ ngữ và động từ. *Despite* cần danh từ hoặc V-ing, còn *However* không nối hai mệnh đề theo cách này. *Because* không hợp vì sự tiện lợi không phải là lý do để chọn học trực tiếp."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Thesis: *I completely disagree that all exams should be taken on computers.* Những ý nào hợp với thesis này? Chọn tất cả đáp án đúng.",
+          "options": [
+            {
+              "text": "Slow typists would be treated unfairly.",
+              "correct": true,
+              "feedback": "Đúng. Đây là một lý do để phản đối việc bắt buộc thi trên máy."
+            },
+            {
+              "text": "Computers can mark answers faster than teachers.",
+              "feedback": "Đây là lợi ích của thi trên máy, nên nó kéo bài về phía ngược lại."
+            },
+            {
+              "text": "Most offices now depend on computers.",
+              "feedback": "Câu này nói về văn phòng, không nói thi trên máy tốt hay xấu."
+            },
+            {
+              "text": "Some rural schools do not have enough machines.",
+              "correct": true,
+              "feedback": "Đúng. Thiếu máy là lý do không nên bắt buộc mọi kỳ thi."
+            }
+          ],
+          "explain": "Khi thesis dùng *completely*, cả hai thân bài nên cùng phía. Nếu bạn muốn viết về lợi ích, hãy đổi thesis thành đồng ý một phần."
+        },
+        {
+          "kind": "write",
+          "prompt": "Đề: *More people are continuing to work after the usual retirement age. Why is this happening? Is it a positive or a negative development?*\n\nViết 2 đến 3 câu tiếng Anh trả lời **cả hai** câu hỏi. Dùng một từ chỉ lý do như *because*, và dùng *positive* hoặc *negative*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 20 từ",
+              "type": "min_words",
+              "value": 20
+            },
+            {
+              "label": "Có từ chỉ lý do, như because, reason hoặc due to",
+              "type": "includes_any",
+              "value": [
+                "because",
+                "since",
+                "as",
+                "due to",
+                "owing to",
+                "reason",
+                "reasons",
+                "cause",
+                "causes",
+                "caused by",
+                "result",
+                "so",
+                "thanks to"
+              ]
+            },
+            {
+              "label": "Có từ đánh giá, như positive, negative hoặc benefit",
+              "type": "includes_any",
+              "value": [
+                "positive",
+                "negative",
+                "good",
+                "bad",
+                "beneficial",
+                "benefit",
+                "benefits",
+                "harmful",
+                "welcome",
+                "worrying",
+                "advantage",
+                "advantages",
+                "disadvantage",
+                "disadvantages",
+                "drawback",
+                "drawbacks"
+              ]
+            }
+          ],
+          "sample": "Many older people keep working because living costs are rising and they are healthier than before. I see this as a positive development, since companies can keep their most experienced staff.",
+          "explain": "Câu đầu trả lời *why*, câu sau trả lời *positive or negative*. Khi viết cả bài, mỗi câu này có thể mở ra một thân bài."
+        }
+      ]
+    },
+    {
+      "id": "t2-conclusion",
+      "title": "Kết bài gọn và khớp",
+      "goal": "Bạn viết được kết luận nhắc lại quan điểm và tóm tắt lý do, không thêm ý mới.",
+      "minutes": 7,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bài viết có thesis và hai ý chính như bên dưới. Kết luận nào khớp nhất?",
+          "passage": "Thesis: Governments should spend more on trains than on airports.\n\nIdea 1: Trains cause less pollution.\n\nIdea 2: Stations are in city centres, so journeys are easier.",
+          "options": [
+            {
+              "text": "In conclusion, trains deserve more funding because they are cleaner and more convenient.",
+              "correct": true,
+              "feedback": "Đúng. Quan điểm được nhắc lại, “cleaner” ứng với ý 1 và “more convenient” ứng với ý 2."
+            },
+            {
+              "text": "In conclusion, airports should also offer better restaurants and cheaper parking.",
+              "feedback": "Nhà hàng và chỗ đỗ xe chưa từng xuất hiện trong bài. Đây là các ý mới."
+            },
+            {
+              "text": "In conclusion, this is an important topic that everybody should think about.",
+              "feedback": "Câu này gắn vào bài nào cũng được, nên nó không cho biết bài này kết luận gì."
+            }
+          ],
+          "explain": "Kết luận phải là kết luận **của bài này**. Nếu đặt sang một bài khác mà vẫn vừa, nó còn quá chung chung."
+        },
+        {
+          "kind": "info",
+          "title": "Kết bài làm hai việc",
+          "body": "**Nhắc lại quan điểm** bằng cách nói khác, và **tóm tắt** các lý do chính.\n\nMột hoặc hai câu là đủ. Nếu lúc này bạn chợt nghĩ ra một ý hay, đừng thêm vào kết bài vì không còn chỗ để giải thích nó."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Hai thân bài đã nói: học sơ cứu giúp cứu người và giúp học sinh tự tin. Chạm vào phần **không** nên có trong kết luận này.",
+          "segments": [
+            {
+              "text": "To conclude, I am convinced that first aid should be taught in every school.",
+              "feedback": "Câu này nhắc lại quan điểm, đúng việc của kết luận."
+            },
+            {
+              "text": "It can save lives and give teenagers confidence in an emergency.",
+              "feedback": "Câu này tóm tắt đúng hai ý đã viết ở thân bài."
+            },
+            {
+              "text": "Schools should also offer driving lessons in the final year.",
+              "correct": true,
+              "feedback": "Đúng câu này. Học lái xe là ý hoàn toàn mới, chưa được giải thích ở đâu."
+            }
+          ],
+          "explain": "Từ *also* trong kết luận là dấu hiệu nên kiểm tra lại: bạn đang tóm tắt hay đang thêm ý?"
+        },
+        {
+          "kind": "match",
+          "prompt": "Kết luận nên nhắc lại ý bằng cách nói khác. Nối các cụm có nghĩa gần nhau nhất.",
+          "pairs": [
+            [
+              "reduces air pollution",
+              "makes the air cleaner"
+            ],
+            [
+              "costs families less",
+              "is more affordable for households"
+            ],
+            [
+              "helps people stay active",
+              "encourages regular exercise"
+            ],
+            [
+              "creates jobs",
+              "provides employment"
+            ]
+          ],
+          "explain": "Đổi động từ hoặc đổi góc nhìn (*less pollution* thành *cleaner air*) giúp bạn tóm tắt mà không chép lại thân bài."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành **câu kết luận** của một bài về robot.",
+          "template": "___, although robots can do repetitive jobs, human workers remain essential ___ they can deal with unexpected problems.",
+          "answers": [
+            "In conclusion",
+            "because"
+          ],
+          "distractors": [
+            "For example",
+            "despite",
+            "unless"
+          ],
+          "explain": "*In conclusion* báo hiệu phần cuối bài. *Because* dẫn vào lý do con người vẫn cần thiết."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Thesis: *I partly agree that tourists should pay an entry fee, but only in fragile natural areas.* Kết luận nào giữ đúng quan điểm này?",
+          "options": [
+            {
+              "text": "In conclusion, entry fees are unfair and should be removed.",
+              "feedback": "Thesis ủng hộ thu phí ở một số nơi, còn câu này phản đối hoàn toàn."
+            },
+            {
+              "text": "In conclusion, all tourist attractions should charge visitors an entry fee.",
+              "feedback": "Câu này mất giới hạn “only in fragile natural areas” và thành đồng ý hoàn toàn."
+            },
+            {
+              "text": "In conclusion, entry fees make sense only where nature is at risk.",
+              "correct": true,
+              "feedback": "Đúng. “Only where nature is at risk” giữ lại giới hạn đã nêu trong thesis."
+            }
+          ],
+          "explain": "Với quan điểm một phần, kết luận phải giữ cả phần giới hạn. Hãy đặt thesis và kết luận cạnh nhau để so sánh."
+        },
+        {
+          "kind": "order",
+          "prompt": "Ghép các mảnh thành một câu kết luận.",
+          "items": [
+            "To conclude,",
+            "while open-plan offices save space,",
+            "I believe that private rooms are better",
+            "because they help staff concentrate",
+            "and keep sensitive conversations confidential."
+          ],
+          "explain": "Mạch câu: tín hiệu kết luận, ý ngược ngắn gọn, quan điểm, rồi hai lý do nối bằng *and*."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Bài viết lập luận rằng nên đưa internet tốt về các làng quê. Câu cuối nào hợp lý nhất?",
+          "options": [
+            {
+              "text": "With reliable internet, poverty in rural areas will disappear forever.",
+              "feedback": "Quá mức. Không bài viết ngắn nào chứng minh được internet xóa hết nghèo đói."
+            },
+            {
+              "text": "With reliable internet, rural students and small firms will have more opportunities.",
+              "correct": true,
+              "feedback": "Đúng. Đây là kết quả hợp lý và vừa sức với lập luận của bài."
+            },
+            {
+              "text": "Internet speed is normally measured in megabits per second in most countries.",
+              "feedback": "Đây là một thông tin kỹ thuật, không kết lại lập luận nào."
+            }
+          ],
+          "explain": "Câu cuối có thể nhìn về tương lai, nhưng đừng hứa quá. Những từ như *forever*, *all* hay *every problem* thường khó bảo vệ."
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết kết luận 1 đến 2 câu tiếng Anh cho bài có dàn ý bên dưới. Bắt đầu bằng một cụm như *In conclusion*, *To conclude* hoặc *To sum up*, và nhắc tới *dogs* hoặc *pets*.",
+          "passage": "Thesis: Offices should allow employees to bring their dogs to work.\n\nIdea 1: Dogs reduce stress.\n\nIdea 2: Colleagues talk to each other more.",
+          "checks": [
+            {
+              "label": "Có ít nhất 15 từ",
+              "type": "min_words",
+              "value": 15
+            },
+            {
+              "label": "Có tối đa 60 từ",
+              "type": "max_words",
+              "value": 60
+            },
+            {
+              "label": "Có cụm báo hiệu kết luận, như In conclusion",
+              "type": "includes_any",
+              "value": [
+                "in conclusion",
+                "to conclude",
+                "to sum up",
+                "in summary",
+                "to summarise",
+                "to summarize",
+                "overall",
+                "in short",
+                "all in all",
+                "ultimately",
+                "in closing",
+                "all things considered",
+                "in brief"
+              ]
+            },
+            {
+              "label": "Có từ dog, pet hoặc animal",
+              "type": "includes_any",
+              "value": [
+                "dog",
+                "dogs",
+                "pet",
+                "pets",
+                "animal",
+                "animals"
+              ]
+            }
+          ],
+          "sample": "In conclusion, I believe that companies should welcome dogs in the office, as they make staff calmer and encourage colleagues to get to know each other.",
+          "explain": "Câu mẫu nhắc lại quan điểm rồi tóm tắt đúng hai ý: *calmer* cho ý 1, *get to know each other* cho ý 2. Không có ý thứ ba nào xuất hiện."
+        }
+      ]
+    }
+  ]
+}

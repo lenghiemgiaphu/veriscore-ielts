@@ -19,10 +19,12 @@ _TOKEN = re.compile(rf"{_NUMBER}|{_WORD}")
 _ABBREVIATIONS = re.compile(
     r"(?:\b(?:e\.g|i\.e|mr|mrs|ms|dr|prof|st|vs|approx|fig)|\b(?!I\b)[A-Za-z])\.$", re.IGNORECASE
 )
+_LONGEST_ABBREVIATION = len("approx.")
 _BOUNDARY = re.compile(
-    r"[.!?]+[\"'\u201d\u2019)\]]*(?=\s+)"  # normal end of sentence
+    r"(?<![.!?])[.!?]+[\"'\u201d\u2019)\]]*(?=\s+)"  # normal end of sentence
     r"|(?<=[a-z])[.!?](?=[A-Z])"  # missing space: "in 1990.The"
 )
+_NOT_SPACE = re.compile(r"\S")
 
 STOPWORDS = frozenset(
     """a about above after again against all also am an and any are as at be because been before
@@ -48,23 +50,25 @@ def sentences(text: str) -> list[str]:
     """Rule-based splitter. A line break always ends a sentence.
 
     Sentences may start in lower case, because learners make that mistake and it is a feature.
+    Each boundary looks at the few characters around it only, so the time stays linear.
     """
     found = []
     for paragraph in paragraphs(text):
         start = 0
         for match in _BOUNDARY.finditer(paragraph):
-            candidate = paragraph[start : match.end()]
-            following = paragraph[match.end() :].lstrip()
-            if match[0] == "." and _ABBREVIATIONS.search(candidate):
-                continue
-            # "etc. and" and "(books, etc.) remained" continue the same sentence.
-            closes_bracket = match[0][-1] in ")]"
-            if following[:1].islower() and (
-                closes_bracket or candidate.lower().endswith("etc.")
+            end = match.end()
+            if match[0] == "." and _ABBREVIATIONS.search(
+                paragraph, max(start, end - _LONGEST_ABBREVIATION), end
             ):
                 continue
-            found.append(candidate.strip())
-            start = match.end()
+            following = _NOT_SPACE.search(paragraph, end)
+            # "etc. and" and "(books, etc.) remained" continue the same sentence.
+            closes_bracket = match[0][-1] in ")]"
+            etc = paragraph[max(start, end - 4) : end].lower() == "etc."
+            if following and following[0].islower() and (closes_bracket or etc):
+                continue
+            found.append(paragraph[start:end].strip())
+            start = end
         found.append(paragraph[start:].strip())
     return [sentence for sentence in found if _TOKEN.search(sentence)]
 

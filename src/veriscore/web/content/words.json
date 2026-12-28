@@ -1,0 +1,466 @@
+[
+ {
+  "id": "outweigh",
+  "term": "outweigh",
+  "meaning": "nặng hơn, quan trọng hơn",
+  "example": "The benefits of the plan outweigh its costs.",
+  "topic": "Lập luận",
+  "note": "outweigh + tân ngữ, không thêm “than”."
+ },
+ {
+  "id": "a-compelling-reason",
+  "term": "a compelling reason",
+  "meaning": "một lý do thuyết phục",
+  "example": "Safety is a compelling reason to lower the speed limit.",
+  "topic": "Lập luận",
+  "note": "a compelling reason to do something."
+ },
+ {
+  "id": "lead-to",
+  "term": "lead to",
+  "meaning": "dẫn đến",
+  "example": "Long working hours can lead to poor health.",
+  "topic": "Lập luận",
+  "note": "Sau “to” là danh từ hoặc V-ing."
+ },
+ {
+  "id": "be-responsible-for",
+  "term": "be responsible for",
+  "meaning": "chịu trách nhiệm về; là nguyên nhân của",
+  "example": "Parents should be responsible for their children's screen time.",
+  "topic": "Lập luận",
+  "note": "Sau “for” là danh từ hoặc V-ing."
+ },
+ {
+  "id": "to-some-extent",
+  "term": "to some extent",
+  "meaning": "ở một mức độ nào đó",
+  "example": "I agree with this view to some extent.",
+  "topic": "Lập luận",
+  "note": "Nói tiếp ngay bạn đồng ý ở điểm nào."
+ },
+ {
+  "id": "be-likely-to",
+  "term": "be likely to",
+  "meaning": "có khả năng sẽ",
+  "example": "Tired drivers are likely to make mistakes.",
+  "topic": "Lập luận",
+  "note": "Giúp tránh khẳng định tuyệt đối."
+ },
+ {
+  "id": "take-into-account",
+  "term": "take into account",
+  "meaning": "tính đến, cân nhắc",
+  "example": "Planners must take into account the needs of older residents.",
+  "topic": "Lập luận",
+  "note": "Đồng nghĩa: consider."
+ },
+ {
+  "id": "play-a-role-in",
+  "term": "play a role in",
+  "meaning": "đóng vai trò trong",
+  "example": "Teachers play a role in building children's confidence.",
+  "topic": "Lập luận",
+  "note": "Thường thêm tính từ: an important role, a key role."
+ },
+ {
+  "id": "address-a-problem",
+  "term": "address a problem",
+  "meaning": "giải quyết một vấn đề",
+  "example": "New laws alone will not address a problem of this size.",
+  "topic": "Lập luận",
+  "note": "Cùng nghĩa: tackle a problem."
+ },
+ {
+  "id": "in-the-long-run",
+  "term": "in the long run",
+  "meaning": "về lâu dài",
+  "example": "Good insulation saves money in the long run.",
+  "topic": "Lập luận",
+  "note": "Trái nghĩa: in the short term."
+ },
+ {
+  "id": "account-for",
+  "term": "account for",
+  "meaning": "chiếm (tỉ lệ)",
+  "example": "Heating and lighting account for half of the bill.",
+  "topic": "Mô tả số liệu",
+  "note": "Không dùng bị động: accounts for 20%."
+ },
+ {
+  "id": "remain-stable",
+  "term": "remain stable",
+  "meaning": "giữ ổn định",
+  "example": "Bus use tends to remain stable over the period.",
+  "topic": "Mô tả số liệu",
+  "note": "Quá khứ: remained stable."
+ },
+ {
+  "id": "reach-a-peak-of",
+  "term": "reach a peak of",
+  "meaning": "đạt đỉnh ở mức",
+  "example": "Sales are expected to reach a peak of 90 units in May.",
+  "topic": "Mô tả số liệu",
+  "note": "Quá khứ: reached a peak of."
+ },
+ {
+  "id": "a-sharp-increase-in",
+  "term": "a sharp increase in",
+  "meaning": "sự tăng mạnh về",
+  "example": "There was a sharp increase in visitor numbers.",
+  "topic": "Mô tả số liệu",
+  "note": "in + thứ tăng, of + lượng tăng: an increase of 20%."
+ },
+ {
+  "id": "fluctuate",
+  "term": "fluctuate",
+  "meaning": "lên xuống thất thường",
+  "example": "Fruit prices fluctuate from month to month.",
+  "topic": "Mô tả số liệu",
+  "note": "Dùng khi đường lên xuống nhiều lần."
+ },
+ {
+  "id": "the-proportion-of",
+  "term": "the proportion of",
+  "meaning": "tỉ lệ của",
+  "example": "The proportion of homes with a garden fell slightly.",
+  "topic": "Mô tả số liệu",
+  "note": "Đi với phần trăm. Số lượng thì dùng “the number of”."
+ },
+ {
+  "id": "twice-as-high-as",
+  "term": "twice as high as",
+  "meaning": "cao gấp đôi",
+  "example": "City rents were twice as high as those in the country.",
+  "topic": "Mô tả số liệu",
+  "note": "Với số lượng: twice as many visitors as, twice as much water as."
+ },
+ {
+  "id": "whereas",
+  "term": "whereas",
+  "meaning": "trong khi (đối chiếu)",
+  "example": "Tea sales rose, whereas coffee sales fell.",
+  "topic": "Mô tả số liệu",
+  "note": "Nối hai mệnh đề bằng dấu phẩy, không đứng riêng thành câu."
+ },
+ {
+  "id": "respectively",
+  "term": "respectively",
+  "meaning": "lần lượt là",
+  "example": "Rice and corn made up 40% and 25% respectively.",
+  "topic": "Mô tả số liệu",
+  "note": "Đặt cuối câu, hai danh sách cùng thứ tự."
+ },
+ {
+  "id": "by-contrast",
+  "term": "by contrast",
+  "meaning": "ngược lại",
+  "example": "Glass recycling improved. Plastic, by contrast, changed little.",
+  "topic": "Mô tả số liệu",
+  "note": "Có dấu phẩy ở hai bên khi đứng giữa câu."
+ },
+ {
+  "id": "overtake",
+  "term": "overtake",
+  "meaning": "vượt qua",
+  "example": "Online sales are likely to overtake shop sales soon.",
+  "topic": "Mô tả số liệu",
+  "note": "Quá khứ: overtook. Dùng khi hai đường cắt nhau."
+ },
+ {
+  "id": "percentage-points",
+  "term": "percentage points",
+  "meaning": "điểm phần trăm",
+  "example": "The figure rose by ten percentage points, from 20% to 30%.",
+  "topic": "Mô tả số liệu",
+  "note": "Dùng cho hiệu của hai tỉ lệ phần trăm."
+ },
+ {
+  "id": "public-transport",
+  "term": "public transport",
+  "meaning": "giao thông công cộng",
+  "example": "Cheap public transport helps low-income families.",
+  "topic": "Đô thị",
+  "note": "Không đếm được, không có “a”. Anh-Mỹ: public transportation."
+ },
+ {
+  "id": "traffic-congestion",
+  "term": "traffic congestion",
+  "meaning": "tắc nghẽn giao thông",
+  "example": "A new bridge did not reduce traffic congestion.",
+  "topic": "Đô thị",
+  "note": "Không đếm được."
+ },
+ {
+  "id": "commuter",
+  "term": "commuter",
+  "meaning": "người đi làm hằng ngày bằng một quãng đường xa",
+  "example": "Every commuter wants a reliable train.",
+  "topic": "Đô thị",
+  "note": "Động từ: commute to work."
+ },
+ {
+  "id": "affordable-housing",
+  "term": "affordable housing",
+  "meaning": "nhà ở giá phải chăng",
+  "example": "Young couples struggle to find affordable housing.",
+  "topic": "Đô thị",
+  "note": "“Housing” không đếm được."
+ },
+ {
+  "id": "pedestrian",
+  "term": "pedestrian",
+  "meaning": "người đi bộ",
+  "example": "A wider pavement protects every pedestrian.",
+  "topic": "Đô thị",
+  "note": "a pedestrian street: phố đi bộ."
+ },
+ {
+  "id": "overcrowded",
+  "term": "overcrowded",
+  "meaning": "quá đông đúc",
+  "example": "Morning buses are often overcrowded.",
+  "topic": "Đô thị",
+  "note": "Dùng cho nơi chốn hoặc xe, không dùng cho “traffic”."
+ },
+ {
+  "id": "curriculum",
+  "term": "curriculum",
+  "meaning": "chương trình học",
+  "example": "Cooking should be part of the school curriculum.",
+  "topic": "Giáo dục",
+  "note": "Số nhiều: curricula hoặc curriculums."
+ },
+ {
+  "id": "academic-performance",
+  "term": "academic performance",
+  "meaning": "kết quả học tập",
+  "example": "Enough sleep improves academic performance.",
+  "topic": "Giáo dục",
+  "note": "Không đếm được theo nghĩa này."
+ },
+ {
+  "id": "acquire-skills",
+  "term": "acquire skills",
+  "meaning": "có được, học được kỹ năng",
+  "example": "Teenagers acquire skills quickly through practice.",
+  "topic": "Giáo dục",
+  "note": "Trang trọng hơn “get skills”."
+ },
+ {
+  "id": "distraction",
+  "term": "distraction",
+  "meaning": "điều gây xao nhãng",
+  "example": "A phone on the desk is a constant distraction.",
+  "topic": "Giáo dục",
+  "note": "be a distraction to someone."
+ },
+ {
+  "id": "critical-thinking",
+  "term": "critical thinking",
+  "meaning": "tư duy phản biện",
+  "example": "Debates develop critical thinking.",
+  "topic": "Giáo dục",
+  "note": "Không đếm được."
+ },
+ {
+  "id": "tuition-fees",
+  "term": "tuition fees",
+  "meaning": "học phí",
+  "example": "Higher tuition fees discourage poorer students.",
+  "topic": "Giáo dục",
+  "note": "Thường dùng số nhiều."
+ },
+ {
+  "id": "single-use-plastic",
+  "term": "single-use plastic",
+  "meaning": "nhựa dùng một lần",
+  "example": "Many cafes have stopped offering single-use plastic.",
+  "topic": "Môi trường",
+  "note": "Khi đứng trước danh từ: single-use plastic bags."
+ },
+ {
+  "id": "renewable-energy",
+  "term": "renewable energy",
+  "meaning": "năng lượng tái tạo",
+  "example": "Wind is a source of renewable energy.",
+  "topic": "Môi trường",
+  "note": "Không đếm được."
+ },
+ {
+  "id": "dispose-of",
+  "term": "dispose of",
+  "meaning": "vứt bỏ, xử lý",
+  "example": "Few people know how to dispose of old batteries.",
+  "topic": "Môi trường",
+  "note": "Phải có “of”. Danh từ: disposal."
+ },
+ {
+  "id": "carbon-emissions",
+  "term": "carbon emissions",
+  "meaning": "khí thải carbon",
+  "example": "Trains produce fewer carbon emissions than planes.",
+  "topic": "Môi trường",
+  "note": "Thường dùng số nhiều."
+ },
+ {
+  "id": "raise-awareness-of",
+  "term": "raise awareness of",
+  "meaning": "nâng cao nhận thức về",
+  "example": "School projects raise awareness of water shortages.",
+  "topic": "Môi trường",
+  "note": "Không nói “increase the awareness about”."
+ },
+ {
+  "id": "do-harm-to",
+  "term": "do harm to",
+  "meaning": "gây hại cho",
+  "example": "Oil leaks do harm to sea life.",
+  "topic": "Môi trường",
+  "note": "Cũng nói: be harmful to."
+ },
+ {
+  "id": "automation",
+  "term": "automation",
+  "meaning": "tự động hóa",
+  "example": "The automation of simple tasks saves time.",
+  "topic": "Công nghệ",
+  "note": "Động từ: automate."
+ },
+ {
+  "id": "replace",
+  "term": "replace",
+  "meaning": "thay thế",
+  "example": "Machines may replace workers in some factories.",
+  "topic": "Công nghệ",
+  "note": "be replaced by + thứ mới."
+ },
+ {
+  "id": "keep-up-with",
+  "term": "keep up with",
+  "meaning": "theo kịp",
+  "example": "Older staff may need help to keep up with new software.",
+  "topic": "Công nghệ",
+  "note": "keep up with + danh từ."
+ },
+ {
+  "id": "privacy",
+  "term": "privacy",
+  "meaning": "quyền riêng tư",
+  "example": "Smart cameras raise questions about privacy.",
+  "topic": "Công nghệ",
+  "note": "Không đếm được."
+ },
+ {
+  "id": "rely-on",
+  "term": "rely on",
+  "meaning": "phụ thuộc vào",
+  "example": "Many small shops rely on online orders.",
+  "topic": "Công nghệ",
+  "note": "Sau “on” là danh từ hoặc V-ing."
+ },
+ {
+  "id": "access-to",
+  "term": "access to",
+  "meaning": "khả năng tiếp cận",
+  "example": "Rural schools need better access to the internet.",
+  "topic": "Công nghệ",
+  "note": "have access to something, không có “the” trước “access”."
+ },
+ {
+  "id": "work-life-balance",
+  "term": "work-life balance",
+  "meaning": "cân bằng công việc và cuộc sống",
+  "example": "Shorter shifts improve work-life balance.",
+  "topic": "Công việc",
+  "note": "Tính từ hay đi cùng: healthy, poor."
+ },
+ {
+  "id": "productivity",
+  "term": "productivity",
+  "meaning": "năng suất",
+  "example": "Regular breaks can raise productivity.",
+  "topic": "Công việc",
+  "note": "Không đếm được. Tính từ: productive."
+ },
+ {
+  "id": "flexible-hours",
+  "term": "flexible hours",
+  "meaning": "giờ làm linh hoạt",
+  "example": "Parents of young children value flexible hours.",
+  "topic": "Công việc",
+  "note": "work flexible hours."
+ },
+ {
+  "id": "job-security",
+  "term": "job security",
+  "meaning": "sự ổn định của công việc",
+  "example": "Temporary staff have little job security.",
+  "topic": "Công việc",
+  "note": "Không đếm được."
+ },
+ {
+  "id": "workforce",
+  "term": "workforce",
+  "meaning": "lực lượng lao động",
+  "example": "Half of the workforce is over forty.",
+  "topic": "Công việc",
+  "note": "Thường đi với động từ số ít."
+ },
+ {
+  "id": "burnout",
+  "term": "burnout",
+  "meaning": "kiệt sức vì công việc",
+  "example": "Constant overtime can cause burnout.",
+  "topic": "Công việc",
+  "note": "Không đếm được. suffer from burnout."
+ },
+ {
+  "id": "sedentary",
+  "term": "sedentary",
+  "meaning": "ít vận động",
+  "example": "Office staff often have a sedentary lifestyle.",
+  "topic": "Sức khỏe",
+  "note": "Thường đi với lifestyle, job."
+ },
+ {
+  "id": "obesity",
+  "term": "obesity",
+  "meaning": "bệnh béo phì",
+  "example": "Sugary drinks contribute to childhood obesity.",
+  "topic": "Sức khỏe",
+  "note": "Không đếm được. Tính từ: obese."
+ },
+ {
+  "id": "balanced-diet",
+  "term": "balanced diet",
+  "meaning": "chế độ ăn cân bằng",
+  "example": "A balanced diet includes vegetables and protein.",
+  "topic": "Sức khỏe",
+  "note": "have, eat hoặc follow a balanced diet."
+ },
+ {
+  "id": "discourage-people-from",
+  "term": "discourage people from",
+  "meaning": "khiến người ta ngại làm",
+  "example": "High prices discourage people from smoking.",
+  "topic": "Sức khỏe",
+  "note": "from + V-ing. Trái nghĩa: encourage people to do."
+ },
+ {
+  "id": "mental-health",
+  "term": "mental health",
+  "meaning": "sức khỏe tinh thần",
+  "example": "Time outdoors is good for mental health.",
+  "topic": "Sức khỏe",
+  "note": "Không có “the” khi nói chung."
+ },
+ {
+  "id": "prevention",
+  "term": "prevention",
+  "meaning": "sự phòng ngừa",
+  "example": "Prevention is cheaper than treatment.",
+  "topic": "Sức khỏe",
+  "note": "the prevention of + bệnh."
+ }
+]

@@ -1,7 +1,8 @@
 """FastAPI application.
 
-Routes: POST /api/v1/predict, /api/v1/analyze, /api/v1/batch, /api/v1/batch/csv;
-GET /api/v1/metrics and /api/v1/health, also available as /metrics and /health.
+Routes: POST /api/v1/predict, /api/v1/analyze, /api/v1/batch, /api/v1/batch/csv, /api/v1/coach;
+GET /api/v1/course, and /api/v1/metrics and /api/v1/health, also available as /metrics and /health.
+Everything else is the learning web app in ``veriscore/web``, a static site without a build step.
 
 Without neural checkpoints the service still starts and reports a lower `model_tier`.
 ``VERISCORE_ARTIFACTS`` and ``VERISCORE_RUN`` choose the artifacts folder and the run to serve.
@@ -11,6 +12,7 @@ There is no authentication; put the service behind a proxy before exposing it.
 from __future__ import annotations
 
 import io
+import mimetypes
 import os
 from pathlib import Path
 from typing import Any
@@ -19,7 +21,9 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.concurrency import run_in_threadpool
 from fastapi.exceptions import RequestValidationError
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import ValidationError
 
 from veriscore import __version__
@@ -34,12 +38,31 @@ from veriscore.api.schemas import (
 )
 from veriscore.api.service import RUBRIC, ScoringService
 from veriscore.data.ingest import RUBRIC_COLUMNS, normalize_columns, prepare_frame
+from veriscore.learn.coach import coach
+from veriscore.learn.content import SYLLABUS, Course, load_prompts, load_unit, load_words
+from veriscore.learn.schemas import CoachResponse
 
 __all__ = ["ScoringService", "create_app"]
 
+WEB_DIR = Path(__file__).resolve().parents[1] / "web"
+# The web app loads nothing from other hosts and has no inline scripts.
+_WEB_HEADERS = {
+    "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; object-src 'none'; "
+                               "base-uri 'none'; frame-ancestors 'none'; form-action 'self'",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "no-referrer",
+    "Cache-Control": "no-cache",  # always ask whether a file changed, so updates show at once
+}
 MAX_CSV_BYTES = 5 * 1024 * 1024
 MAX_CSV_ROWS = 500
 _FORMULA_STARTS = ("=", "+", "-", "@", "\t", "\r", "\n", "＝", "＋", "－", "＠")
+
+
+class _WebApp(StaticFiles):
+    def file_response(self, *args: Any, **kwargs: Any) -> Response:
+        response = super().file_response(*args, **kwargs)
+        response.headers.update(_WEB_HEADERS)
+        return response
 
 
 async def _limited_body(request: Request) -> bytes:
@@ -126,6 +149,10 @@ def create_app(artifacts_dir: Path | str | None = None, run: str | None = None) 
         description="Research prototype. Scores are estimates, not official IELTS results.",
     )
     app.state.service = service
+    app.add_middleware(GZipMiddleware, minimum_size=1000)
+    course = Course(
+        units=[load_unit(unit) for unit in SYLLABUS], prompts=load_prompts(), words=load_words()
+    )
 
     @app.exception_handler(RequestValidationError)
     async def invalid_request(_: Request, error: RequestValidationError) -> JSONResponse:
@@ -184,4 +211,17 @@ def create_app(artifacts_dir: Path | str | None = None, run: str | None = None) 
     def health() -> HealthResponse:
         return service.health()
 
+    @app.get("/api/v1/course")
+    def get_course() -> Course:
+        """Lessons, writing questions and vocabulary of the web app."""
+        return course
+
+    @app.post("/api/v1/coach")
+    def get_feedback(request: PredictRequest) -> CoachResponse:
+        """Score plus rule-based feedback in Vietnamese. Span offsets count code points."""
+        return coach(service, request)
+
+    # Windows can map .js to text/plain, which browsers refuse to run as a module.
+    mimetypes.add_type("text/javascript", ".js")
+    app.mount("/", _WebApp(directory=WEB_DIR, html=True), name="web")
     return app

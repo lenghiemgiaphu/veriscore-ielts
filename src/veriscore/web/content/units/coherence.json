@@ -1,0 +1,609 @@
+{
+  "id": "coherence",
+  "title": "Mạch lạc và liên kết",
+  "summary": "Nối ý đúng logic, quy chiếu rõ ràng và chia đoạn hợp lý để người đọc không bị lạc.",
+  "lessons": [
+    {
+      "id": "cc-linking",
+      "title": "Từ nối đúng logic",
+      "goal": "Bạn chọn từ nối theo quan hệ giữa hai ý và biết khi nào không cần dùng.",
+      "minutes": 8,
+      "criterion": "cc",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Chọn từ hợp với chỗ trống. Hãy nhìn quan hệ giữa hai câu trước.",
+          "passage": "The new tram line is fast and cheap. ___, very few residents use it.",
+          "options": [
+            {
+              "text": "Therefore",
+              "feedback": "“Therefore” nêu kết quả. Tàu nhanh và rẻ đâu phải là lý do khiến ít người đi."
+            },
+            {
+              "text": "For example",
+              "feedback": "“For example” đưa ra minh họa. Việc ít người đi không minh họa cho nhanh và rẻ."
+            },
+            {
+              "text": "In addition",
+              "feedback": "“In addition” thêm một ý cùng hướng. Ở đây câu sau lại trái với mong đợi."
+            },
+            {
+              "text": "However",
+              "correct": true,
+              "feedback": "Đúng. Nhanh và rẻ thì ta chờ đợi đông khách, nhưng thực tế ngược lại."
+            }
+          ],
+          "explain": "Trước khi chọn từ nối, hãy gọi tên quan hệ giữa hai ý: thêm, trái ngược, kết quả hay ví dụ."
+        },
+        {
+          "kind": "info",
+          "title": "Linking word là biển chỉ đường",
+          "body": "**Linking word** (từ nối) báo cho người đọc biết câu sắp tới liên hệ thế nào với câu vừa đọc.\n\nBiển chỉ sai còn tệ hơn không có biển. Vì vậy hãy chọn từ nối theo **logic**, không phải vì nó nghe trang trọng."
+        },
+        {
+          "kind": "match",
+          "prompt": "Nối mỗi từ nối với việc nó làm.",
+          "pairs": [
+            [
+              "In addition",
+              "Thêm một ý cùng hướng"
+            ],
+            [
+              "Nevertheless",
+              "Đưa ra điều trái với mong đợi"
+            ],
+            [
+              "As a result",
+              "Nêu kết quả"
+            ],
+            [
+              "For instance",
+              "Đưa ra ví dụ"
+            ]
+          ],
+          "explain": "*Nevertheless* gần nghĩa với *however* nhưng trang trọng hơn. Bạn chỉ cần dùng chắc một vài từ cho mỗi loại quan hệ."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Điền từ nối theo logic của đoạn văn.",
+          "template": "Farmers had almost no rain this spring. ___, their harvest was poor. ___, rice prices did not rise, because the country had large reserves.",
+          "answers": [
+            "As a result",
+            "However"
+          ],
+          "distractors": [
+            "For example",
+            "Otherwise"
+          ],
+          "explain": "Ít mưa **dẫn tới** mùa màng kém. Mùa màng kém thì ta chờ giá tăng, nhưng giá **không** tăng, nên cần từ chỉ tương phản."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Một câu trong đoạn này dùng sai từ nối. Chạm vào câu đó.",
+          "segments": [
+            {
+              "text": "Many offices have bought desks that allow people to stand.",
+              "feedback": "Câu mở đầu nêu tình huống, không cần từ nối."
+            },
+            {
+              "text": "As a result, employees move more during the day.",
+              "feedback": "Đứng dậy nhiều hơn đúng là kết quả của việc có bàn mới."
+            },
+            {
+              "text": "However, some of them report less back pain.",
+              "correct": true,
+              "feedback": "Đúng câu này. Bớt đau lưng là thêm một điều tốt, không trái ngược với việc vận động nhiều hơn."
+            },
+            {
+              "text": "Nevertheless, these desks are still too expensive for small companies.",
+              "feedback": "Giá cao là một điểm trừ sau các điểm cộng, nên từ chỉ tương phản là đúng."
+            }
+          ],
+          "explain": "Hãy thử bỏ *However* đi và đọc lại. Nếu hai câu cùng khen hoặc cùng chê, bạn cần từ chỉ bổ sung như *also*."
+        },
+        {
+          "kind": "info",
+          "title": "Although, despite, however",
+          "body": "Ba từ cùng chỉ tương phản nhưng ngữ pháp khác nhau.\n\n**Although** + mệnh đề, và không thêm *but* như thói quen “tuy… nhưng” trong tiếng Việt.\n\n**Despite** + danh từ hoặc V-ing.\n\n**However** thường mở một câu mới, có dấu phẩy theo sau.",
+          "example": "Although it was raining, they played. / Despite the rain, they played. / It was raining. However, they played."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu nào đúng cả ngữ pháp lẫn dấu câu?",
+          "options": [
+            {
+              "text": "Although the exhibition was free, but few people came.",
+              "feedback": "Đã có “although” thì bỏ “but”. Tiếng Anh chỉ cần một từ nối cho hai mệnh đề này."
+            },
+            {
+              "text": "Although the exhibition was free, few people came.",
+              "correct": true,
+              "feedback": "Đúng. “Although” + mệnh đề, dấu phẩy, rồi mệnh đề chính."
+            },
+            {
+              "text": "Despite the exhibition was free, few people came.",
+              "feedback": "Sau “despite” cần danh từ hoặc V-ing, ví dụ “Despite being free”."
+            },
+            {
+              "text": "The exhibition was free, however, few people came.",
+              "feedback": "“However” không nối hai câu chỉ bằng dấu phẩy. Hãy dùng dấu chấm hoặc chấm phẩy trước nó."
+            }
+          ],
+          "explain": "Hãy học từ nối cùng cấu trúc đi kèm: *although* + mệnh đề, *despite* + danh từ, *However,* + câu mới."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Đoạn bên dưới mở câu nào cũng bằng từ nối. Cách sửa nào tự nhiên nhất?",
+          "passage": "Firstly, board games are cheap. Moreover, they are fun. Furthermore, they are educational. In addition, they are easy to carry.",
+          "options": [
+            {
+              "text": "Board games are cheap and easy to carry. They are also fun and educational.",
+              "correct": true,
+              "feedback": "Đúng. Các ý ngắn được gộp bằng “and”, chỉ cần thêm một chữ “also”."
+            },
+            {
+              "text": "First of all, board games are cheap. What is more, they are fun. Besides, they are educational. Additionally, they are easy to carry.",
+              "feedback": "Từ nối được đổi sang từ khác nhưng câu nào vẫn mở đầu bằng từ nối, nên đoạn vẫn máy móc."
+            },
+            {
+              "text": "Board games are cheap. They are fun. They are educational. They are easy to carry.",
+              "feedback": "Bỏ hết từ nối làm đoạn văn rời rạc, giống một danh sách."
+            }
+          ],
+          "explain": "Không phải câu nào cũng cần từ nối ở đầu. Gộp ý bằng *and*, dùng đại từ như *they* và sắp xếp hợp lý cũng tạo ra liên kết."
+        },
+        {
+          "kind": "order",
+          "prompt": "Dựa vào từ nối và mạch thời gian để sắp xếp đoạn văn.",
+          "items": [
+            "A hospital replaced its paper files with a digital system.",
+            "At first, staff found the new software confusing.",
+            "However, after a month of training, they were working faster than before.",
+            "As a result, patients now spend less time in the waiting room."
+          ],
+          "explain": "*However* nằm giữa “confusing” và “faster”, hai điều trái ngược. *As a result* đi sau nguyên nhân: nhân viên làm nhanh hơn nên bệnh nhân chờ ít hơn."
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết 1 đến 2 câu tiếng Anh nêu **một lợi ích và một bất lợi** của xe scooter điện (*electric scooters*). Nối hai ý bằng một từ chỉ tương phản như *however*, *although*, *while* hoặc *but*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 12 từ",
+              "type": "min_words",
+              "value": 12
+            },
+            {
+              "label": "Có một từ chỉ tương phản, như however hoặc although",
+              "type": "includes_any",
+              "value": [
+                "however",
+                "although",
+                "though",
+                "even though",
+                "but",
+                "while",
+                "whereas",
+                "despite",
+                "in spite of",
+                "nevertheless",
+                "nonetheless",
+                "yet",
+                "on the other hand",
+                "in contrast",
+                "by contrast",
+                "even so",
+                "still",
+                "on the downside"
+              ]
+            }
+          ],
+          "sample": "Although electric scooters are quiet and easy to park, they can be dangerous when people ride them on the pavement.",
+          "explain": "Hãy kiểm tra hai điều ứng dụng không chấm được: hai ý có thật sự trái chiều không, và cấu trúc sau từ nối có đúng không."
+        }
+      ]
+    },
+    {
+      "id": "cc-reference",
+      "title": "Quy chiếu rõ ràng: this, these, such",
+      "goal": "Bạn dùng đại từ và cụm this/these/such + danh từ để nối câu mà không gây hiểu nhầm.",
+      "minutes": 8,
+      "criterion": "cc",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Câu bên dưới khiến người đọc phải dừng lại. Vì sao?",
+          "passage": "The teachers told the parents that they needed more training.",
+          "options": [
+            {
+              "text": "Vì “told” phải đổi thành “said”",
+              "feedback": "“Told the parents that…” hoàn toàn đúng ngữ pháp. “Said” mới cần thêm “to”."
+            },
+            {
+              "text": "Vì không rõ “they” là giáo viên hay phụ huynh",
+              "correct": true,
+              "feedback": "Đúng. Cả hai danh từ đều là số nhiều nên “they” có thể chỉ nhóm nào cũng được."
+            },
+            {
+              "text": "Vì “they” không được dùng để chỉ người",
+              "feedback": "“They” dùng cho cả người lẫn vật số nhiều. Vấn đề là có hai nhóm người."
+            }
+          ],
+          "explain": "Đại từ như *it*, *they*, *this* chỉ tốt khi người đọc biết ngay nó thay cho cái gì. Nếu có hai khả năng, hãy viết lại danh từ."
+        },
+        {
+          "kind": "info",
+          "title": "Chỉ ngược về điều đã nói",
+          "body": "**Quy chiếu** (reference) là dùng từ như *it*, *they*, *this*, *these* để chỉ lại điều vừa nhắc, nhờ đó bạn không phải lặp từ.\n\nMẹo hữu ích: thêm một danh từ sau *this* hoặc *these* để gọi tên điều đó, ví dụ *this decision*.",
+          "example": "The city closed two old bridges. This decision surprised many residents."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Chọn từ quy chiếu phù hợp.",
+          "template": "Our town banned plastic bags last year. ___ rule reduced litter, and most shop owners now support ___.",
+          "answers": [
+            "This",
+            "it"
+          ],
+          "distractors": [
+            "These",
+            "them",
+            "Such"
+          ],
+          "explain": "*Rule* là số ít nên dùng *This rule* và *it*. *These* và *them* dùng cho số nhiều, còn *such* trước danh từ đếm được số ít cần thêm *a*: *such a rule*."
+        },
+        {
+          "kind": "match",
+          "prompt": "Câu sau sẽ bắt đầu bằng cụm nào để gọi tên đúng điều vừa xảy ra?",
+          "pairs": [
+            [
+              "House prices doubled in five years.",
+              "This increase..."
+            ],
+            [
+              "The school replaced exams with projects.",
+              "This change..."
+            ],
+            [
+              "Two scientists argued about the results.",
+              "This disagreement..."
+            ],
+            [
+              "Nobody replied to the residents' letters.",
+              "This silence..."
+            ]
+          ],
+          "explain": "Danh từ sau *this* tóm tắt cả câu trước trong một chữ. Một danh từ chính xác như *increase* hay *disagreement* cũng cho thấy vốn từ của bạn."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào câu có đại từ **không rõ** chỉ ai.",
+          "segments": [
+            {
+              "text": "Nurses work long shifts, and they often miss meals.",
+              "feedback": "Chỉ có một nhóm người là “nurses”, nên “they” rất rõ."
+            },
+            {
+              "text": "When nurses talk to patients, they sometimes feel anxious.",
+              "correct": true,
+              "feedback": "Đúng câu này. Người lo lắng có thể là y tá, cũng có thể là bệnh nhân."
+            },
+            {
+              "text": "Regular breaks would give nurses time to eat and relax.",
+              "feedback": "Câu này không dùng đại từ nào, nên không thể gây nhầm."
+            },
+            {
+              "text": "Hospitals should therefore include them in every shift.",
+              "feedback": "“Them” là thứ được đưa vào ca làm, tức là “regular breaks” ở câu trước."
+            }
+          ],
+          "explain": "Hãy soát từng *they*, *it*, *them* bằng cách thay danh từ vào. Nếu hai danh từ đều hợp lý, câu cần được viết rõ hơn."
+        },
+        {
+          "kind": "info",
+          "title": "Such + danh từ",
+          "body": "*Such* nghĩa là “như vậy, loại đó”. Nó chỉ cả một **loại** vừa được nhắc tới, không chỉ một vật duy nhất.\n\n**such** + danh từ số nhiều hoặc không đếm được: *such apps*, *such information*.\n\n**such a/an** + danh từ đếm được số ít: *such an app*.",
+          "example": "Some apps record where their users go. Such apps should ask for permission first."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu trước: *Many villages have lost their only shop.* Câu nào nối tiếp đúng ngữ pháp và rõ nghĩa?",
+          "options": [
+            {
+              "text": "These loss is hardest for elderly residents without a car.",
+              "feedback": "“Loss” ở đây là số ít, nên phải là “this loss”."
+            },
+            {
+              "text": "Such a losses are hardest for elderly residents without a car.",
+              "feedback": "“Such a” đi với số ít, còn “losses” là số nhiều."
+            },
+            {
+              "text": "They are hardest for elderly residents without a car.",
+              "feedback": "“They” sẽ chỉ “villages”, nhưng ngôi làng không phải là điều khó khăn ở đây."
+            },
+            {
+              "text": "This loss is hardest for elderly residents without a car.",
+              "correct": true,
+              "feedback": "Đúng. “This loss” gọi tên việc mất cửa hàng và hòa hợp với “is”."
+            }
+          ],
+          "explain": "Hai bước kiểm tra: danh từ có gọi đúng tên điều vừa nói không, và *this/these/such (a)* có hợp với số ít hay số nhiều không?"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Đọc hai câu bên dưới. Người viết muốn nói việc **tăng giá** là vấn đề. Nên sửa câu thứ hai thế nào?",
+          "passage": "The festival creates jobs and pushes up prices. This is a problem for local people.",
+          "options": [
+            {
+              "text": "These price rises are a problem for local people.",
+              "correct": true,
+              "feedback": "Đúng. “These price rises” chỉ rõ vấn đề là giá tăng, không phải việc làm."
+            },
+            {
+              "text": "It is a problem for local people.",
+              "feedback": "“It” có thể là lễ hội, là việc làm hay cả câu trước. Người đọc vẫn phải đoán."
+            },
+            {
+              "text": "These are a problem for local people.",
+              "feedback": "“These” sẽ gộp cả “jobs” vào, trong khi việc làm là điều tốt."
+            },
+            {
+              "text": "Such jobs are a problem for local people.",
+              "feedback": "Câu này rõ ràng nhưng sai ý: nó nói việc làm mới là vấn đề."
+            }
+          ],
+          "explain": "*This* đứng một mình sau một câu có hai ý thường mơ hồ. Thêm danh từ là cách sửa nhanh nhất."
+        },
+        {
+          "kind": "order",
+          "prompt": "Dựa vào các từ quy chiếu để sắp xếp đoạn văn.",
+          "items": [
+            "Engineers have developed a paint that reflects sunlight.",
+            "This paint keeps the inside of a building cooler in summer.",
+            "The lower temperature means that residents spend less on air conditioning.",
+            "Such savings could make the product popular in hot countries."
+          ],
+          "explain": "Mỗi câu bắt đầu bằng thứ câu trước vừa giới thiệu: *a paint* thành *This paint*, *cooler* thành *The lower temperature*, *spend less* thành *Such savings*."
+        },
+        {
+          "kind": "write",
+          "prompt": "Câu trước: *Many commuters now listen to podcasts on the way to work.*\n\nViết một câu tiếng Anh nối tiếp, dùng *this*, *these* hoặc *such* + **danh từ** để chỉ lại điều vừa nói (ví dụ: *habit*, *trend*, *programmes*).",
+          "checks": [
+            {
+              "label": "Có ít nhất 8 từ",
+              "type": "min_words",
+              "value": 8
+            },
+            {
+              "label": "Có this, these hoặc such",
+              "type": "includes_any",
+              "value": [
+                "this",
+                "these",
+                "such"
+              ]
+            }
+          ],
+          "sample": "This habit allows them to learn something new without using any extra time.",
+          "explain": "*This habit* gọi tên hành động ở câu trước. Hãy tự kiểm tra: ngay sau *this*, *these* hoặc *such* của bạn có danh từ chưa, và danh từ đó có chỉ đúng điều đã nói không?"
+        }
+      ]
+    },
+    {
+      "id": "cc-paragraphs",
+      "title": "Ngắt đoạn đúng chỗ",
+      "goal": "Bạn biết khi nào nên sang đoạn mới và mỗi đoạn trong bài làm việc gì.",
+      "minutes": 7,
+      "criterion": "cc",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Văn bản bên dưới dính thành một khối. Nên sang đoạn mới ngay **trước** câu nào?",
+          "passage": "Learning to repair things saves money. A torn jacket can be fixed for the price of some thread. These small savings add up over a year. Repairing is also good for the environment. Every mended item stays out of a landfill site.",
+          "options": [
+            {
+              "text": "A torn jacket can be fixed for the price of some thread.",
+              "feedback": "Câu này là ví dụ cho ý tiết kiệm tiền vừa nêu. Tách ra thì câu đầu bị bỏ rơi."
+            },
+            {
+              "text": "These small savings add up over a year.",
+              "feedback": "“These small savings” chỉ ngược về câu trước, nên phải ở cùng đoạn."
+            },
+            {
+              "text": "Repairing is also good for the environment.",
+              "correct": true,
+              "feedback": "Đúng. Ý chính chuyển từ tiền bạc sang môi trường."
+            },
+            {
+              "text": "Every mended item stays out of a landfill site.",
+              "feedback": "Câu này giải thích vì sao tốt cho môi trường, nên phải đi cùng câu trước nó."
+            }
+          ],
+          "explain": "Sang đoạn mới khi **ý chính** đổi, không phải khi đoạn trông đã đủ dài."
+        },
+        {
+          "kind": "info",
+          "title": "Đoạn văn là lời hứa",
+          "body": "Mỗi lần xuống đoạn, bạn hứa với người đọc: “Đây là một ý mới”.\n\nVì vậy một đoạn chỉ nên có **một ý chính**, cùng lời giải thích và ví dụ cho ý đó. Để người đọc thấy ngay, hãy bỏ trống một dòng giữa các đoạn."
+        },
+        {
+          "kind": "match",
+          "prompt": "Mỗi câu dưới đây thuộc phần nào của một bài về việc học cờ vua?",
+          "pairs": [
+            [
+              "Mở bài",
+              "It is sometimes said that schools should teach chess, and I agree."
+            ],
+            [
+              "Thân bài 1",
+              "The first benefit is that chess trains children to think ahead."
+            ],
+            [
+              "Thân bài 2",
+              "A second benefit is that players learn to lose politely."
+            ],
+            [
+              "Kết bài",
+              "To sum up, chess develops both the mind and good manners."
+            ]
+          ],
+          "explain": "Mỗi đoạn có nhiệm vụ riêng: nêu quan điểm, chứng minh từng ý, rồi khép lại. Các cụm như *The first benefit* giúp người đọc nhận ra đoạn nào làm gì."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Mỗi đoạn chỉ nên có một ý chính. Ngoài câu đầu tiên, chạm vào **hai** câu nên mở đầu một đoạn mới.",
+          "segments": [
+            {
+              "text": "Working in a family business builds trust.",
+              "feedback": "Câu này đã mở đầu đoạn thứ nhất rồi."
+            },
+            {
+              "text": "Relatives know each other's strengths and rarely hide problems.",
+              "feedback": "Câu này giải thích ý “trust”, nên ở lại đoạn một."
+            },
+            {
+              "text": "A second benefit is flexibility.",
+              "correct": true,
+              "feedback": "Đúng. “A second benefit” báo hiệu ý mới: sự linh hoạt."
+            },
+            {
+              "text": "A mother can leave early to see a school play without asking a manager.",
+              "feedback": "Đây là ví dụ cho sự linh hoạt, nên đi cùng câu trước."
+            },
+            {
+              "text": "There is, however, a serious drawback.",
+              "correct": true,
+              "feedback": "Đúng. Bài chuyển từ lợi ích sang bất lợi."
+            },
+            {
+              "text": "An argument at work can easily continue at the dinner table.",
+              "feedback": "Câu này giải thích bất lợi vừa nêu, nên đi cùng câu trước."
+            }
+          ],
+          "explain": "Những cụm như *A second benefit* hay *a serious drawback* thường đánh dấu chỗ ý chính đổi. Trong bài thật, mỗi ý sẽ cần thêm vài câu phát triển."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Một bạn viết như bên dưới, mỗi câu là một đoạn. Nhận xét nào đúng?",
+          "passage": "[Đoạn 1] Rising seas threaten coastal farms.\n\n[Đoạn 2] Salt water enters the soil and kills the crops.\n\n[Đoạn 3] A rice field near the shore, for example, may produce nothing for years.",
+          "options": [
+            {
+              "text": "Ổn rồi, vì càng nhiều đoạn thì bài càng rõ.",
+              "feedback": "Nhiều đoạn chỉ rõ khi mỗi đoạn là một ý. Ở đây ba câu đang nói cùng một ý."
+            },
+            {
+              "text": "Nên gộp lại, vì ba câu cùng phát triển một ý.",
+              "correct": true,
+              "feedback": "Đúng. Ý chính, hậu quả và ví dụ thuộc về cùng một đoạn."
+            },
+            {
+              "text": "Nên thêm “In addition” vào đầu mỗi đoạn.",
+              "feedback": "Các câu là giải thích và ví dụ cho nhau, không phải ý bổ sung. Từ nối này sai logic."
+            }
+          ],
+          "explain": "Đoạn chỉ có một câu thường là dấu hiệu ý chưa được phát triển hoặc bị tách nhầm."
+        },
+        {
+          "kind": "order",
+          "prompt": "Đây là câu đầu của bốn đoạn trong một bài Task 2. Sắp xếp chúng thành bài hoàn chỉnh.",
+          "items": [
+            "Many parents dream of leaving the city, and I believe that moving to the countryside is a good choice.",
+            "The main reason is that children have more space to play outdoors.",
+            "Another advantage is that houses are far cheaper.",
+            "In short, more space and lower housing costs make rural life attractive to families."
+          ],
+          "explain": "Chỉ đọc câu đầu mỗi đoạn mà vẫn hiểu lập luận, nghĩa là bài có bố cục tốt. Đây cũng là cách nhanh để tự kiểm tra bài của bạn."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Bạn có thêm câu: *A family's soup recipe, for instance, may be over a hundred years old.* Nên đặt nó ở đâu?",
+          "passage": "[Đoạn A] Street food is affordable. Office workers can buy a full lunch for very little money.\n\n[Đoạn B] Street food also keeps traditions alive. Many sellers cook dishes that they learned from their grandparents.",
+          "options": [
+            {
+              "text": "Cuối đoạn A",
+              "feedback": "Đoạn A nói về giá cả. Tuổi của công thức nấu ăn không cho biết món đó rẻ hay đắt."
+            },
+            {
+              "text": "Cuối đoạn B",
+              "correct": true,
+              "feedback": "Đúng. Công thức trăm năm là ví dụ cho việc giữ gìn truyền thống."
+            },
+            {
+              "text": "Trong một đoạn mới",
+              "feedback": "Đây là một ví dụ (“for instance”), không phải ý chính, nên không đứng riêng được."
+            }
+          ],
+          "explain": "Hỏi mỗi ví dụ: “Bạn chứng minh cho ý nào?”. Nó phải ở cùng đoạn với ý đó."
+        },
+        {
+          "kind": "info",
+          "title": "Bao nhiêu đoạn là đủ?",
+          "body": "Không có con số bắt buộc. Với Task 2, bố cục bốn đoạn rất dễ kiểm soát: mở bài, hai thân bài, kết bài.\n\nNếu bạn có ba ý chính thật sự khác nhau thì năm đoạn cũng ổn, miễn là mỗi ý vẫn được giải thích đầy đủ."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành hai câu mở đầu của hai thân bài.",
+          "template": "One ___ of living in a shared house is the low rent. ___ advantage is the company of other people.",
+          "answers": [
+            "benefit",
+            "Another"
+          ],
+          "distractors": [
+            "benefits",
+            "Other",
+            "Others"
+          ],
+          "explain": "Sau *One* là danh từ số ít. *Another* + danh từ số ít nghĩa là “một… khác”, còn *Other* cần danh từ số nhiều: *Other advantages*."
+        },
+        {
+          "kind": "write",
+          "prompt": "Thân bài 1 của bạn đã nói: *Volunteering teaches young people practical skills.*\n\nViết **câu mở đầu thân bài 2** bằng tiếng Anh, nêu một lợi ích khác của *volunteering*. Dùng một từ báo hiệu ý mới như *another*, *second* hoặc *also*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 7 từ",
+              "type": "min_words",
+              "value": 7
+            },
+            {
+              "label": "Có từ báo hiệu ý mới, như another, second hoặc also",
+              "type": "includes_any",
+              "value": [
+                "another",
+                "second",
+                "secondly",
+                "also",
+                "in addition",
+                "additionally",
+                "besides",
+                "moreover",
+                "furthermore",
+                "further",
+                "apart from",
+                "aside from",
+                "as well",
+                "as well as",
+                "not only",
+                "other",
+                "beyond",
+                "next",
+                "too"
+              ]
+            },
+            {
+              "label": "Có từ volunteer, volunteering hoặc voluntary",
+              "type": "includes_any",
+              "value": [
+                "volunteer",
+                "volunteers",
+                "volunteering",
+                "volunteered",
+                "voluntary"
+              ]
+            }
+          ],
+          "sample": "Another benefit of volunteering is that it helps young people make friends outside school.",
+          "explain": "Một câu như vậy làm hai việc: cho biết ý mới bắt đầu và nói ý đó là gì. Hãy kiểm tra xem lợi ích của bạn có thật sự khác với *practical skills* không."
+        }
+      ]
+    }
+  ]
+}

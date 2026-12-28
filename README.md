@@ -1,11 +1,34 @@
 # VeriScore-IELTS
 
-Automated Essay Scoring for IELTS Writing Task 1 and Task 2, with rubric-aware ordinal neural
-scorers, factual grounding for Task 1, and conformal band intervals.
+A learning app for IELTS Writing, built on a research system for automated essay scoring: rubric-aware
+ordinal neural scorers, factual grounding for Task 1, and conformal band intervals.
 
-**Status:** the whole pipeline is implemented and tested on synthetic data and a five-essay sample.
-No model has been trained on real data yet, so there are no performance numbers.
+**Status:** the learning app works without a trained model. The scoring pipeline is implemented and
+tested on synthetic data and a five-essay sample. No model has been trained on real data yet, so there
+are no performance numbers, and the app says so instead of showing a band.
 This is a research project, not an official IELTS product.
+
+## Learning app
+```bash
+make learn   # or: python scripts/start_app.py
+```
+It opens http://127.0.0.1:8000 in the browser. The interface is Vietnamese; the English being taught stays English.
+
+- **Lessons.** 24 short lessons in six units. Each asks first and explains after the answer: choose, tap
+  in a text, order, match, fill, read a chart, write a sentence.
+- **Writing practice.** Original Task 1 and Task 2 questions, or your own. Feedback marks places in the
+  essay and links to the lesson about them. After a revision it says what improved.
+- **Review.** Questions answered wrongly and saved words come back after 1, 3, 7, 14, 30 and 60 days.
+- **Private.** Progress and essays are kept in the browser. An essay goes to your own server for
+  feedback, and the app does not store it there.
+
+The feedback is rule-based. It misses errors and can be wrong; it is not a grade.
+
+The app is plain HTML, CSS and JavaScript in [src/veriscore/web](src/veriscore/web), without a build
+step. Lessons are JSON files in `web/content`, checked against
+[learn/content.py](src/veriscore/learn/content.py) at start.
+
+## Scoring pipeline
 
 ```mermaid
 flowchart LR
@@ -59,14 +82,17 @@ make smoke DATA=data/synthetic.csv
 | Command | What it does |
 |---|---|
 | `make smoke` | CPU check of the whole pipeline without a neural model |
+| `make gpu-check` | Trains both real backbones briefly on synthetic rows, to test a GPU machine |
 | `make train-baseline DATA=...` | Reference system `baseline_v1`, Tracks A and B (GPU) |
 | `make train-v2 DATA=...` | DeBERTa-v3, ModernBERT, then the full stack (GPU) |
 | `make ablations DATA=...` | One component changed at a time, with paired tests |
 | `make report` | Figures, and result tables in the docs, from saved runs only |
-| `make api` | FastAPI on port 8000 |
-| `make ui` | Streamlit studio on port 8501 |
+| `make learn` | Learning app, opened in the browser |
+| `make api` | Learning app and API on port 8000 (API reference at `/docs`) |
+| `make ui` | Streamlit research studio on port 8501 |
 
-[docs/GPU_RUN.md](docs/GPU_RUN.md) has the full GPU procedure, including Colab and Kaggle.
+[docs/GPU_RUN.md](docs/GPU_RUN.md) has the full GPU procedure. [docs/KAGGLE.md](docs/KAGGLE.md) goes
+through it on Kaggle, cell by cell, in Vietnamese.
 
 Smoke results go to `artifacts/smoke/`. The numbers of such a tiny run only show that the code works.
 

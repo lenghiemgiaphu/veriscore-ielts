@@ -1,0 +1,2120 @@
+{
+  "id": "task1",
+  "title": "Task 1: mô tả số liệu",
+  "summary": "Đọc biểu đồ, viết overview, tả xu hướng, so sánh và mô tả quy trình.",
+  "lessons": [
+    {
+      "id": "t1-overview",
+      "title": "Viết overview",
+      "goal": "Bạn tìm được đặc điểm chính của biểu đồ và viết câu tổng quan không cần số liệu.",
+      "minutes": 9,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Nhìn biểu đồ trong năm giây. Điều gì **nổi bật nhất**?",
+          "options": [
+            {
+              "text": "Năm 2005, khoảng 26% người đi làm bằng xe buýt",
+              "feedback": "Đúng số liệu, nhưng đây là một chi tiết nhỏ. Đường xe buýt gần như đi ngang."
+            },
+            {
+              "text": "Cả ba phương tiện đều được dùng nhiều hơn",
+              "feedback": "Đường ô tô đi xuống rõ rệt, từ 60% còn 40%."
+            },
+            {
+              "text": "Ô tô giảm dần, còn xe đạp tăng mạnh",
+              "correct": true,
+              "feedback": "Đây là hai thay đổi lớn nhất, nhìn thoáng qua cũng thấy."
+            },
+            {
+              "text": "Xe đạp là phương tiện phổ biến nhất vào năm 2020",
+              "feedback": "Năm 2020 xe đạp ở khoảng 28%, vẫn thấp hơn ô tô ở mức 40%."
+            }
+          ],
+          "explain": "Đặc điểm chính là điều bạn thấy khi **nheo mắt nhìn cả hình**: cái gì cao nhất, cái gì thay đổi nhiều nhất, cái gì đi ngược hướng.",
+          "visual": {
+            "type": "line",
+            "title": "Main way of travelling to work in one city",
+            "unit": "%",
+            "x": [
+              "2000",
+              "2005",
+              "2010",
+              "2015",
+              "2020"
+            ],
+            "series": [
+              {
+                "name": "Car",
+                "values": [
+                  60,
+                  56,
+                  50,
+                  44,
+                  40
+                ]
+              },
+              {
+                "name": "Bus",
+                "values": [
+                  25,
+                  26,
+                  25,
+                  24,
+                  25
+                ]
+              },
+              {
+                "name": "Bicycle",
+                "values": [
+                  5,
+                  9,
+                  15,
+                  22,
+                  28
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "info",
+          "title": "Overview là gì?",
+          "body": "**Overview** là một hoặc hai câu tổng quan, nêu những đặc điểm lớn nhất của biểu đồ. Nó thường mở đầu bằng *Overall*.\n\nOverview trả lời câu hỏi “nhìn chung thì sao?”. Bạn để số liệu cụ thể cho các đoạn thân bài.",
+          "example": "Overall, sales of both products grew, but tea remained the more popular drink."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu nào là overview tốt cho biểu đồ này?",
+          "options": [
+            {
+              "text": "Overall, car use fell from 60% in 2000 to 56% in 2005, 50% in 2010, 44% in 2015 and 40% in 2020.",
+              "feedback": "Đây là phần chi tiết: đầy số liệu và chỉ nói về ô tô."
+            },
+            {
+              "text": "Overall, the line chart gives information about how people in a city travelled to work between 2000 and 2020.",
+              "feedback": "Câu này chỉ giới thiệu biểu đồ nói về gì, chưa nêu đặc điểm nào."
+            },
+            {
+              "text": "Overall, bicycles replaced cars as the most common way to travel.",
+              "feedback": "Sai dữ liệu: đến năm 2020, đường ô tô vẫn cao hơn đường xe đạp."
+            },
+            {
+              "text": "Overall, car use fell while cycling became far more common, although cars stayed in first place.",
+              "correct": true,
+              "feedback": "Câu này nêu hai xu hướng lớn và thứ hạng, không cần con số nào."
+            }
+          ],
+          "explain": "Một overview tốt thường gồm **xu hướng chính** và **thứ hạng** (cái gì cao nhất hoặc thấp nhất).",
+          "visual": {
+            "type": "line",
+            "title": "Main way of travelling to work in one city",
+            "unit": "%",
+            "x": [
+              "2000",
+              "2005",
+              "2010",
+              "2015",
+              "2020"
+            ],
+            "series": [
+              {
+                "name": "Car",
+                "values": [
+                  60,
+                  56,
+                  50,
+                  44,
+                  40
+                ]
+              },
+              {
+                "name": "Bus",
+                "values": [
+                  25,
+                  26,
+                  25,
+                  24,
+                  25
+                ]
+              },
+              {
+                "name": "Bicycle",
+                "values": [
+                  5,
+                  9,
+                  15,
+                  22,
+                  28
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **hai câu** xứng đáng nằm trong overview.",
+          "segments": [
+            {
+              "text": "The castle received 40 thousand visitors in 2015.",
+              "feedback": "Đây là một con số đơn lẻ, hợp với thân bài hơn."
+            },
+            {
+              "text": "The beach was the most popular attraction in both years.",
+              "correct": true,
+              "feedback": "Câu này nêu thứ hạng cao nhất và đúng cho cả hai năm."
+            },
+            {
+              "text": "Visitor numbers at the museum rose by 20 thousand.",
+              "feedback": "Đúng, nhưng chỉ là mức tăng của một nơi, hợp với thân bài."
+            },
+            {
+              "text": "The zoo was the only place to lose visitors.",
+              "correct": true,
+              "feedback": "Câu này nêu điểm khác biệt so với xu hướng chung."
+            }
+          ],
+          "explain": "Câu dành cho overview thường nói về **cả biểu đồ**, với các từ như *the most, both, all, the only*.",
+          "visual": {
+            "type": "bar",
+            "title": "Visitors to four attractions in one town",
+            "unit": "thousand",
+            "x": [
+              "Castle",
+              "Zoo",
+              "Museum",
+              "Beach"
+            ],
+            "series": [
+              {
+                "name": "2015",
+                "values": [
+                  40,
+                  60,
+                  30,
+                  90
+                ]
+              },
+              {
+                "name": "2025",
+                "values": [
+                  55,
+                  45,
+                  50,
+                  120
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành overview cho bảng số liệu.",
+          "template": "Overall, housing was the ___ expense for all three households, while the least money was spent on ___.",
+          "answers": [
+            "largest",
+            "leisure"
+          ],
+          "distractors": [
+            "smallest",
+            "transport",
+            "larger"
+          ],
+          "explain": "Với bảng nhiều số, hãy tìm **số lớn nhất và nhỏ nhất của từng hộ**. Nếu chúng rơi vào cùng một mục ở mọi hộ, bạn đã có overview.",
+          "visual": {
+            "type": "table",
+            "title": "Average monthly spending of three households",
+            "unit": "$",
+            "x": [
+              "Food",
+              "Housing",
+              "Transport",
+              "Leisure"
+            ],
+            "series": [
+              {
+                "name": "Household A",
+                "values": [
+                  400,
+                  900,
+                  150,
+                  100
+                ]
+              },
+              {
+                "name": "Household B",
+                "values": [
+                  500,
+                  1100,
+                  300,
+                  200
+                ]
+              },
+              {
+                "name": "Household C",
+                "values": [
+                  450,
+                  1000,
+                  200,
+                  120
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "choice",
+          "prompt": "Chọn overview phù hợp nhất với biểu đồ tròn này.",
+          "options": [
+            {
+              "text": "Overall, heating took the largest share of energy, followed by computers.",
+              "correct": true,
+              "feedback": "Câu này nêu đúng hai phần lớn nhất theo thứ tự."
+            },
+            {
+              "text": "Overall, energy use in the office rose steadily.",
+              "feedback": "Biểu đồ tròn này chỉ cho một thời điểm, nên không có xu hướng tăng hay giảm."
+            },
+            {
+              "text": "Overall, lighting used more energy than computers.",
+              "feedback": "Ngược lại: ánh sáng chiếm 20%, còn máy tính chiếm 25%."
+            },
+            {
+              "text": "Overall, the office should turn down its heating.",
+              "feedback": "Đây là lời khuyên. Task 1 chỉ yêu cầu mô tả những gì biểu đồ cho thấy."
+            }
+          ],
+          "explain": "Khi không có thời gian trên biểu đồ, đừng dùng *rise* hay *fall*. Hãy nói về **phần lớn nhất, nhỏ nhất** và thứ tự.",
+          "visual": {
+            "type": "pie",
+            "title": "Energy use in one office building",
+            "unit": "%",
+            "x": [
+              "Heating",
+              "Computers",
+              "Lighting",
+              "Other"
+            ],
+            "series": [
+              {
+                "name": "Share",
+                "values": [
+                  45,
+                  25,
+                  20,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "order",
+          "prompt": "Sắp xếp thành bài viết: giới thiệu, tổng quan, rồi đến chi tiết theo thời gian.",
+          "items": [
+            "The bar chart compares visitor numbers at four attractions in 2015 and 2025.",
+            "Overall, the beach was the most popular, and only the zoo lost visitors.",
+            "In 2015, the beach attracted 90 thousand people, while the zoo came second with 60 thousand.",
+            "By 2025, the figure for the beach had reached 120 thousand, whereas the zoo had dropped to 45 thousand."
+          ],
+          "explain": "Đặt overview ngay sau câu giới thiệu là lựa chọn an toàn: người đọc nắm bức tranh chung trước khi đi vào số liệu.",
+          "visual": {
+            "type": "bar",
+            "title": "Visitors to four attractions in one town",
+            "unit": "thousand",
+            "x": [
+              "Castle",
+              "Zoo",
+              "Museum",
+              "Beach"
+            ],
+            "series": [
+              {
+                "name": "2015",
+                "values": [
+                  40,
+                  60,
+                  30,
+                  90
+                ]
+              },
+              {
+                "name": "2025",
+                "values": [
+                  55,
+                  45,
+                  50,
+                  120
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "match",
+          "prompt": "Mỗi loại hình cần một câu hỏi khác nhau để tìm đặc điểm chính. Hãy ghép.",
+          "pairs": [
+            [
+              "Biểu đồ đường qua nhiều năm",
+              "Xu hướng chung là tăng hay giảm?"
+            ],
+            [
+              "Một biểu đồ tròn",
+              "Phần nào chiếm tỉ lệ lớn nhất?"
+            ],
+            [
+              "Sơ đồ quy trình",
+              "Có bao nhiêu bước, bắt đầu và kết thúc ở đâu?"
+            ],
+            [
+              "Hai bản đồ của cùng một nơi",
+              "Công trình nào đã xuất hiện hoặc biến mất?"
+            ]
+          ],
+          "explain": "Trước khi viết, hãy hỏi đúng câu hỏi cho loại hình đó. Câu trả lời thường trở thành overview của bạn."
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết overview (một hoặc hai câu) cho biểu đồ này. Mở đầu bằng *Overall* hoặc *In general* và không dùng số liệu cụ thể.",
+          "checks": [
+            {
+              "label": "Có ít nhất 12 từ",
+              "type": "min_words",
+              "value": 12
+            },
+            {
+              "label": "Có Overall, In general hoặc cụm tương tự",
+              "type": "includes_any",
+              "value": [
+                "overall",
+                "in general",
+                "generally",
+                "it is clear",
+                "it can be seen",
+                "in summary"
+              ]
+            },
+            {
+              "label": "Không có số liệu của biểu đồ như 85 hay 90",
+              "type": "excludes_all",
+              "value": [
+                "85",
+                "70",
+                "50",
+                "30",
+                "20",
+                "75",
+                "90"
+              ]
+            }
+          ],
+          "sample": "Overall, the proportion of homes with a landline fell steadily, while mobile phone ownership rose sharply. By the end of the period, mobile phones were far more common than landlines.",
+          "explain": "Hãy kiểm tra hai điều: bạn đã nói tới **cả hai đường** chưa, và đã nêu loại nào phổ biến hơn vào cuối giai đoạn chưa?",
+          "visual": {
+            "type": "line",
+            "title": "Homes with a landline and homes with a mobile phone in one region",
+            "unit": "%",
+            "x": [
+              "2000",
+              "2005",
+              "2010",
+              "2015"
+            ],
+            "series": [
+              {
+                "name": "Landline",
+                "values": [
+                  85,
+                  70,
+                  50,
+                  30
+                ]
+              },
+              {
+                "name": "Mobile phone",
+                "values": [
+                  20,
+                  50,
+                  75,
+                  90
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t1-trends",
+      "title": "Mô tả xu hướng",
+      "goal": "Bạn dùng đúng động từ, trạng từ và thì để mô tả số liệu thay đổi theo thời gian.",
+      "minutes": 9,
+      "criterion": "lr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Lượng vé bán ra **tăng mạnh nhất** trong khoảng nào?",
+          "options": [
+            {
+              "text": "Từ tháng 1 đến tháng 2",
+              "feedback": "Đường này chỉ nhích lên một chút, từ 20 lên 22 nghìn vé."
+            },
+            {
+              "text": "Từ tháng 2 đến tháng 3",
+              "correct": true,
+              "feedback": "Đây là đoạn dốc lên nhất: từ 22 lên 40 nghìn vé."
+            },
+            {
+              "text": "Từ tháng 3 đến tháng 4",
+              "feedback": "Đoạn này nằm ngang, số vé giữ ở mức 40 nghìn."
+            },
+            {
+              "text": "Từ tháng 5 đến tháng 6",
+              "feedback": "Đoạn này rất dốc nhưng đi xuống, tức là giảm mạnh."
+            }
+          ],
+          "explain": "**Độ dốc** của đường cho biết tốc độ thay đổi. Mỗi kiểu dốc có những từ tiếng Anh riêng, và bạn sẽ học ngay sau đây.",
+          "visual": {
+            "type": "line",
+            "title": "Cinema tickets sold per month in one town",
+            "unit": "thousand",
+            "x": [
+              "January",
+              "February",
+              "March",
+              "April",
+              "May",
+              "June"
+            ],
+            "series": [
+              {
+                "name": "Tickets",
+                "values": [
+                  20,
+                  22,
+                  40,
+                  40,
+                  38,
+                  15
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép mỗi cụm động từ với nghĩa của nó.",
+          "pairs": [
+            [
+              "rose",
+              "tăng"
+            ],
+            [
+              "declined",
+              "giảm"
+            ],
+            [
+              "remained stable",
+              "giữ nguyên"
+            ],
+            [
+              "fluctuated",
+              "lên xuống thất thường"
+            ],
+            [
+              "peaked",
+              "đạt mức cao nhất"
+            ]
+          ],
+          "explain": "Đây là năm chuyển động cơ bản của một đường. Bạn chỉ cần dùng chắc vài từ cho mỗi loại, không cần học cả danh sách dài."
+        },
+        {
+          "kind": "info",
+          "title": "Thay đổi nhanh hay chậm?",
+          "body": "Thêm **trạng từ** (adverb) sau động từ để nói mức độ: *slightly* (nhẹ), *gradually* (dần dần), *steadily* (đều đặn), *sharply* (mạnh).\n\nBạn cũng có thể đảo sang **tính từ + danh từ**. Hai cách này giúp bài viết bớt lặp.",
+          "example": "Prices rose sharply. / There was a sharp rise in prices."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Nhìn biểu đồ và chọn trạng từ đúng mức độ.",
+          "template": "Ticket sales rose ___ in February and then climbed ___ in March.",
+          "answers": [
+            "slightly",
+            "sharply"
+          ],
+          "distractors": [
+            "slight",
+            "sharp"
+          ],
+          "explain": "Sau động từ *rose, climbed* bạn cần **trạng từ** có đuôi *-ly*. *Slight* và *sharp* là tính từ, chỉ đứng trước danh từ như *a sharp rise*.",
+          "visual": {
+            "type": "line",
+            "title": "Cinema tickets sold per month in one town",
+            "unit": "thousand",
+            "x": [
+              "January",
+              "February",
+              "March",
+              "April",
+              "May",
+              "June"
+            ],
+            "series": [
+              {
+                "name": "Tickets",
+                "values": [
+                  20,
+                  22,
+                  40,
+                  40,
+                  38,
+                  15
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu nào mô tả đúng chuyện xảy ra trong **tháng 6**?",
+          "options": [
+            {
+              "text": "Ticket sales were fallen dramatically in June.",
+              "feedback": "“Fall” không dùng ở thể bị động. Con số tự giảm: “fell”."
+            },
+            {
+              "text": "Ticket sales dropped slightly in June.",
+              "feedback": "Ngữ pháp đúng nhưng sai mức độ: từ 38 xuống 15 nghìn là giảm rất mạnh."
+            },
+            {
+              "text": "Ticket sales fell dramatic in June.",
+              "feedback": "Sau động từ “fell” cần trạng từ “dramatically”."
+            },
+            {
+              "text": "Ticket sales fell dramatically in June.",
+              "correct": true,
+              "feedback": "Đúng động từ, đúng trạng từ và đúng mức độ thay đổi."
+            }
+          ],
+          "explain": "Các động từ *rise, fall, increase, decrease* khi tả số liệu dùng ở **thể chủ động**. Hãy chọn trạng từ theo dữ liệu, không theo thói quen.",
+          "visual": {
+            "type": "line",
+            "title": "Cinema tickets sold per month in one town",
+            "unit": "thousand",
+            "x": [
+              "January",
+              "February",
+              "March",
+              "April",
+              "May",
+              "June"
+            ],
+            "series": [
+              {
+                "name": "Tickets",
+                "values": [
+                  20,
+                  22,
+                  40,
+                  40,
+                  38,
+                  15
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "slider",
+          "prompt": "Từ năm 2021 đến năm 2022, trường này có **thêm** khoảng bao nhiêu học viên?",
+          "min": 0,
+          "max": 400,
+          "step": 10,
+          "answer": 150,
+          "tolerance": 30,
+          "unit": "học viên",
+          "explain": "Đường đi từ khoảng 250 lên khoảng 400, tức là tăng khoảng 150. Bạn có thể viết: *The number rose by about 150*, hoặc *rose to about 400*. **By** nêu mức tăng thêm, **to** nêu mức đạt tới.",
+          "visual": {
+            "type": "line",
+            "title": "Students at a language school",
+            "unit": "students",
+            "x": [
+              "2018",
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023"
+            ],
+            "series": [
+              {
+                "name": "Students",
+                "values": [
+                  100,
+                  150,
+                  150,
+                  250,
+                  400,
+                  350
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **những câu** mô tả sai biểu đồ hoặc dùng sai thì.",
+          "segments": [
+            {
+              "text": "The number of students rose between 2018 and 2019.",
+              "feedback": "Đúng: đường đi lên từ 100 đến 150."
+            },
+            {
+              "text": "It then remained stable for a year.",
+              "feedback": "Đúng: từ 2019 đến 2020 đường nằm ngang."
+            },
+            {
+              "text": "From 2020 to 2022, the figure fell sharply.",
+              "correct": true,
+              "feedback": "Sai hướng: trong giai đoạn này đường đi lên rất dốc."
+            },
+            {
+              "text": "It reached a peak of 400 in 2022.",
+              "feedback": "Đúng: đây là điểm cao nhất của đường."
+            },
+            {
+              "text": "In 2023, the number increases to 350.",
+              "correct": true,
+              "feedback": "Sai hai chỗ: con số giảm chứ không tăng, và năm đã qua thì cần thì quá khứ: “fell to 350”."
+            }
+          ],
+          "explain": "Với mỗi câu mô tả, hãy soát ba thứ: **hướng, mức độ và thì**. Số liệu của những năm đã qua dùng thì quá khứ đơn.",
+          "visual": {
+            "type": "line",
+            "title": "Students at a language school",
+            "unit": "students",
+            "x": [
+              "2018",
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023"
+            ],
+            "series": [
+              {
+                "name": "Students",
+                "values": [
+                  100,
+                  150,
+                  150,
+                  250,
+                  400,
+                  350
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "choice",
+          "prompt": "Số liệu năm 2030 và 2035 là **dự báo**. Câu nào viết đúng?",
+          "options": [
+            {
+              "text": "The number of electric cars is expected to reach 70 thousand in 2035.",
+              "correct": true,
+              "feedback": "“Is expected to” cho thấy đây là dự báo, chưa xảy ra."
+            },
+            {
+              "text": "The number of electric cars reached 70 thousand in 2035.",
+              "feedback": "Thì quá khứ khiến người đọc hiểu rằng việc này đã xảy ra."
+            },
+            {
+              "text": "The number of electric cars has reached 70 thousand in 2035.",
+              "feedback": "Hiện tại hoàn thành cũng nói về việc đã xảy ra, và không đi với một năm cụ thể."
+            },
+            {
+              "text": "The number of electric cars is expected to rise by 70 thousand in 2035.",
+              "feedback": "70 nghìn là mức đạt tới, không phải mức tăng thêm, nên “by” là sai."
+            }
+          ],
+          "explain": "Luôn nhìn **mốc thời gian** trước khi chọn thì. Với dự báo, hãy dùng *is expected to, is predicted to* hoặc *is projected to*.",
+          "visual": {
+            "type": "bar",
+            "title": "Electric cars in one city (2030 and 2035 are projections)",
+            "unit": "thousand",
+            "x": [
+              "2020",
+              "2025",
+              "2030",
+              "2035"
+            ],
+            "series": [
+              {
+                "name": "Electric cars",
+                "values": [
+                  5,
+                  20,
+                  45,
+                  70
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "order",
+          "prompt": "Sắp xếp các câu thành một đoạn mô tả theo đúng thứ tự thời gian.",
+          "items": [
+            "Ticket sales stood at 20 thousand at the start of the year.",
+            "The figure edged up to 22 thousand in February.",
+            "It then jumped to 40 thousand in March and stayed there in April.",
+            "After a small dip in May, sales plunged to 15 thousand in June."
+          ],
+          "explain": "Đi theo thời gian là cách dễ đọc nhất cho biểu đồ đường. Để ý cách gộp hai chuyển động vào một câu: *jumped ... and stayed there*.",
+          "visual": {
+            "type": "line",
+            "title": "Cinema tickets sold per month in one town",
+            "unit": "thousand",
+            "x": [
+              "January",
+              "February",
+              "March",
+              "April",
+              "May",
+              "June"
+            ],
+            "series": [
+              {
+                "name": "Tickets",
+                "values": [
+                  20,
+                  22,
+                  40,
+                  40,
+                  38,
+                  15
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết hai câu mô tả lượng nước đóng chai bán ra. Dùng ít nhất một động từ chỉ thay đổi và một từ chỉ mức độ.",
+          "checks": [
+            {
+              "label": "Có ít nhất 15 từ",
+              "type": "min_words",
+              "value": 15
+            },
+            {
+              "label": "Có từ chỉ thay đổi, ví dụ rose, increased, fell, dropped",
+              "type": "includes_any",
+              "value": [
+                "rose",
+                "risen",
+                "rise",
+                "rising",
+                "increased",
+                "increase",
+                "increasing",
+                "grew",
+                "grown",
+                "growth",
+                "climbed",
+                "jumped",
+                "jump",
+                "surged",
+                "surge",
+                "soared",
+                "doubled",
+                "went up",
+                "fell",
+                "fallen",
+                "fall",
+                "falling",
+                "dropped",
+                "drop",
+                "decreased",
+                "decrease",
+                "declined",
+                "decline",
+                "dipped",
+                "dip",
+                "went down"
+              ]
+            },
+            {
+              "label": "Có từ chỉ mức độ, ví dụ slightly, sharply, gradually",
+              "type": "includes_any",
+              "value": [
+                "slightly",
+                "slight",
+                "sharply",
+                "sharp",
+                "steadily",
+                "steady",
+                "gradually",
+                "gradual",
+                "dramatically",
+                "dramatic",
+                "significantly",
+                "significant",
+                "considerably",
+                "considerable",
+                "rapidly",
+                "rapid",
+                "quickly",
+                "slowly",
+                "marginally",
+                "marginal",
+                "moderately",
+                "moderate",
+                "substantially",
+                "substantial",
+                "markedly",
+                "noticeably",
+                "steeply",
+                "steep",
+                "suddenly",
+                "sudden",
+                "small",
+                "modest",
+                "modestly",
+                "strongly",
+                "hugely",
+                "greatly",
+                "a little",
+                "a lot",
+                "much"
+              ]
+            }
+          ],
+          "sample": "Sales of bottled water increased slightly in 2018 and then rose sharply to 25 thousand in 2019. After remaining stable in 2020, they fell to 18 thousand in 2021.",
+          "explain": "Hãy so từng từ chỉ mức độ của bạn với biểu đồ: chỗ bạn viết *sharply* có thật sự dốc không? Bạn đã dùng thì quá khứ cho cả hai câu chưa?",
+          "visual": {
+            "type": "line",
+            "title": "Bottled water sold at one supermarket",
+            "unit": "thousand bottles",
+            "x": [
+              "2017",
+              "2018",
+              "2019",
+              "2020",
+              "2021"
+            ],
+            "series": [
+              {
+                "name": "Bottles",
+                "values": [
+                  10,
+                  12,
+                  25,
+                  25,
+                  18
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t1-compare",
+      "title": "So sánh số liệu",
+      "goal": "Bạn so sánh các hạng mục bằng the highest, twice as many, whereas và nhóm chúng hợp lý.",
+      "minutes": 9,
+      "criterion": "gra",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Nhìn biểu đồ. Nhận xét nào **đúng**?",
+          "options": [
+            {
+              "text": "Adults spent more time on sport than any other group.",
+              "feedback": "Người lớn có cột thể thao thấp nhất, chỉ khoảng 3 giờ."
+            },
+            {
+              "text": "Children spent more hours on screens than adults did.",
+              "feedback": "Trẻ em khoảng 10 giờ, còn người lớn khoảng 20 giờ."
+            },
+            {
+              "text": "Retired people did less sport than adults.",
+              "feedback": "Người nghỉ hưu khoảng 4 giờ, nhiều hơn người lớn một chút."
+            },
+            {
+              "text": "Teenagers had the highest screen time.",
+              "correct": true,
+              "feedback": "Cột màn hình của thiếu niên cao nhất, khoảng 24 giờ."
+            }
+          ],
+          "explain": "Khi biểu đồ có nhiều nhóm mà không có thời gian, việc chính của bạn là **so sánh**, không phải đọc từng cột.",
+          "visual": {
+            "type": "bar",
+            "title": "Weekly hours spent on sport and on screens",
+            "unit": "hours",
+            "x": [
+              "Children",
+              "Teenagers",
+              "Adults",
+              "Retired people"
+            ],
+            "series": [
+              {
+                "name": "Sport",
+                "values": [
+                  8,
+                  6,
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "Screens",
+                "values": [
+                  10,
+                  24,
+                  20,
+                  16
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "info",
+          "title": "Ba kiểu so sánh hay dùng",
+          "body": "**So sánh nhất**: *the highest, the lowest, the most common*.\n\n**So sánh hơn**: *higher than, more common than*.\n\n**Gấp mấy lần**: *twice as much as, three times as many as*.\n\nDùng *many* với danh từ đếm được (*cars*) và *much* với danh từ không đếm được (*water*).",
+          "example": "The north produced twice as much rice as the south."
+        },
+        {
+          "kind": "slider",
+          "prompt": "Lượng thủy tinh tái chế ở Town B gấp khoảng **mấy lần** Town A?",
+          "min": 1,
+          "max": 6,
+          "step": 0.5,
+          "answer": 3,
+          "tolerance": 0.5,
+          "unit": "lần",
+          "explain": "Town B ở mức 60 tấn, Town A ở mức 20 tấn, tức là gấp ba. Ta viết: *Town B recycled three times as much glass as Town A*.",
+          "visual": {
+            "type": "bar",
+            "title": "Glass recycled in five towns in one month",
+            "unit": "tonnes",
+            "x": [
+              "Town A",
+              "Town B",
+              "Town C",
+              "Town D",
+              "Town E"
+            ],
+            "series": [
+              {
+                "name": "Glass",
+                "values": [
+                  20,
+                  60,
+                  30,
+                  40,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành hai câu so sánh gấp số lần.",
+          "template": "Town B recycled three ___ as much glass as Town A, while Town D recycled ___ as much as Town A.",
+          "answers": [
+            "times",
+            "twice"
+          ],
+          "distractors": [
+            "time",
+            "two",
+            "second"
+          ],
+          "explain": "Gấp đôi là **twice as much as**, không phải *two as much*. Từ gấp ba trở lên dùng **số + times as much as**.",
+          "visual": {
+            "type": "bar",
+            "title": "Glass recycled in five towns in one month",
+            "unit": "tonnes",
+            "x": [
+              "Town A",
+              "Town B",
+              "Town C",
+              "Town D",
+              "Town E"
+            ],
+            "series": [
+              {
+                "name": "Glass",
+                "values": [
+                  20,
+                  60,
+                  30,
+                  40,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép mỗi thị trấn với nhận xét đúng theo biểu đồ.",
+          "pairs": [
+            [
+              "Town B",
+              "recycled the largest amount of glass."
+            ],
+            [
+              "Town C",
+              "recycled half as much glass as Town B."
+            ],
+            [
+              "Town D",
+              "recycled twice as much glass as Town A."
+            ],
+            [
+              "Town E",
+              "recycled the smallest amount of glass."
+            ]
+          ],
+          "explain": "Hãy chọn mốc so sánh đem lại quan hệ **dễ nhớ**, như một nửa hay gấp đôi. Những quan hệ đó đáng viết hơn một dãy số rời.",
+          "visual": {
+            "type": "bar",
+            "title": "Glass recycled in five towns in one month",
+            "unit": "tonnes",
+            "x": [
+              "Town A",
+              "Town B",
+              "Town C",
+              "Town D",
+              "Town E"
+            ],
+            "series": [
+              {
+                "name": "Glass",
+                "values": [
+                  20,
+                  60,
+                  30,
+                  40,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "choice",
+          "prompt": "*Whereas* nghĩa là “trong khi”, dùng để đối chiếu hai vế. Câu nào dùng đúng?",
+          "options": [
+            {
+              "text": "In the city, 80% of homes had a laptop, whereas the countryside was 60%.",
+              "feedback": "“The countryside was 60%” so sánh lệch: vùng quê không phải là 60%. Cần “the figure for the countryside”."
+            },
+            {
+              "text": "In the city, 80% of homes had a laptop, whereas the figure for the countryside was 60%.",
+              "correct": true,
+              "feedback": "Hai vế đều nói về tỉ lệ hộ có laptop, nên so sánh cân nhau."
+            },
+            {
+              "text": "In the city, 80% of homes had a laptop. Whereas the figure for the countryside was 60%.",
+              "feedback": "Mệnh đề “whereas” không đứng riêng thành câu được. Hãy đổi dấu chấm thành dấu phẩy."
+            },
+            {
+              "text": "In the city, 80% of homes had a laptop, but whereas the figure for the countryside was 60%.",
+              "feedback": "“But” và “whereas” cùng nêu sự đối lập, chỉ giữ một từ."
+            }
+          ],
+          "explain": "Hãy so sánh **cùng loại với cùng loại**: tỉ lệ với tỉ lệ, số lượng với số lượng. Cụm *the figure for ...* giúp bạn làm điều này rất gọn.",
+          "visual": {
+            "type": "table",
+            "title": "Homes with each device",
+            "unit": "%",
+            "x": [
+              "Laptop",
+              "Tablet",
+              "Smart TV",
+              "Games console"
+            ],
+            "series": [
+              {
+                "name": "City",
+                "values": [
+                  80,
+                  50,
+                  70,
+                  40
+                ]
+              },
+              {
+                "name": "Countryside",
+                "values": [
+                  60,
+                  50,
+                  45,
+                  35
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "fill",
+          "prompt": "Nhìn bảng và hoàn thành câu so sánh hai khu vực.",
+          "template": "City homes were ___ likely to have a smart TV than rural homes, but tablets were ___ common in both areas.",
+          "answers": [
+            "more",
+            "equally"
+          ],
+          "distractors": [
+            "most",
+            "much",
+            "same"
+          ],
+          "explain": "Thấy *than* thì trước đó cần **so sánh hơn**. Khi hai số bằng nhau, dùng **equally** + tính từ, không dùng *same* + tính từ.",
+          "visual": {
+            "type": "table",
+            "title": "Homes with each device",
+            "unit": "%",
+            "x": [
+              "Laptop",
+              "Tablet",
+              "Smart TV",
+              "Games console"
+            ],
+            "series": [
+              {
+                "name": "City",
+                "values": [
+                  80,
+                  50,
+                  70,
+                  40
+                ]
+              },
+              {
+                "name": "Countryside",
+                "values": [
+                  60,
+                  50,
+                  45,
+                  35
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **những câu** không khớp với bảng số liệu.",
+          "segments": [
+            {
+              "text": "The gap between the two areas was largest for smart TVs.",
+              "feedback": "Đúng: 70% và 45%, chênh nhau 25 điểm phần trăm."
+            },
+            {
+              "text": "Tablets were twice as common in the city as in the countryside.",
+              "correct": true,
+              "feedback": "Sai: tỉ lệ có máy tính bảng ở hai nơi bằng nhau, đều là 50%."
+            },
+            {
+              "text": "The games console was the least common device in both areas.",
+              "feedback": "Đúng: 40% là số thấp nhất ở thành phố, 35% là số thấp nhất ở nông thôn."
+            },
+            {
+              "text": "In the countryside, smart TVs were more common than laptops.",
+              "correct": true,
+              "feedback": "Sai: ở nông thôn, smart TV là 45%, còn laptop là 60%."
+            },
+            {
+              "text": "The laptop was the most common device in both areas.",
+              "feedback": "Đúng: 80% là số cao nhất ở thành phố, 60% là số cao nhất ở nông thôn."
+            }
+          ],
+          "explain": "Trước khi viết *the most, twice, more than*, hãy đặt ngón tay vào đúng **hai con số** bạn đang so sánh.",
+          "visual": {
+            "type": "table",
+            "title": "Homes with each device",
+            "unit": "%",
+            "x": [
+              "Laptop",
+              "Tablet",
+              "Smart TV",
+              "Games console"
+            ],
+            "series": [
+              {
+                "name": "City",
+                "values": [
+                  80,
+                  50,
+                  70,
+                  40
+                ]
+              },
+              {
+                "name": "Countryside",
+                "values": [
+                  60,
+                  50,
+                  45,
+                  35
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "choice",
+          "prompt": "Bạn viết hai đoạn thân bài cho bảng này. Cách chia nào giúp người đọc **thấy được so sánh**?",
+          "options": [
+            {
+              "text": "Đoạn 1 về laptop và smart TV (chênh lệch lớn), đoạn 2 về tablet và games console (gần bằng nhau)",
+              "correct": true,
+              "feedback": "Mỗi đoạn có một ý chung, nên các con số cùng hỗ trợ một nhận xét."
+            },
+            {
+              "text": "Đoạn 1 liệt kê bốn số của thành phố, đoạn 2 liệt kê bốn số của nông thôn, không nhắc lại đoạn trước",
+              "feedback": "Người đọc phải tự lật qua lật lại để so sánh hai nơi."
+            },
+            {
+              "text": "Đoạn 1 mô tả thành phố thật kỹ, đoạn 2 giải thích vì sao người ta thích dùng laptop",
+              "feedback": "Bỏ mất nông thôn, và lý do yêu thích laptop không có trong bảng."
+            },
+            {
+              "text": "Đoạn 1 chép lại cả tám con số theo thứ tự, đoạn 2 nêu ý kiến của bạn về công nghệ",
+              "feedback": "Chép số không phải là so sánh, và Task 1 không hỏi ý kiến."
+            }
+          ],
+          "explain": "Hãy **nhóm theo điểm giống hoặc khác**, đừng nhóm theo thứ tự xuất hiện trong bảng.",
+          "visual": {
+            "type": "table",
+            "title": "Homes with each device",
+            "unit": "%",
+            "x": [
+              "Laptop",
+              "Tablet",
+              "Smart TV",
+              "Games console"
+            ],
+            "series": [
+              {
+                "name": "City",
+                "values": [
+                  80,
+                  50,
+                  70,
+                  40
+                ]
+              },
+              {
+                "name": "Countryside",
+                "values": [
+                  60,
+                  50,
+                  45,
+                  35
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết hai câu so sánh lượng cà phê và trà bán ra ở các quán. Dùng ít nhất một cấu trúc so sánh.",
+          "checks": [
+            {
+              "label": "Có ít nhất 15 từ",
+              "type": "min_words",
+              "value": 15
+            },
+            {
+              "label": "Có từ dùng để so sánh, ví dụ than, twice, whereas, the most",
+              "type": "includes_any",
+              "value": [
+                "than",
+                "whereas",
+                "while",
+                "twice",
+                "times",
+                "double",
+                "half",
+                "most",
+                "highest",
+                "largest",
+                "least",
+                "lowest",
+                "smallest",
+                "fewest",
+                "more",
+                "less",
+                "fewer",
+                "same",
+                "equal",
+                "equally",
+                "compared",
+                "in contrast",
+                "by contrast",
+                "both",
+                "similar",
+                "as many",
+                "as much",
+                "but",
+                "however"
+              ]
+            }
+          ],
+          "sample": "The station cafe sold four times as much coffee as tea, whereas the library cafe sold twice as much tea as coffee. At the park cafe, sales of the two drinks were equal.",
+          "explain": "Hãy tự soát: hai vế so sánh có **cùng loại** không, và quan hệ bạn nêu có đúng với các cột không?",
+          "visual": {
+            "type": "bar",
+            "title": "Hot drinks sold per day at three cafes",
+            "unit": "cups",
+            "x": [
+              "Station cafe",
+              "Library cafe",
+              "Park cafe"
+            ],
+            "series": [
+              {
+                "name": "Coffee",
+                "values": [
+                  120,
+                  40,
+                  60
+                ]
+              },
+              {
+                "name": "Tea",
+                "values": [
+                  30,
+                  80,
+                  60
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t1-figures",
+      "title": "Chọn và báo cáo số liệu",
+      "goal": "Bạn đọc, làm tròn và viết số liệu chính xác, phân biệt được percent và percentage point.",
+      "minutes": 9,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "slider",
+          "prompt": "Ước lượng từ biểu đồ: trong **tháng 4**, thư viện cho mượn khoảng bao nhiêu cuốn sách?",
+          "min": 0,
+          "max": 800,
+          "step": 10,
+          "answer": 490,
+          "tolerance": 30,
+          "unit": "cuốn",
+          "explain": "Điểm của tháng 4 nằm ngay dưới mốc 500, ở khoảng 490. Khi điểm không rơi đúng vạch, bạn được phép ước lượng, miễn là **nói rõ đó là con số gần đúng**.",
+          "visual": {
+            "type": "line",
+            "title": "Books borrowed from one library",
+            "unit": "books",
+            "x": [
+              "January",
+              "February",
+              "March",
+              "April",
+              "May",
+              "June"
+            ],
+            "series": [
+              {
+                "name": "Books",
+                "values": [
+                  200,
+                  310,
+                  405,
+                  490,
+                  610,
+                  700
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "fill",
+          "prompt": "Diễn đạt con số gần đúng. Chọn từ hợp với biểu đồ.",
+          "template": "In April, ___ under 500 books were borrowed. In May, the figure was slightly ___ 600.",
+          "answers": [
+            "just",
+            "above"
+          ],
+          "distractors": [
+            "near",
+            "more",
+            "exact"
+          ],
+          "explain": "**Just under** là ngay dưới một mốc, **slightly above** hoặc *just over* là nhỉnh hơn một mốc. Chúng chính xác hơn *about* vì cho biết lệch về phía nào.",
+          "visual": {
+            "type": "line",
+            "title": "Books borrowed from one library",
+            "unit": "books",
+            "x": [
+              "January",
+              "February",
+              "March",
+              "April",
+              "May",
+              "June"
+            ],
+            "series": [
+              {
+                "name": "Books",
+                "values": [
+                  200,
+                  310,
+                  405,
+                  490,
+                  610,
+                  700
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "info",
+          "title": "Gần đúng nhưng trung thực",
+          "body": "Dùng *approximately, about, around* khi bạn ước lượng. Dùng *just under, almost* khi số thật thấp hơn mốc một chút, và *just over* khi cao hơn.\n\nNếu bảng ghi sẵn số, bạn có thể chép đúng số đó. Đừng thêm *about* vào một con số chính xác.",
+          "example": "Approximately 300 people replied, and just over half were women."
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép mỗi tỉ lệ với cách nói tự nhiên.",
+          "pairs": [
+            [
+              "25%",
+              "a quarter"
+            ],
+            [
+              "33%",
+              "about a third"
+            ],
+            [
+              "49%",
+              "just under half"
+            ],
+            [
+              "51%",
+              "just over half"
+            ],
+            [
+              "74%",
+              "almost three quarters"
+            ]
+          ],
+          "explain": "Đổi vài phần trăm sang **phân số** giúp người đọc hình dung nhanh và giúp bài viết đỡ lặp ký hiệu %."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Từ 2005 đến 2020, tỉ lệ học sinh đi bộ đến trường thay đổi thế nào? Chọn câu **đúng**.",
+          "options": [
+            {
+              "text": "The proportion rose by 10%.",
+              "feedback": "Tăng 10% của 20 chỉ là thêm 2, tức là lên 22%. Khoảng cách từ 20% đến 30% phải gọi là điểm phần trăm."
+            },
+            {
+              "text": "The proportion rose to 10%.",
+              "feedback": "“To” chỉ mức đạt tới. Tỉ lệ đạt tới 30%, không phải 10%."
+            },
+            {
+              "text": "The proportion rose by 10 percentage points.",
+              "correct": true,
+              "feedback": "30% trừ 20% là 10 điểm phần trăm."
+            },
+            {
+              "text": "The proportion rose by 30 percentage points.",
+              "feedback": "30% là mức cuối, không phải mức tăng thêm."
+            }
+          ],
+          "explain": "Hiệu của hai tỉ lệ phần trăm tính bằng **percentage points** (điểm phần trăm). Nếu dùng *percent*, mức tăng từ 20 lên 30 là 50%, vì 10 bằng một nửa của 20.",
+          "visual": {
+            "type": "bar",
+            "title": "Pupils who walk to school in one district",
+            "unit": "%",
+            "x": [
+              "2005",
+              "2010",
+              "2015",
+              "2020"
+            ],
+            "series": [
+              {
+                "name": "Pupils",
+                "values": [
+                  20,
+                  22,
+                  26,
+                  30
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "fill",
+          "prompt": "Giới từ nhỏ nhưng đổi cả nghĩa. Hoàn thành đoạn mô tả giá thuê nhà.",
+          "template": "The rent stood ___ $400 in 2019. It rose ___ $250 over the whole period and reached a peak ___ $650 in 2023.",
+          "answers": [
+            "at",
+            "by",
+            "of"
+          ],
+          "distractors": [
+            "to",
+            "in"
+          ],
+          "explain": "**Stand at** là đang ở mức nào, **rise by** là tăng thêm bao nhiêu, **rise to** là tăng đến mức nào, và **a peak of** là đỉnh ở mức nào.",
+          "visual": {
+            "type": "line",
+            "title": "Monthly rent for a one-room flat in one town",
+            "unit": "$",
+            "x": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023"
+            ],
+            "series": [
+              {
+                "name": "Rent",
+                "values": [
+                  400,
+                  450,
+                  450,
+                  500,
+                  650
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "slider",
+          "prompt": "Từ 2019 đến 2022, giá thuê đi từ 400 lên 500 đô la. Đó là tăng bao nhiêu **phần trăm** so với năm 2019?",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "answer": 25,
+          "tolerance": 0,
+          "unit": "%",
+          "explain": "Mức tăng là 100, chia cho giá **ban đầu** là 400, được 25%. Luôn chia cho số ban đầu, không chia cho số cuối.",
+          "visual": {
+            "type": "line",
+            "title": "Monthly rent for a one-room flat in one town",
+            "unit": "$",
+            "x": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023"
+            ],
+            "series": [
+              {
+                "name": "Rent",
+                "values": [
+                  400,
+                  450,
+                  450,
+                  500,
+                  650
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **những câu** báo cáo sai số liệu. Chú ý đơn vị của bảng.",
+          "segments": [
+            {
+              "text": "East Station handled just under 50 thousand passengers a day.",
+              "feedback": "Đúng: con số là 48 nghìn."
+            },
+            {
+              "text": "West Station was used by 99 passengers a day.",
+              "correct": true,
+              "feedback": "Sai đơn vị: bảng tính bằng nghìn, nên phải là 99 thousand."
+            },
+            {
+              "text": "The figure for South Station was just over 50 thousand.",
+              "feedback": "Đúng: con số là 51 nghìn."
+            },
+            {
+              "text": "North Station had a quarter of East Station's passengers.",
+              "feedback": "Đúng: 12 bằng một phần tư của 48."
+            },
+            {
+              "text": "Together, East and South served about 200 thousand passengers a day.",
+              "correct": true,
+              "feedback": "Sai: 48 cộng 51 là 99, tức là khoảng 100 nghìn."
+            }
+          ],
+          "explain": "Đọc **tiêu đề và đơn vị** trước khi đọc số. Viết thiếu chữ *thousand* sẽ làm con số sai đi một nghìn lần.",
+          "visual": {
+            "type": "table",
+            "title": "Passengers per day at four stations",
+            "unit": "thousand",
+            "x": [
+              "North",
+              "East",
+              "South",
+              "West"
+            ],
+            "series": [
+              {
+                "name": "Passengers",
+                "values": [
+                  12,
+                  48,
+                  51,
+                  99
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "choice",
+          "prompt": "Bạn chỉ có một câu để mô tả đường này trong thân bài. Câu nào **chọn số liệu** tốt nhất?",
+          "options": [
+            {
+              "text": "Loans were 200, then 310, then about 405, then 490, then 610 and then 700 books.",
+              "feedback": "Đủ cả sáu số nhưng người đọc không thấy ý chính, giống như chép lại biểu đồ."
+            },
+            {
+              "text": "Loans went up a lot during these months and the library became very busy.",
+              "feedback": "Không có con số nào làm bằng chứng, và biểu đồ không cho biết thư viện đông hay vắng."
+            },
+            {
+              "text": "Loans rose from 200 to 700 because people had more free time in summer.",
+              "feedback": "Số liệu đúng, nhưng lý do là phỏng đoán, không có trong biểu đồ."
+            },
+            {
+              "text": "Loans rose every month, from about 200 in January to about 700 in June.",
+              "correct": true,
+              "feedback": "Câu nêu xu hướng và hai con số quan trọng nhất: điểm đầu và điểm cuối."
+            }
+          ],
+          "explain": "Bạn không cần viết mọi con số. Hãy ưu tiên **điểm đầu, điểm cuối, cao nhất, thấp nhất** và những chỗ đổi hướng.",
+          "visual": {
+            "type": "line",
+            "title": "Books borrowed from one library",
+            "unit": "books",
+            "x": [
+              "January",
+              "February",
+              "March",
+              "April",
+              "May",
+              "June"
+            ],
+            "series": [
+              {
+                "name": "Books",
+                "values": [
+                  200,
+                  310,
+                  405,
+                  490,
+                  610,
+                  700
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết hai câu về tỉ lệ người lớn nấu ăn ở nhà mỗi ngày. Nêu ít nhất hai số liệu và dùng một cụm chỉ số gần đúng.",
+          "checks": [
+            {
+              "label": "Có ít nhất 15 từ",
+              "type": "min_words",
+              "value": 15
+            },
+            {
+              "label": "Có cụm chỉ số gần đúng, ví dụ about, almost, just over",
+              "type": "includes_any",
+              "value": [
+                "about",
+                "around",
+                "approximately",
+                "roughly",
+                "nearly",
+                "almost",
+                "just under",
+                "just over",
+                "just above",
+                "just below",
+                "slightly",
+                "close to",
+                "over",
+                "under",
+                "more than",
+                "less than",
+                "a little"
+              ]
+            }
+          ],
+          "sample": "Just under a quarter of adults aged 18 to 29 cooked at home every day. The figure was far higher in the oldest group, at almost 70%.",
+          "explain": "Ứng dụng không biết số bạn viết có đúng hay không. Hãy tự đối chiếu với biểu đồ: *just under* phải đi với số thấp hơn mốc, *just over* với số cao hơn mốc.",
+          "visual": {
+            "type": "bar",
+            "title": "Adults who cook at home every day, by age",
+            "unit": "%",
+            "x": [
+              "18-29",
+              "30-44",
+              "45-59",
+              "60 and over"
+            ],
+            "series": [
+              {
+                "name": "Adults",
+                "values": [
+                  24,
+                  39,
+                  51,
+                  68
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t1-process",
+      "title": "Mô tả quy trình",
+      "goal": "Bạn mô tả các bước của một quy trình bằng câu bị động và từ chỉ thứ tự.",
+      "minutes": 9,
+      "criterion": "gra",
+      "steps": [
+        {
+          "kind": "order",
+          "prompt": "Một chai thủy tinh cũ trở thành chai mới như thế nào? Hãy xếp các bước.",
+          "items": [
+            "Used glass bottles are collected from homes.",
+            "The old bottles are crushed into small pieces.",
+            "These pieces are melted in a very hot furnace.",
+            "The liquid glass is shaped into new bottles.",
+            "Finally, the new bottles are sent to drinks companies."
+          ],
+          "explain": "Bạn vừa dùng các manh mối như *these pieces, the liquid glass, finally* để tìm thứ tự. Khi tự viết, bạn cũng cần để lại những manh mối đó."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Vì sao bài mô tả viết *The bottles are crushed* mà không viết *People crush the bottles*?",
+          "options": [
+            {
+              "text": "Vì việc nghiền chai đã xảy ra trong quá khứ",
+              "feedback": "“Are crushed” là hiện tại đơn, tả việc luôn diễn ra như vậy, không phải quá khứ."
+            },
+            {
+              "text": "Vì ai làm không quan trọng bằng việc gì được làm",
+              "correct": true,
+              "feedback": "Người đọc quan tâm đến cái chai và chuyện xảy ra với nó."
+            },
+            {
+              "text": "Vì những chiếc chai tự nghiền mình thành mảnh vụn",
+              "feedback": "Chai không tự làm gì cả. Nó nhận hành động từ người hoặc máy."
+            },
+            {
+              "text": "Vì trong Task 1 không được viết câu chủ động",
+              "feedback": "Không có quy định đó. Nhiều bước vẫn cần câu chủ động, bạn sẽ thấy ở phần sau."
+            }
+          ],
+          "explain": "Câu mà chủ ngữ **nhận** hành động gọi là câu bị động (**passive**). Nó hợp với quy trình sản xuất vì ta thường không cần biết ai làm."
+        },
+        {
+          "kind": "info",
+          "title": "Công thức của câu bị động",
+          "body": "Ở hiện tại đơn, câu bị động là **is/are + V3**. V3 là dạng thứ ba của động từ (past participle), ví dụ *make, made, made*.\n\nChọn *is* hay *are* theo chủ ngữ mới.\n\nSơ đồ quy trình tả việc luôn diễn ra, nên bạn dùng thì hiện tại đơn.",
+          "example": "Workers sort the paper. → The paper is sorted."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành câu bị động theo sơ đồ.",
+          "template": "After collection, the waste paper is ___ by type. It is then ___ with water to make pulp.",
+          "answers": [
+            "sorted",
+            "mixed"
+          ],
+          "distractors": [
+            "sort",
+            "mixing",
+            "mixes"
+          ],
+          "explain": "Sau *is* trong câu bị động phải là **V3**. *Is mixing* có nghĩa là giấy đang tự đi trộn thứ gì đó.",
+          "visual": {
+            "type": "process",
+            "title": "How waste paper is recycled",
+            "x": [
+              "Collect waste paper",
+              "Sort by type",
+              "Mix with water to make pulp",
+              "Remove the ink",
+              "Press into sheets",
+              "Dry the sheets",
+              "Wind into large rolls"
+            ]
+          }
+        },
+        {
+          "kind": "choice",
+          "prompt": "Sơ đồ này tả một quá trình **tự nhiên**. Câu nào đúng?",
+          "options": [
+            {
+              "text": "Water is evaporated and is risen into the air.",
+              "feedback": "“Rise” không có dạng bị động, và nước ở đây tự bốc hơi chứ không ai làm việc đó."
+            },
+            {
+              "text": "Water evaporating and rises into the air.",
+              "feedback": "“Evaporating” đứng một mình không phải động từ chính. Cần “evaporates”."
+            },
+            {
+              "text": "Water is evaporate and rises into the air.",
+              "feedback": "“Is evaporate” sai dạng, vì sau “is” không dùng động từ nguyên mẫu."
+            },
+            {
+              "text": "Water evaporates and rises into the air.",
+              "correct": true,
+              "feedback": "Nước tự bốc hơi và bay lên, nên câu chủ động là tự nhiên."
+            }
+          ],
+          "explain": "Vật **tự** thay đổi hay di chuyển thì dùng câu chủ động: *water evaporates, clouds form, rain falls*. Có người hay máy tác động thì thường dùng bị động.",
+          "visual": {
+            "type": "process",
+            "title": "How water moves between the sea and the land",
+            "x": [
+              "The sun heats the sea",
+              "Water evaporates",
+              "Clouds form",
+              "Rain falls on land",
+              "Rivers flow back to the sea"
+            ]
+          }
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép mỗi từ chỉ thứ tự với công dụng của nó.",
+          "pairs": [
+            [
+              "To begin with",
+              "Mở đầu bước đầu tiên"
+            ],
+            [
+              "After that",
+              "Chuyển sang bước kế tiếp"
+            ],
+            [
+              "Meanwhile",
+              "Nói về hai việc xảy ra cùng lúc"
+            ],
+            [
+              "Once",
+              "Nối hai mệnh đề: việc này xong thì đến việc kia"
+            ],
+            [
+              "Finally",
+              "Giới thiệu bước cuối cùng"
+            ]
+          ],
+          "explain": "**Once** khác các từ còn lại: nó là từ nối, nên theo sau phải có thêm một mệnh đề chính, ví dụ *Once the paint is dry, the chair is packed*."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Chọn overview tốt nhất cho quy trình này.",
+          "options": [
+            {
+              "text": "Overall, there are six stages, from picking the cotton to delivering the finished shirts.",
+              "correct": true,
+              "feedback": "Câu nêu số bước, điểm bắt đầu và điểm kết thúc."
+            },
+            {
+              "text": "Overall, cotton is picked, cleaned, spun, knitted, cut, sewn, packed and then delivered.",
+              "feedback": "Câu này kể hết mọi bước, nên người đọc không thấy bức tranh chung."
+            },
+            {
+              "text": "Overall, most T-shirts are made from cotton because it is cheap and comfortable.",
+              "feedback": "Sơ đồ không cho biết lý do chọn vải cotton."
+            },
+            {
+              "text": "Overall, the number of T-shirts increases steadily over the six stages.",
+              "feedback": "Đây là từ vựng tả xu hướng. Quy trình không có số liệu tăng hay giảm."
+            }
+          ],
+          "explain": "Overview của quy trình thường trả lời: **có bao nhiêu bước, bắt đầu từ đâu, kết thúc ra sao**.",
+          "visual": {
+            "type": "process",
+            "title": "How a cotton T-shirt is made",
+            "x": [
+              "Pick the cotton",
+              "Clean the fibres",
+              "Spin into thread",
+              "Knit into fabric",
+              "Cut and sew",
+              "Pack and deliver"
+            ]
+          }
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **những câu** có lỗi ở động từ.",
+          "segments": [
+            {
+              "text": "First, the cotton is picked.",
+              "feedback": "“Is picked” là bị động đúng."
+            },
+            {
+              "text": "Next, the fibres are cleaning.",
+              "correct": true,
+              "feedback": "Sợi bông được làm sạch, không tự đi làm sạch: “are cleaned”."
+            },
+            {
+              "text": "The clean fibres are then spun into thread.",
+              "feedback": "“Spun” là V3 của “spin”, đúng."
+            },
+            {
+              "text": "After that, the thread is knitted into fabric.",
+              "feedback": "“Is knitted” là bị động đúng."
+            },
+            {
+              "text": "The fabric is then cut and sew into T-shirts.",
+              "correct": true,
+              "feedback": "Hai động từ dùng chung “is” đều phải ở V3: “cut and sewn”."
+            },
+            {
+              "text": "Finally, the shirts are packed and delivered.",
+              "feedback": "Cả “packed” và “delivered” đều là V3 đúng."
+            }
+          ],
+          "explain": "Khi nối hai động từ bị động bằng *and*, bạn không cần lặp *is/are*, nhưng **cả hai** đều phải ở dạng V3.",
+          "visual": {
+            "type": "process",
+            "title": "How a cotton T-shirt is made",
+            "x": [
+              "Pick the cotton",
+              "Clean the fibres",
+              "Spin into thread",
+              "Knit into fabric",
+              "Cut and sew",
+              "Pack and deliver"
+            ]
+          }
+        },
+        {
+          "kind": "fill",
+          "prompt": "Nối các bước cho mượt. Nhìn thứ tự trong sơ đồ rồi chọn từ.",
+          "template": "___ the ink has been removed, the pulp is pressed into sheets. These are dried ___ being wound into large rolls.",
+          "answers": [
+            "Once",
+            "before"
+          ],
+          "distractors": [
+            "Then",
+            "Next",
+            "during"
+          ],
+          "explain": "**Once + mệnh đề** nối bước đã xong với bước tiếp theo. **Before + V-ing** nói việc nào xảy ra sau. *Then* và *Next* không nối được hai mệnh đề trong một câu.",
+          "visual": {
+            "type": "process",
+            "title": "How waste paper is recycled",
+            "x": [
+              "Collect waste paper",
+              "Sort by type",
+              "Mix with water to make pulp",
+              "Remove the ink",
+              "Press into sheets",
+              "Dry the sheets",
+              "Wind into large rolls"
+            ]
+          }
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết hai hoặc ba câu mô tả **ba bước đầu** của quy trình này. Dùng câu bị động và từ chỉ thứ tự.",
+          "checks": [
+            {
+              "label": "Có ít nhất 15 từ",
+              "type": "min_words",
+              "value": 15
+            },
+            {
+              "label": "Có từ chỉ thứ tự, ví dụ first, then, after, once",
+              "type": "includes_any",
+              "value": [
+                "first",
+                "firstly",
+                "to begin with",
+                "at the beginning",
+                "begins",
+                "starts",
+                "then",
+                "next",
+                "after",
+                "afterwards",
+                "once",
+                "before",
+                "when",
+                "second",
+                "secondly",
+                "third",
+                "thirdly",
+                "subsequently",
+                "following",
+                "later",
+                "finally",
+                "stage",
+                "step"
+              ]
+            },
+            {
+              "label": "Có is, are hoặc been/being",
+              "type": "includes_any",
+              "value": [
+                "is",
+                "are",
+                "been",
+                "being"
+              ]
+            }
+          ],
+          "sample": "First, the oranges are washed and the juice is squeezed out. The juice is then heated before it is poured into bottles.",
+          "explain": "Hãy tự soát từng động từ: sau *is* hoặc *are* đã là V3 chưa (*washed, squeezed, heated*)? Chủ ngữ số nhiều đã đi với *are* chưa?",
+          "visual": {
+            "type": "process",
+            "title": "How bottled orange juice is produced",
+            "x": [
+              "Wash the oranges",
+              "Squeeze out the juice",
+              "Heat the juice",
+              "Pour into bottles",
+              "Deliver to shops"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

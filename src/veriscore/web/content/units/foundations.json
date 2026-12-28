@@ -1,0 +1,833 @@
+{
+  "id": "foundations",
+  "title": "Nền tảng",
+  "summary": "Hiểu bài viết được chấm thế nào, đề hỏi gì và cách chuẩn bị trước khi viết.",
+  "lessons": [
+    {
+      "id": "f-criteria",
+      "title": "Bốn tiêu chí chấm bài",
+      "goal": "Bạn nhận ra mỗi điểm mạnh hoặc lỗi trong bài viết thuộc về tiêu chí nào.",
+      "minutes": 7,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Đề hỏi: *Should cities build more public libraries?*\n\nĐọc phần trả lời bên dưới. Điểm yếu lớn nhất của nó là gì?",
+          "passage": "Libraries have a long and fascinating history. The earliest collections were kept on clay tablets, and later books were copied by hand. Reading is also my favourite hobby.",
+          "options": [
+            {
+              "text": "Có nhiều lỗi ngữ pháp.",
+              "feedback": "Thử đọc lại từng câu: ngữ pháp đều đúng. Vấn đề nằm ở chỗ khác."
+            },
+            {
+              "text": "Từ vựng quá đơn giản.",
+              "feedback": "“Fascinating”, “collections” hay “clay tablets” không hề đơn giản. Từ hay cũng không cứu được bài lệch câu hỏi."
+            },
+            {
+              "text": "Không trả lời câu hỏi.",
+              "correct": true,
+              "feedback": "Đúng vậy. Người viết kể lịch sử thư viện nhưng chưa nói thành phố có nên xây thêm hay không."
+            },
+            {
+              "text": "Các câu không nói về thư viện.",
+              "feedback": "Hai câu đầu có nói về thư viện và sách cổ. Bài cùng chủ đề, nhưng cùng chủ đề chưa phải là trả lời câu hỏi."
+            }
+          ],
+          "explain": "Viết đúng ngữ pháp là chưa đủ. Bài viết được nhìn từ nhiều góc, và góc đầu tiên là: bạn có trả lời đúng điều đề hỏi không?"
+        },
+        {
+          "kind": "info",
+          "title": "Bốn góc nhìn, một bài viết",
+          "body": "Giám khảo chấm theo bốn tiêu chí có trọng số bằng nhau.\n\n**Task Response**: trả lời đúng và đủ đề. **Coherence and Cohesion**: sắp xếp và liên kết ý. **Lexical Resource**: vốn từ. **Grammatical Range and Accuracy**: ngữ pháp đa dạng và chính xác.\n\nỞ Task 1, tiêu chí đầu có tên là **Task Achievement**."
+        },
+        {
+          "kind": "match",
+          "prompt": "Nối mỗi tiêu chí với câu hỏi mà nó đặt ra cho bài viết của bạn.",
+          "pairs": [
+            [
+              "Task Response",
+              "Bạn đã trả lời hết các phần của đề chưa?"
+            ],
+            [
+              "Coherence and Cohesion",
+              "Người đọc có theo được mạch ý không?"
+            ],
+            [
+              "Lexical Resource",
+              "Từ bạn chọn có đa dạng và đúng nghĩa không?"
+            ],
+            [
+              "Grammatical Range and Accuracy",
+              "Cấu trúc câu có đa dạng và ít lỗi không?"
+            ]
+          ],
+          "explain": "Khi tự sửa bài, bạn có thể đọc bốn lượt, mỗi lượt chỉ trả lời một câu hỏi trong số này."
+        },
+        {
+          "kind": "slider",
+          "prompt": "Bốn tiêu chí có trọng số bằng nhau. Trong một bài viết, mỗi tiêu chí chiếm bao nhiêu phần trăm điểm?",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "answer": 25,
+          "tolerance": 0,
+          "unit": "%",
+          "explain": "Bốn phần bằng nhau nghĩa là mỗi phần 25%. Nếu chỉ học từ vựng, bạn mới chăm sóc một phần tư số điểm."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Những điều nào thuộc về **Coherence and Cohesion**? Chọn tất cả đáp án đúng.",
+          "options": [
+            {
+              "text": "Chia đoạn hợp lý",
+              "correct": true,
+              "feedback": "Đúng. Chia đoạn giúp người đọc thấy bài có mấy ý và ý nào đi với ý nào."
+            },
+            {
+              "text": "Viết đúng chính tả",
+              "feedback": "Chính tả gắn với từng từ, nên nó thuộc Lexical Resource."
+            },
+            {
+              "text": "Nêu quan điểm rõ ràng",
+              "feedback": "Quan điểm là câu trả lời cho đề, nên nó thuộc Task Response."
+            },
+            {
+              "text": "Dùng từ nối đúng quan hệ giữa các ý",
+              "correct": true,
+              "feedback": "Đúng. Từ nối là phần liên kết trong tiêu chí này."
+            }
+          ],
+          "explain": "Coherence là mạch ý hợp lý, còn cohesion là các từ gắn câu với câu. Cả hai đều phục vụ một việc: người đọc không bị lạc."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Đoạn này có một lỗi chính tả và một lỗi ngữ pháp. Chạm vào câu làm giảm điểm **ngữ pháp**.",
+          "segments": [
+            {
+              "text": "Libraries are more than places to borrow books.",
+              "feedback": "Câu này đúng: “Libraries” đi với “are”, và “more than” dùng chính xác."
+            },
+            {
+              "text": "Many children does not have a quiet place to study at home.",
+              "correct": true,
+              "feedback": "Đúng câu này. “Children” là số nhiều nên phải viết “do not have”."
+            },
+            {
+              "text": "The goverment should open reading rooms in poorer areas.",
+              "feedback": "“Goverment” thiếu chữ n (government). Đây là lỗi chính tả, tính vào Lexical Resource."
+            },
+            {
+              "text": "These rooms would give students somewhere safe to work.",
+              "feedback": "Câu này đúng cả về ngữ pháp lẫn chính tả."
+            }
+          ],
+          "explain": "Sai dạng của từ hoặc chính tả thường tính vào từ vựng. Sai cách ghép từ thành câu, như hòa hợp chủ ngữ và động từ, tính vào ngữ pháp."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Một bạn học thuộc từ hiếm rồi viết câu bên dưới. Nhận xét nào hợp lý nhất?",
+          "passage": "Libraries ameliorate a plethora of bibliophiles.",
+          "options": [
+            {
+              "text": "Từ hiếm bị dùng sai nghĩa nên Lexical Resource không được lợi.",
+              "correct": true,
+              "feedback": "Đúng. “Ameliorate” là cải thiện một tình trạng xấu, không ai “ameliorate” những người yêu sách."
+            },
+            {
+              "text": "Câu có từ khó nên chắc chắn được điểm Lexical Resource cao.",
+              "feedback": "Từ khó chỉ có giá trị khi đúng nghĩa và đúng ngữ cảnh. Ở đây người đọc không hiểu câu muốn nói gì."
+            },
+            {
+              "text": "Chỉ Grammatical Range and Accuracy bị ảnh hưởng.",
+              "feedback": "Ngữ pháp của câu này ổn: có chủ ngữ, động từ, tân ngữ. Cái sai là nghĩa của từ."
+            }
+          ],
+          "explain": "Từ quen thuộc dùng đúng tốt hơn từ hiếm dùng sai. Chỉ dùng một từ mới khi bạn đã thấy nó trong vài câu thật."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành nhận xét của giáo viên về một bài viết.",
+          "template": "Bạn nêu rõ quan điểm, nên ___ tốt. Nhưng bạn lặp từ “good” tám lần, nên hãy cải thiện ___.",
+          "answers": [
+            "Task Response",
+            "Lexical Resource"
+          ],
+          "distractors": [
+            "Coherence and Cohesion",
+            "Grammatical Range and Accuracy"
+          ],
+          "explain": "Quan điểm rõ là một phần của việc trả lời đề. Lặp mãi một từ là dấu hiệu vốn từ chưa đủ đa dạng."
+        },
+        {
+          "kind": "write",
+          "prompt": "Giờ bạn trả lời thẳng câu hỏi ban đầu: *Should cities build more public libraries?*\n\nViết 1 đến 2 câu tiếng Anh, nêu quan điểm và một lý do. Nhắc tới *libraries*, và nối lý do bằng *because*, *since*, *as* hoặc *so*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 12 từ",
+              "type": "min_words",
+              "value": 12
+            },
+            {
+              "label": "Có từ library hoặc libraries",
+              "type": "includes_any",
+              "value": [
+                "library",
+                "libraries"
+              ]
+            },
+            {
+              "label": "Có một từ nối chỉ lý do hoặc kết quả, như because hay so",
+              "type": "includes_any",
+              "value": [
+                "because",
+                "since",
+                "as",
+                "so",
+                "therefore",
+                "due to",
+                "thanks to",
+                "reason",
+                "reasons"
+              ]
+            }
+          ],
+          "sample": "Yes, cities should build more libraries because many students need a quiet and free place to study.",
+          "explain": "Một câu trả lời thẳng kèm lý do đã phục vụ Task Response. Sau đó bạn mới soát mạch ý, từ vựng và ngữ pháp."
+        }
+      ]
+    },
+    {
+      "id": "f-tasks",
+      "title": "Task 1 và Task 2 khác nhau thế nào",
+      "goal": "Bạn phân biệt được yêu cầu của hai bài viết và chia 60 phút cho hợp lý.",
+      "minutes": 7,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bạn mở đề thi và thấy yêu cầu này. Đây là Task 1 hay Task 2?",
+          "passage": "The table shows how much rainwater four schools collected in 2015 and 2020. Describe the main features and compare the figures.",
+          "options": [
+            {
+              "text": "Task 2, vì trường học là một chủ đề xã hội.",
+              "feedback": "Chủ đề không quyết định loại bài. Hãy nhìn việc bạn phải làm: mô tả và so sánh số liệu."
+            },
+            {
+              "text": "Task 2, vì “compare” nghĩa là phải nêu ý kiến.",
+              "feedback": "So sánh số liệu là nói số nào lớn hơn, thay đổi ra sao. Việc đó không cần ý kiến cá nhân."
+            },
+            {
+              "text": "Task 1, vì đề yêu cầu mô tả số liệu.",
+              "correct": true,
+              "feedback": "Đúng. Có bảng số liệu và động từ “describe”, đó là Task 1."
+            }
+          ],
+          "explain": "Trong IELTS Academic, Task 1 cho bạn hình ảnh hoặc số liệu để mô tả. Task 2 cho bạn một câu hỏi để bàn luận.",
+          "visual": {
+            "type": "table",
+            "title": "Rainwater collected by four schools",
+            "unit": "thousand litres",
+            "x": [
+              "Hillside",
+              "Lakeview",
+              "Riverton",
+              "Oakwood"
+            ],
+            "series": [
+              {
+                "name": "2015",
+                "values": [
+                  60,
+                  40,
+                  25,
+                  30
+                ]
+              },
+              {
+                "name": "2020",
+                "values": [
+                  90,
+                  36,
+                  45,
+                  50
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "info",
+          "title": "Hai bài trong 60 phút",
+          "body": "**Task 1**: ít nhất 150 từ, nên dành khoảng 20 phút.\n\n**Task 2**: ít nhất 250 từ, nên dành khoảng 40 phút.\n\nPhòng thi không tách giờ cho từng bài. Bạn tự chia thời gian, nên bạn cần một mốc để chuyển bài."
+        },
+        {
+          "kind": "match",
+          "prompt": "Nối để ghi nhớ các con số.",
+          "pairs": [
+            [
+              "Độ dài tối thiểu của Task 1",
+              "150 từ"
+            ],
+            [
+              "Độ dài tối thiểu của Task 2",
+              "250 từ"
+            ],
+            [
+              "Thời gian nên dành cho Task 1",
+              "Khoảng 20 phút"
+            ],
+            [
+              "Thời gian nên dành cho Task 2",
+              "Khoảng 40 phút"
+            ]
+          ],
+          "explain": "Bài dài hơn thì có nhiều thời gian hơn: 150 từ đi với 20 phút, 250 từ đi với 40 phút."
+        },
+        {
+          "kind": "slider",
+          "prompt": "Bạn làm Task 1 trước và bắt đầu lúc 9 giờ đúng. Khoảng 9 giờ mấy phút bạn nên chuyển sang Task 2?",
+          "min": 5,
+          "max": 55,
+          "step": 1,
+          "answer": 20,
+          "tolerance": 2,
+          "unit": "phút",
+          "explain": "Sau khoảng 20 phút, hãy chuyển bài kể cả khi Task 1 chưa thật ưng ý. Nếu Task 2 xong sớm, bạn vẫn có thể quay lại."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Trong điểm Writing, Task 2 tính nặng gấp đôi Task 1. Vậy Task 2 quyết định khoảng bao nhiêu phần điểm?",
+          "options": [
+            {
+              "text": "Một nửa",
+              "feedback": "Một nửa nghĩa là hai bài nặng bằng nhau, nhưng Task 2 nặng gấp đôi."
+            },
+            {
+              "text": "Hai phần ba",
+              "correct": true,
+              "feedback": "Đúng. Coi Task 1 là 1 phần, Task 2 là 2 phần, tổng là 3 phần."
+            },
+            {
+              "text": "Ba phần tư",
+              "feedback": "Ba phần tư nghĩa là Task 2 nặng gấp ba Task 1, tức là nhiều hơn thực tế."
+            }
+          ],
+          "explain": "Task 1 là một phần, Task 2 là hai phần. Đó là lý do bạn nên giữ đủ 40 phút cho Task 2."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Đây là vài câu trong một bài Task 1 về bảng số liệu này. Chạm vào câu **không** nên có trong bài.",
+          "segments": [
+            {
+              "text": "The table compares the amount of rainwater collected by four schools in 2015 and 2020.",
+              "feedback": "Câu này giới thiệu bảng nói về điều gì, rất cần cho phần mở đầu."
+            },
+            {
+              "text": "Hillside collected the most in both years.",
+              "feedback": "Đây là một đặc điểm nổi bật, đọc được ngay từ bảng."
+            },
+            {
+              "text": "I believe every school should save water to protect the planet.",
+              "correct": true,
+              "feedback": "Đúng câu này. Đây là ý kiến cá nhân, không đọc được từ bảng."
+            },
+            {
+              "text": "Lakeview was the only school whose figure fell.",
+              "feedback": "Đúng với bảng: Lakeview giảm từ 40 xuống 36, ba trường còn lại đều tăng."
+            }
+          ],
+          "explain": "Task 1 chỉ báo cáo những gì hình cho thấy. Ý kiến, lời khuyên và nguyên nhân tự đoán để dành cho Task 2.",
+          "visual": {
+            "type": "table",
+            "title": "Rainwater collected by four schools",
+            "unit": "thousand litres",
+            "x": [
+              "Hillside",
+              "Lakeview",
+              "Riverton",
+              "Oakwood"
+            ],
+            "series": [
+              {
+                "name": "2015",
+                "values": [
+                  60,
+                  40,
+                  25,
+                  30
+                ]
+              },
+              {
+                "name": "2020",
+                "values": [
+                  90,
+                  36,
+                  45,
+                  50
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "choice",
+          "prompt": "Minh viết Task 1 dài 270 từ trong 35 phút. Hậu quả rõ nhất là gì?",
+          "options": [
+            {
+              "text": "Minh chỉ còn 25 phút cho bài nặng điểm hơn.",
+              "correct": true,
+              "feedback": "Đúng. Phần thời gian vượt quá được lấy từ Task 2, bài tính gấp đôi."
+            },
+            {
+              "text": "Task 1 bị trừ điểm vì viết quá 150 từ.",
+              "feedback": "150 từ là mức tối thiểu, không phải tối đa. Viết dài không tự động bị trừ điểm."
+            },
+            {
+              "text": "Task 1 dài sẽ bù được cho Task 2 viết thiếu.",
+              "feedback": "Hai bài được chấm riêng, số từ thừa của bài này không chuyển sang bài kia."
+            }
+          ],
+          "explain": "Đủ số từ tối thiểu rồi thì viết thêm chưa chắc có lợi. Hãy dùng thời gian đó cho Task 2 và cho việc soát lỗi."
+        },
+        {
+          "kind": "info",
+          "title": "Vì sao không nên viết thiếu?",
+          "body": "Khi bài ngắn hơn mức tối thiểu, ý thường chưa được phát triển đủ và điểm dễ bị ảnh hưởng.\n\nBạn không cần đếm từng từ khi thi. Lúc luyện tập, hãy xem 150 và 250 từ dài khoảng bao nhiêu dòng với chữ viết của bạn hoặc trên màn hình."
+        },
+        {
+          "kind": "order",
+          "prompt": "Bạn chọn làm Task 1 trước và dành phút cuối để soát lỗi. Sắp xếp các việc cho 60 phút.",
+          "items": [
+            "Đọc bảng số liệu và ghi ra các đặc điểm chính",
+            "Viết bài Task 1",
+            "Đọc câu hỏi Task 2 và lập dàn ý",
+            "Viết bài Task 2",
+            "Soát lỗi trong những phút cuối"
+          ],
+          "explain": "Mỗi bài đều cần một chút chuẩn bị trước khi viết. Một số bạn thích làm Task 2 trước, cách đó cũng được miễn là giữ đúng thời gian."
+        },
+        {
+          "kind": "write",
+          "prompt": "Cùng chủ đề, nhưng lần này là Task 2: *All schools should be required to collect rainwater. Do you agree or disagree?*\n\nViết một câu tiếng Anh nêu ý kiến của bạn, dùng một cụm như *I believe*, *in my view* hoặc *I agree*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 10 từ",
+              "type": "min_words",
+              "value": 10
+            },
+            {
+              "label": "Có một cụm nêu ý kiến, như I believe hoặc in my view",
+              "type": "includes_any",
+              "value": [
+                "I believe",
+                "I think",
+                "I feel",
+                "I agree",
+                "I disagree",
+                "I support",
+                "I oppose",
+                "agree",
+                "disagree",
+                "believe",
+                "think",
+                "in my view",
+                "in my opinion",
+                "my view",
+                "my opinion",
+                "from my perspective",
+                "should"
+              ]
+            }
+          ],
+          "sample": "I agree that schools should collect rainwater, as it would lower their bills and teach pupils not to waste water.",
+          "explain": "Cùng nói về nước mưa, Task 1 báo cáo con số, còn Task 2 cần quan điểm và lý do. Hãy tự hỏi: đề muốn tôi mô tả hay bàn luận?"
+        }
+      ]
+    },
+    {
+      "id": "f-question-types",
+      "title": "Năm dạng câu hỏi Task 2",
+      "goal": "Bạn nhìn câu lệnh và biết ngay bài viết phải làm những việc gì.",
+      "minutes": 8,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Đọc đề bên dưới. Bài viết của bạn phải làm những gì?",
+          "passage": "Some people prefer to buy second-hand clothes, while others only buy new ones. Discuss both views and give your opinion.",
+          "options": [
+            {
+              "text": "Chỉ nêu ý kiến của bạn",
+              "feedback": "Đề có “Discuss both views”, nên bạn phải bàn về cả hai nhóm người trước đã."
+            },
+            {
+              "text": "Chỉ trình bày hai quan điểm",
+              "feedback": "Bạn đã bỏ sót “give your opinion”. Thiếu ý kiến là thiếu một phần câu trả lời."
+            },
+            {
+              "text": "Bàn cả hai quan điểm và nêu ý kiến",
+              "correct": true,
+              "feedback": "Đúng. Câu lệnh có ba việc: quan điểm một, quan điểm hai và ý kiến của bạn."
+            },
+            {
+              "text": "Giải thích vì sao quần áo gây ô nhiễm",
+              "feedback": "Đây là một ý có thể dùng, nhưng đề không hỏi về nguyên nhân ô nhiễm."
+            }
+          ],
+          "explain": "Câu lệnh nằm ở cuối đề và cho biết bạn phải làm gì. Chủ đề cho biết bạn viết **về** cái gì, câu lệnh cho biết bạn viết **thế nào**."
+        },
+        {
+          "kind": "info",
+          "title": "Đọc câu lệnh trước",
+          "body": "Hầu hết đề Task 2 rơi vào năm dạng: **opinion** (nêu ý kiến), **discussion** (bàn hai quan điểm), **advantages/disadvantages** (lợi và hại), **problem/solution** (vấn đề và giải pháp) và **two-part** (hai câu hỏi riêng).\n\nBạn không cần thuộc tên. Điều quan trọng là trả lời đủ những gì được hỏi."
+        },
+        {
+          "kind": "match",
+          "prompt": "Nối mỗi câu lệnh với dạng bài phù hợp nhất.",
+          "pairs": [
+            [
+              "To what extent do you agree or disagree?",
+              "Opinion: nêu ý kiến"
+            ],
+            [
+              "Discuss both views and give your opinion.",
+              "Discussion: bàn hai quan điểm"
+            ],
+            [
+              "What are the benefits and drawbacks of this?",
+              "Advantages/disadvantages: lợi và hại"
+            ],
+            [
+              "What difficulties does this create, and how can they be solved?",
+              "Problem/solution: vấn đề và giải pháp"
+            ],
+            [
+              "Why is this happening? Is it a positive change?",
+              "Two-part: hai câu hỏi riêng"
+            ]
+          ],
+          "explain": "Hãy tìm từ khóa: *agree*, *both views*, *benefits and drawbacks*, *solved*. Khi có hai câu hỏi khác loại, bạn trả lời lần lượt từng câu."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **những** phần của đề mà bài viết phải trả lời.",
+          "segments": [
+            {
+              "text": "Many towns now close their main street to cars at weekends.",
+              "feedback": "Đây là câu nêu bối cảnh. Nó cho bạn biết chủ đề, không phải câu hỏi."
+            },
+            {
+              "text": "Why are they doing this?",
+              "correct": true,
+              "feedback": "Đúng. Câu hỏi thứ nhất cần lý do."
+            },
+            {
+              "text": "Do you think it is a good idea?",
+              "correct": true,
+              "feedback": "Đúng. Câu hỏi thứ hai cần ý kiến của bạn."
+            }
+          ],
+          "explain": "Đề hai câu hỏi thì bài cần hai câu trả lời. Một cách đơn giản là dành mỗi thân bài cho một câu hỏi."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Đề hỏi: *More people now pay for everything with their phones. Do the advantages of this outweigh the disadvantages?*\n\nLiệt kê lợi và hại xong, bạn còn thiếu gì?",
+          "options": [
+            {
+              "text": "Nói rõ bên nào nặng hơn",
+              "correct": true,
+              "feedback": "Đúng. “Outweigh” nghĩa là nặng hơn, quan trọng hơn, nên đề cần một phán đoán."
+            },
+            {
+              "text": "Đề xuất cách bảo mật điện thoại",
+              "feedback": "Đề không hỏi giải pháp. Phần này sẽ làm bài đi lạc."
+            },
+            {
+              "text": "Giải thích lịch sử của tiền giấy",
+              "feedback": "Thông tin này cùng chủ đề nhưng không giúp so sánh lợi và hại."
+            },
+            {
+              "text": "Viết số ý lợi và ý hại bằng nhau",
+              "feedback": "Số ý không quyết định bên nào quan trọng hơn. Một lợi ích lớn có thể nặng hơn hai bất tiện nhỏ."
+            }
+          ],
+          "explain": "Gặp *outweigh*, hãy trả lời thẳng: lợi nhiều hơn hại hoặc ngược lại, rồi giải thích vì sao."
+        },
+        {
+          "kind": "order",
+          "prompt": "Đề: *Some people think museums should be free. Others believe visitors should pay. Discuss both views and give your opinion.*\n\nXếp dàn ý, giữ thứ tự hai quan điểm như trong đề.",
+          "items": [
+            "Giới thiệu chủ đề và ý kiến của bạn",
+            "Vì sao một số người muốn miễn phí",
+            "Vì sao những người khác muốn thu tiền",
+            "Kết luận và nhắc lại ý kiến"
+          ],
+          "explain": "Với dạng discussion, mỗi quan điểm nên có một đoạn riêng. Ý kiến của bạn xuất hiện từ đầu và được giữ tới cuối bài."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành một câu trong bài advantages/disadvantages.",
+          "template": "One ___ of online medical appointments is that patients do not have to travel, whereas a serious ___ is that doctors cannot examine them in person.",
+          "answers": [
+            "advantage",
+            "drawback"
+          ],
+          "distractors": [
+            "solution",
+            "opinion"
+          ],
+          "explain": "*Drawback* là một từ khác của *disadvantage*. *Whereas* báo hiệu hai vế trái ngược, nên vế đầu là lợi thì vế sau là hại."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Lan lập dàn ý cho đề bên dưới: thân bài 1 nói về đau lưng, thân bài 2 nói về tăng cân. Dàn ý thiếu gì?",
+          "passage": "In many offices, employees sit for most of the day. What problems does this cause, and what can employers do about them?",
+          "options": [
+            {
+              "text": "Câu nói Lan đồng ý hay không đồng ý",
+              "feedback": "Đề không đưa ra một ý kiến để đồng ý hay phản đối, chỉ hỏi vấn đề và cách xử lý."
+            },
+            {
+              "text": "Lợi ích của việc ngồi làm việc",
+              "feedback": "Đề chỉ hỏi về vấn đề và hành động của công ty, không hỏi lợi ích."
+            },
+            {
+              "text": "Một vấn đề sức khỏe thứ ba",
+              "feedback": "Hai vấn đề là đủ. Thêm vấn đề nữa vẫn chưa trả lời câu hỏi thứ hai."
+            },
+            {
+              "text": "Những việc công ty có thể làm",
+              "correct": true,
+              "feedback": "Đúng. Cả hai đoạn đều nói về vấn đề, còn “what can employers do” bị bỏ trống."
+            }
+          ],
+          "explain": "Sau khi lập dàn ý, hãy đối chiếu từng đoạn với từng câu hỏi của đề. Câu hỏi nào chưa có đoạn trả lời là lỗ hổng cần lấp."
+        },
+        {
+          "kind": "write",
+          "prompt": "Đề: *Some companies let their staff choose their own working hours. Do the advantages outweigh the disadvantages?*\n\nViết một câu tiếng Anh trả lời thẳng câu hỏi. Dùng *outweigh* hoặc một cách so sánh như *greater than*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 10 từ",
+              "type": "min_words",
+              "value": 10
+            },
+            {
+              "label": "Có từ so sánh hai bên, như outweigh, more hoặc greater",
+              "type": "includes_any",
+              "value": [
+                "outweigh",
+                "outweighs",
+                "outweighed",
+                "outweighing",
+                "more",
+                "greater",
+                "bigger",
+                "larger",
+                "stronger",
+                "less",
+                "fewer",
+                "smaller",
+                "better",
+                "worse",
+                "exceed",
+                "exceeds"
+              ]
+            }
+          ],
+          "sample": "I believe the advantages outweigh the disadvantages, because employees can work when they are most productive.",
+          "explain": "Câu trả lời thẳng này có thể trở thành câu nêu quan điểm trong mở bài. Dạng đề nào cũng vậy: hãy trả lời đúng điều được hỏi trước."
+        }
+      ]
+    },
+    {
+      "id": "f-plan",
+      "title": "Lập dàn ý trong năm phút",
+      "goal": "Bạn biến một đề Task 2 thành một dàn ý ngắn, đủ để viết liền mạch.",
+      "minutes": 8,
+      "criterion": "tr",
+      "steps": [
+        {
+          "kind": "order",
+          "prompt": "Bạn có năm phút trước khi viết Task 2. Thử xếp các bước theo thứ tự hợp lý.",
+          "items": [
+            "Đọc đề và gạch chân điều được hỏi",
+            "Chọn quan điểm để trả lời đề",
+            "Tìm hai ý chính ủng hộ quan điểm đó",
+            "Ghi một ví dụ cho mỗi ý chính",
+            "Bắt đầu viết mở bài"
+          ],
+          "explain": "Mỗi bước dựa vào bước trước: phải hiểu đề mới chọn được quan điểm, có quan điểm mới biết ý nào ủng hộ nó, có ý rồi mới tìm ví dụ."
+        },
+        {
+          "kind": "info",
+          "title": "Năm phút này không hề phí",
+          "body": "Dàn ý giúp bạn quyết định **viết gì** trước, để lúc viết chỉ còn lo **viết thế nào**.\n\nTrong bài này, ta dùng chung một đề về giờ vào học. Ta sẽ chọn quan điểm *agree* để thực hành.",
+          "example": "Some people believe that secondary schools should start later in the morning. To what extent do you agree or disagree?"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Quan điểm: **đồng ý** rằng trường nên vào học muộn hơn. Những ý nào ủng hộ quan điểm này? Chọn tất cả đáp án đúng.",
+          "options": [
+            {
+              "text": "Parents who start work early could not drive their children to school.",
+              "feedback": "Đây là một bất tiện của việc vào học muộn, nên nó ủng hộ phía phản đối."
+            },
+            {
+              "text": "Teenagers who sleep longer can concentrate better.",
+              "correct": true,
+              "feedback": "Đúng. Đây là một lợi ích trực tiếp của giờ học muộn."
+            },
+            {
+              "text": "Many secondary schools have modern classrooms.",
+              "feedback": "Phòng học hiện đại không liên quan tới giờ vào học."
+            },
+            {
+              "text": "Students could avoid the busiest time on the roads.",
+              "correct": true,
+              "feedback": "Đúng. Đi học muộn hơn thì tránh được giờ cao điểm buổi sáng."
+            }
+          ],
+          "explain": "Với mỗi ý, hãy thử nói: “Tôi đồng ý **vì**…”. Nếu câu nghe không hợp lý, ý đó không thuộc dàn ý này."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Bạn đã có ý 1: *Students would be less tired.* Chọn ý 2 thật sự khác với ý 1.",
+          "options": [
+            {
+              "text": "They would feel less sleepy in lessons.",
+              "feedback": "“Less sleepy” gần như là “less tired”. Hai đoạn sẽ nói cùng một điều."
+            },
+            {
+              "text": "They would have more energy in the morning.",
+              "feedback": "Nhiều năng lượng hơn chính là bớt mệt, chỉ đổi cách nói."
+            },
+            {
+              "text": "They would have safer journeys in winter.",
+              "correct": true,
+              "feedback": "Đúng. An toàn trên đường là một ý riêng, có thể viết thành đoạn riêng."
+            }
+          ],
+          "explain": "Hai ý chính cần khác nhau về nội dung, không chỉ khác từ ngữ. Hãy thử đặt cho mỗi ý một nhãn ngắn, chẳng hạn “sức khỏe” và “an toàn”."
+        },
+        {
+          "kind": "match",
+          "prompt": "Nối mỗi ý chính với ví dụ minh họa đúng cho nó.",
+          "pairs": [
+            [
+              "More sleep improves concentration.",
+              "A pupil can follow the first maths lesson without dozing off."
+            ],
+            [
+              "The journey to school becomes safer.",
+              "Children no longer cycle in the dark in December."
+            ],
+            [
+              "Family mornings become calmer.",
+              "Parents and teenagers can eat breakfast together without rushing."
+            ]
+          ],
+          "explain": "Ví dụ tốt cho thấy ý chính xảy ra với ai, lúc nào, ở đâu. Trong dàn ý, bạn chỉ cần ghi vài từ khóa."
+        },
+        {
+          "kind": "slider",
+          "prompt": "Bạn có 40 phút cho Task 2, dành 5 phút lập dàn ý và 5 phút soát lỗi. Còn lại bao nhiêu phút để viết?",
+          "min": 10,
+          "max": 40,
+          "step": 1,
+          "answer": 30,
+          "tolerance": 0,
+          "unit": "phút",
+          "explain": "Bạn vẫn còn 30 phút để viết khoảng 250 từ trở lên. Có dàn ý rồi, bạn sẽ ít phải dừng giữa chừng để nghĩ ý."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Đâu là dàn ý hữu ích nhất sau năm phút?",
+          "options": [
+            {
+              "text": "Agree. 1) more sleep: focus in maths. 2) safer trips: no cycling in the dark.",
+              "correct": true,
+              "feedback": "Đúng. Có quan điểm, hai ý khác nhau và ví dụ, tất cả chỉ bằng từ khóa."
+            },
+            {
+              "text": "Sleep, buses, teachers, breakfast, exams, sport, parents, homework, winter, phones.",
+              "feedback": "Đây mới là danh sách từ. Chưa có quan điểm và chưa biết ý nào thành đoạn nào."
+            },
+            {
+              "text": "Nowadays, the time at which schools start is a topic that many people discuss.",
+              "feedback": "Đây là một câu mở bài viết sẵn. Nó tốn thời gian mà chưa cho biết bạn sẽ lập luận gì."
+            }
+          ],
+          "explain": "Dàn ý là ghi chú cho riêng bạn, nên hãy viết tắt. Nó chỉ cần trả lời: quan điểm là gì, hai ý nào, ví dụ nào."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Hoàn thành hai dòng ghi chú trong dàn ý.",
+          "template": "Idea 1: longer sleep, so better ___ in class. Idea 2: later start, so less ___ on the way to school.",
+          "answers": [
+            "concentration",
+            "traffic"
+          ],
+          "distractors": [
+            "weather",
+            "distance"
+          ],
+          "explain": "Giờ vào học không đổi được thời tiết hay quãng đường, nhưng đổi được sự tập trung và lượng xe bạn gặp. Hãy kiểm tra xem kết quả có thật sự đến từ nguyên nhân không."
+        },
+        {
+          "kind": "write",
+          "prompt": "Đề mới: *Companies should give their employees a free lunch. To what extent do you agree or disagree?*\n\nViết dàn ý bằng 1 đến 2 câu tiếng Anh: quan điểm và hai lý do khác nhau. Nối hai lý do bằng *and*, *also* hoặc *second*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 15 từ",
+              "type": "min_words",
+              "value": 15
+            },
+            {
+              "label": "Có từ nêu quan điểm, như agree, disagree hoặc believe",
+              "type": "includes_any",
+              "value": [
+                "agree",
+                "disagree",
+                "believe",
+                "think",
+                "support",
+                "oppose",
+                "should",
+                "in my view",
+                "in my opinion",
+                "my position",
+                "good idea",
+                "bad idea",
+                "against",
+                "in favour",
+                "in favor"
+              ]
+            },
+            {
+              "label": "Có từ nối hai lý do, như and, also hoặc second",
+              "type": "includes_any",
+              "value": [
+                "and",
+                "also",
+                "second",
+                "secondly",
+                "another",
+                "in addition",
+                "moreover",
+                "furthermore",
+                "besides",
+                "as well",
+                "additionally",
+                "too",
+                "plus"
+              ]
+            }
+          ],
+          "sample": "I agree because a free lunch helps staff eat more healthily. It also gives colleagues from different teams a chance to talk.",
+          "explain": "Hai lý do này có hai nhãn khác nhau: sức khỏe và quan hệ đồng nghiệp. Mỗi lý do giờ đã sẵn sàng trở thành một thân bài."
+        }
+      ]
+    }
+  ]
+}

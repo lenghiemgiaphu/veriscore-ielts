@@ -1,0 +1,881 @@
+{
+  "id": "grammar",
+  "title": "Ngữ pháp",
+  "summary": "Viết câu phức đúng, tránh câu dính, và sửa các lỗi người Việt hay gặp.",
+  "lessons": [
+    {
+      "id": "gra-complex",
+      "title": "Nối ý bằng câu phức",
+      "goal": "Bạn nối được hai ý bằng although, because, if, while và which mà vẫn đúng ngữ pháp.",
+      "minutes": 9,
+      "criterion": "gra",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Hai câu dưới đây nêu hai mặt **trái ngược** của xe buýt. Cách nối nào giữ đúng ý đó?",
+          "passage": "The bus is cheap. It is slow.",
+          "options": [
+            {
+              "text": "The bus is cheap because it is slow.",
+              "feedback": "“Because” biến sự chậm chạp thành lý do vé rẻ. Câu gốc không nói vậy."
+            },
+            {
+              "text": "Although the bus is cheap, it is slow.",
+              "correct": true,
+              "feedback": "“Although” (mặc dù) báo trước rằng ý sau trái với ý trước."
+            },
+            {
+              "text": "If the bus is cheap, it is slow.",
+              "feedback": "“If” biến câu thành điều kiện, như thể cứ xe rẻ là chậm."
+            },
+            {
+              "text": "The bus is cheap, so it is slow.",
+              "feedback": "“So” nói rằng rẻ dẫn đến chậm, trong khi hai ý này chỉ đối lập nhau."
+            }
+          ],
+          "explain": "Từ nối quyết định **quan hệ** giữa hai ý. Hãy xác định quan hệ trước (trái ngược, lý do, điều kiện), rồi mới chọn từ."
+        },
+        {
+          "kind": "info",
+          "title": "Câu phức gồm những gì?",
+          "body": "**Mệnh đề** (clause) là một cụm có chủ ngữ và động từ. **Câu phức** (complex sentence) có một mệnh đề chính và ít nhất một mệnh đề phụ.\n\n*although, while*: trái ngược\n\n*because*: lý do\n\n*if*: điều kiện\n\nNếu mệnh đề phụ đứng trước, hãy đặt dấu phẩy sau nó.",
+          "example": "Because the road was closed, we took a train."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Tiếng Việt nói “mặc dù... nhưng”, “bởi vì... nên”, nhưng tiếng Anh chỉ dùng **một** từ nối. Chạm vào **những câu** bị thừa từ nối.",
+          "segments": [
+            {
+              "text": "Although solar panels are expensive, they save money over time.",
+              "feedback": "Câu này chỉ có “although” nên đúng."
+            },
+            {
+              "text": "Although many homes are suitable, but few owners install them.",
+              "correct": true,
+              "feedback": "Đã có “although” thì bỏ “but”."
+            },
+            {
+              "text": "Because the paperwork is complicated, so some people give up.",
+              "correct": true,
+              "feedback": "Đã có “because” thì bỏ “so”."
+            },
+            {
+              "text": "If the process were simpler, more families would apply.",
+              "feedback": "Câu này chỉ có “if” nên đúng."
+            }
+          ],
+          "explain": "Mỗi cặp ý chỉ cần **một** từ nối: dùng *although* thì bỏ *but*, dùng *because* thì bỏ *so*."
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép hai nửa câu sao cho hợp lý.",
+          "pairs": [
+            [
+              "Although the exam was difficult,",
+              "most students passed."
+            ],
+            [
+              "If the rain continues,",
+              "the match will be cancelled."
+            ],
+            [
+              "Because the shop had no customers,",
+              "the owner closed early."
+            ],
+            [
+              "While cities offer more jobs,",
+              "villages offer cleaner air."
+            ]
+          ],
+          "explain": "**While** ở đây không có nghĩa “trong khi” về thời gian mà dùng để so sánh hai mặt khác nhau, gần giống *whereas*."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Chọn đại từ quan hệ đúng cho mỗi chỗ trống.",
+          "template": "Electric scooters, ___ are banned in some parks, are popular with commuters ___ live far from a station.",
+          "answers": [
+            "which",
+            "who"
+          ],
+          "distractors": [
+            "what",
+            "whose",
+            "they"
+          ],
+          "explain": "**Which** thay cho vật, **who** thay cho người. *What* không bao giờ đứng ngay sau danh từ để bổ nghĩa cho nó."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Nối hai câu dưới đây bằng *which*. Câu nào đúng?",
+          "passage": "Many villages have lost their only school. This forces children to travel further.",
+          "options": [
+            {
+              "text": "Many villages have lost their only school, which this forces children to travel further.",
+              "feedback": "“Which” đã thay cho “this”, giữ cả hai là thừa chủ ngữ."
+            },
+            {
+              "text": "Many villages have lost their only school, it forces children to travel further.",
+              "feedback": "Hai câu hoàn chỉnh không thể nối chỉ bằng dấu phẩy, và câu này chưa dùng “which”."
+            },
+            {
+              "text": "Many villages have lost their only school. Which forces children to travel further.",
+              "feedback": "Mệnh đề “which” không thể đứng riêng thành một câu."
+            },
+            {
+              "text": "Many villages have lost their only school, which forces children to travel further.",
+              "correct": true,
+              "feedback": "“Which” thay cho cả ý phía trước và nối thẳng vào động từ “forces”."
+            }
+          ],
+          "explain": "**, which + động từ** là cách nêu hậu quả rất gọn. Nhớ bỏ *this* hoặc *it*, vì *which* đã làm chủ ngữ rồi."
+        },
+        {
+          "kind": "order",
+          "prompt": "Sắp xếp các mảnh thành một câu hoàn chỉnh.",
+          "items": [
+            "If governments invested more in railways,",
+            "fewer people would drive,",
+            "which would reduce",
+            "air pollution in large cities."
+          ],
+          "explain": "Câu này đi theo chuỗi **điều kiện, kết quả, hậu quả tiếp theo**. Đây là khuôn hữu ích để phát triển ý trong Task 2."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu dưới đây nhồi quá nhiều mệnh đề nên khó đọc. Bản sửa nào vừa đúng ngữ pháp vừa mạch lạc?",
+          "passage": "Although tourism is important because it creates jobs which help families who live near the coast where visitors stay, it causes waste if it is not controlled.",
+          "options": [
+            {
+              "text": "Tourism creates jobs. It is important. It helps families. They live near beaches. It causes waste.",
+              "feedback": "Toàn câu ngắn rời rạc nên người đọc không thấy các ý liên hệ ra sao."
+            },
+            {
+              "text": "Tourism creates jobs for families near the coast. However, if it is not controlled, it also causes waste.",
+              "correct": true,
+              "feedback": "Một câu đơn nêu lợi ích, một câu phức nêu mặt trái, rất dễ theo dõi."
+            },
+            {
+              "text": "Although tourism creates jobs for families near the coast, but it causes waste if it is not controlled.",
+              "feedback": "Câu này thừa từ nối: đã có “although” thì không dùng “but”."
+            },
+            {
+              "text": "Tourism, which creates jobs, which help families, which live near the coast, causes waste.",
+              "feedback": "Ba mệnh đề “which” chồng lên nhau vẫn rối như câu gốc."
+            }
+          ],
+          "explain": "Câu phức không cần dài. Hãy **xen kẽ** câu đơn và câu phức, mỗi câu thường chỉ nên có một hoặc hai mệnh đề."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Chọn từ nối đúng nghĩa và đúng ngữ pháp.",
+          "template": "___ the second plan costs more, it would save time later. ___ the council approves it this week, work can start in May.",
+          "answers": [
+            "Although",
+            "If"
+          ],
+          "distractors": [
+            "Despite",
+            "However",
+            "So"
+          ],
+          "explain": "**Despite** cũng nghĩa là “mặc dù” nhưng đi với danh từ, không đi với mệnh đề. **However** đứng riêng và cần dấu phẩy ngay sau nó."
+        },
+        {
+          "kind": "write",
+          "prompt": "Nối hai ý dưới đây thành **một** câu, rồi thêm một chi tiết của riêng bạn.",
+          "passage": "Online shopping is convenient. It produces a lot of packaging.",
+          "checks": [
+            {
+              "label": "Có ít nhất 12 từ",
+              "type": "min_words",
+              "value": 12
+            },
+            {
+              "label": "Có từ nối, ví dụ although, while, because, if, which",
+              "type": "includes_any",
+              "value": [
+                "although",
+                "though",
+                "even though",
+                "while",
+                "whereas",
+                "because",
+                "since",
+                "as",
+                "if",
+                "unless",
+                "when",
+                "which",
+                "that",
+                "who",
+                "where",
+                "despite",
+                "but"
+              ]
+            }
+          ],
+          "sample": "Although online shopping is convenient, it produces a lot of packaging, which often ends up in landfill.",
+          "explain": "Kiểm tra ba điểm: chỉ một từ nối cho mỗi cặp ý, có dấu phẩy nếu mệnh đề phụ đứng trước, và mệnh đề nào cũng có động từ."
+        }
+      ]
+    },
+    {
+      "id": "gra-run-ons",
+      "title": "Câu dính và câu cụt",
+      "goal": "Bạn phát hiện và sửa được những chỗ nối câu sai dấu và những câu chưa hoàn chỉnh.",
+      "minutes": 8,
+      "criterion": "gra",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Câu dưới đây có vấn đề gì?",
+          "passage": "The library is old, it needs new lights.",
+          "options": [
+            {
+              "text": "Thiếu động từ ở nửa đầu của câu",
+              "feedback": "Nửa đầu có động từ “is”, nửa sau có động từ “needs”."
+            },
+            {
+              "text": "Dùng sai thì: “needs” phải đổi thành “needed” cho hợp với “old”",
+              "feedback": "Cả hai nửa đều nói về hiện tại, nên thì hiện tại đơn là đúng."
+            },
+            {
+              "text": "Nối hai câu hoàn chỉnh chỉ bằng dấu phẩy",
+              "correct": true,
+              "feedback": "“The library is old” và “it needs new lights” đều đứng riêng được, nên dấu phẩy là không đủ."
+            },
+            {
+              "text": "Không có lỗi nào",
+              "feedback": "Tiếng Việt chấp nhận cách nối này, nhưng tiếng Anh viết trang trọng thì không."
+            }
+          ],
+          "explain": "Lỗi này gọi là **comma splice**: hai câu hoàn chỉnh bị nối chỉ bằng một dấu phẩy."
+        },
+        {
+          "kind": "info",
+          "title": "Bốn cách sửa",
+          "body": "Khi hai câu hoàn chỉnh đứng cạnh nhau, bạn có thể dùng:\n\n**Dấu chấm** để tách thành hai câu.\n\n**Dấu chấm phẩy** (;) nếu hai ý rất gần nhau.\n\n**Dấu phẩy kèm** *and, but, so*.\n\n**Từ nối phụ** như *because, although*.\n\nHai câu dính liền mà không có dấu nào thì gọi là **run-on**.",
+          "example": "The library is old, so it needs new lights."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **những câu** mắc lỗi comma splice.",
+          "segments": [
+            {
+              "text": "Street markets are lively, and they attract many visitors.",
+              "feedback": "Dấu phẩy đi kèm “and” nên đúng."
+            },
+            {
+              "text": "The food is cheap, the choice is wide.",
+              "correct": true,
+              "feedback": "Hai câu hoàn chỉnh chỉ có dấu phẩy ở giữa. Có thể thêm “and”."
+            },
+            {
+              "text": "When it rains, most stalls close early.",
+              "feedback": "“When it rains” là mệnh đề phụ, nên dấu phẩy ở đây là đúng."
+            },
+            {
+              "text": "Traders lose money, they need better shelters.",
+              "correct": true,
+              "feedback": "Có thể sửa thành “Traders lose money, so they need better shelters.”"
+            },
+            {
+              "text": "A simple roof would solve this problem.",
+              "feedback": "Đây là một câu đơn hoàn chỉnh."
+            }
+          ],
+          "explain": "Mẹo kiểm tra: che từng bên dấu phẩy. Nếu **cả hai bên** đều đứng riêng thành câu được, bạn cần thêm từ nối hoặc đổi dấu."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Chọn **tất cả** các cách sửa đúng cho câu dưới đây.",
+          "passage": "Rents are high, many graduates live with their parents.",
+          "options": [
+            {
+              "text": "Rents are high, so many graduates live with their parents.",
+              "correct": true,
+              "feedback": "Dấu phẩy đi kèm “so” là đúng."
+            },
+            {
+              "text": "Rents are high, therefore many graduates live with their parents.",
+              "feedback": "“Therefore” là trạng từ, không nối được hai câu. Trước nó cần dấu chấm hoặc chấm phẩy."
+            },
+            {
+              "text": "Because rents are high, many graduates live with their parents.",
+              "correct": true,
+              "feedback": "“Because” biến nửa đầu thành mệnh đề phụ nên dấu phẩy là đủ."
+            },
+            {
+              "text": "Rents are high many graduates live with their parents.",
+              "feedback": "Bỏ dấu phẩy thì thành run-on, còn khó đọc hơn."
+            },
+            {
+              "text": "Rents are high. Many graduates live with their parents.",
+              "correct": true,
+              "feedback": "Tách thành hai câu là cách sửa đơn giản nhất."
+            }
+          ],
+          "explain": "*So, but, and* nối được hai câu. *Therefore, however* thì **không**: trước chúng cần dấu chấm hoặc dấu chấm phẩy."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Nhìn kỹ **dấu câu** quanh mỗi chỗ trống rồi chọn từ.",
+          "template": "The train is fast, ___ it is often late. The bus is slower; ___, it usually arrives on time.",
+          "answers": [
+            "but",
+            "however"
+          ],
+          "distractors": [
+            "so",
+            "because",
+            "despite"
+          ],
+          "explain": "**But** đi sau dấu phẩy và nối thẳng vào câu sau. **However** đứng sau dấu chấm hoặc chấm phẩy và có dấu phẩy theo sau."
+        },
+        {
+          "kind": "tap",
+          "prompt": "**Fragment** là câu cụt: thiếu chủ ngữ, thiếu động từ chính, hoặc chỉ là một mệnh đề phụ. Chạm vào **những câu cụt**.",
+          "segments": [
+            {
+              "text": "Many offices now allow flexible hours.",
+              "feedback": "Câu này có đủ chủ ngữ và động từ “allow”."
+            },
+            {
+              "text": "Because parents need to collect their children from school.",
+              "correct": true,
+              "feedback": "Chỉ có mệnh đề “because” mà thiếu mệnh đề chính. Hãy nối nó vào câu trước."
+            },
+            {
+              "text": "This change also reduces traffic at rush hour.",
+              "feedback": "Câu này có đủ chủ ngữ và động từ “reduces”."
+            },
+            {
+              "text": "For example, fewer cars at eight in the morning.",
+              "correct": true,
+              "feedback": "Không có động từ. Có thể sửa thành “For example, there are fewer cars at eight in the morning.”"
+            },
+            {
+              "text": "Some managers remain unconvinced.",
+              "feedback": "Câu ngắn nhưng đủ: “remain” là động từ chính."
+            }
+          ],
+          "explain": "Độ dài không quyết định câu có hoàn chỉnh hay không. Hãy tìm **chủ ngữ và động từ chính**, và để ý những câu mở đầu bằng *Because* hay *For example*."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Cách nào sửa đúng câu cụt trong đoạn dưới đây?",
+          "passage": "Although the museum is free. Few teenagers visit it.",
+          "options": [
+            {
+              "text": "Although the museum is free, few teenagers visit it.",
+              "correct": true,
+              "feedback": "Mệnh đề phụ đã được nối vào mệnh đề chính bằng dấu phẩy."
+            },
+            {
+              "text": "Although the museum is free; few teenagers visit it.",
+              "feedback": "Trước dấu chấm phẩy phải là một câu hoàn chỉnh, mà “Although the museum is free” thì chưa."
+            },
+            {
+              "text": "Although the museum is free, but few teenagers visit it.",
+              "feedback": "Đã hết câu cụt nhưng lại thừa “but”, vì “although” đã nêu ý trái ngược."
+            },
+            {
+              "text": "The museum is free few teenagers visit it.",
+              "feedback": "Bỏ “although” mà không thêm dấu thì hai câu bị dính vào nhau."
+            }
+          ],
+          "explain": "Câu cụt mở đầu bằng *although, because, if, when* thường sửa rất nhanh: **nối nó với câu bên cạnh**."
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép mỗi câu với nhận xét đúng.",
+          "pairs": [
+            [
+              "The sea is warm, people swim all year.",
+              "Comma splice: chỉ có dấu phẩy ở giữa hai câu"
+            ],
+            [
+              "The sea is warm people swim all year.",
+              "Run-on: hai câu dính liền, không có dấu"
+            ],
+            [
+              "Because the sea is warm.",
+              "Fragment: thiếu mệnh đề chính"
+            ],
+            [
+              "People swim all year because the sea is warm.",
+              "Câu đúng"
+            ]
+          ],
+          "explain": "Bốn câu gần như cùng một nội dung. Điều làm nên khác biệt là **dấu câu và từ nối**."
+        },
+        {
+          "kind": "info",
+          "title": "Soát câu trong một phút",
+          "body": "Khi viết xong, hãy đọc từng câu và tự hỏi hai điều.\n\n**Một**: câu này có chủ ngữ và động từ chính chưa?\n\n**Hai**: nếu có hai cặp chủ ngữ và động từ, thứ gì đang nối chúng? Nếu câu trả lời chỉ là dấu phẩy, bạn cần sửa.",
+          "example": "Traffic is heavy. → Traffic is heavy because two bridges are closed."
+        },
+        {
+          "kind": "write",
+          "prompt": "Đoạn dưới đây có một comma splice và một câu cụt. Hãy viết lại cho đúng, dùng một hoặc hai câu.",
+          "passage": "Fast fashion is cheap, it creates waste. Because people throw clothes away quickly.",
+          "checks": [
+            {
+              "label": "Có ít nhất 10 từ",
+              "type": "min_words",
+              "value": 10
+            },
+            {
+              "label": "Có ít nhất một từ nối như because, but, so, although",
+              "type": "includes_any",
+              "value": [
+                "because",
+                "but",
+                "so",
+                "and",
+                "yet",
+                "although",
+                "though",
+                "while",
+                "as",
+                "since",
+                "which",
+                "when",
+                "if",
+                "however",
+                "therefore"
+              ]
+            }
+          ],
+          "sample": "Fast fashion is cheap, but it creates waste because people throw clothes away quickly.",
+          "explain": "Ứng dụng không tự nhận ra dấu câu sai, nên bạn hãy tự soát: hai bên mỗi dấu phẩy có phải đều là câu hoàn chỉnh không? Câu bắt đầu bằng *Because* đã có mệnh đề chính chưa?"
+        }
+      ]
+    },
+    {
+      "id": "gra-agreement",
+      "title": "Hòa hợp chủ ngữ, động từ và -s số nhiều",
+      "goal": "Bạn chia đúng động từ theo chủ ngữ và không bỏ sót -s của danh từ số nhiều.",
+      "minutes": 8,
+      "criterion": "gra",
+      "steps": [
+        {
+          "kind": "tap",
+          "prompt": "Chạm vào **những câu** có động từ chưa khớp với chủ ngữ.",
+          "segments": [
+            {
+              "text": "Every student in my class own a phone.",
+              "correct": true,
+              "feedback": "“Every student” là số ít nên phải là “owns”."
+            },
+            {
+              "text": "Most of them use it to study.",
+              "feedback": "“Most of them” là số nhiều nên “use” đúng."
+            },
+            {
+              "text": "Phones is not always helpful in lessons.",
+              "correct": true,
+              "feedback": "“Phones” là số nhiều nên phải là “are not”."
+            },
+            {
+              "text": "Some teachers still prefer paper books.",
+              "feedback": "“Some teachers” là số nhiều nên “prefer” đúng."
+            }
+          ],
+          "explain": "Động từ tiếng Việt không đổi theo chủ ngữ, nên lỗi này rất dễ lọt. Với mỗi động từ, hãy hỏi: **ai hoặc cái gì làm việc này, một hay nhiều?**"
+        },
+        {
+          "kind": "info",
+          "title": "Chữ -s nằm ở đâu?",
+          "body": "Ở thì hiện tại đơn, chữ *-s* có hai việc khác nhau:\n\nGắn vào **danh từ**, nó báo số nhiều: *two dogs*.\n\nGắn vào **động từ**, nó báo chủ ngữ là *he, she, it* hoặc một danh từ số ít.\n\nVì vậy, thường chỉ một trong hai từ có *-s*.",
+          "example": "The dog barks. / The dogs bark."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Chọn dạng động từ đúng.",
+          "template": "A healthy lunch ___ you energy for the afternoon. Skipped meals ___ people tired and irritable.",
+          "answers": [
+            "gives",
+            "make"
+          ],
+          "distractors": [
+            "give",
+            "makes",
+            "making"
+          ],
+          "explain": "*A healthy lunch* là số ít nên động từ có **-s**. *Skipped meals* đã có *-s* ở danh từ nên động từ **không** có *-s*."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu nào đúng?",
+          "options": [
+            {
+              "text": "The price of fresh vegetables have risen.",
+              "feedback": "Động từ phải theo “price” (số ít), không theo “vegetables” đứng ngay trước nó."
+            },
+            {
+              "text": "The prices of fresh vegetables has risen.",
+              "feedback": "“Prices” là số nhiều nên phải là “have risen”."
+            },
+            {
+              "text": "The price of fresh vegetables has risen.",
+              "correct": true,
+              "feedback": "Từ chính là “price”, số ít, nên “has” là đúng."
+            },
+            {
+              "text": "The price of fresh vegetable have risen.",
+              "feedback": "Có hai lỗi: “vegetable” thiếu -s, và “price” số ít không đi với “have”."
+            }
+          ],
+          "explain": "Trong cụm **A of B**, động từ thường theo **A**. Hãy tạm gạch phần *of ...* đi rồi đọc lại câu."
+        },
+        {
+          "kind": "fill",
+          "prompt": "*The number of* và *a number of* trông giống nhau nhưng chia động từ khác nhau. Chọn từ đúng.",
+          "template": "The number of cyclists ___ growing every year. A number of them ___ already asked for safer lanes.",
+          "answers": [
+            "is",
+            "have"
+          ],
+          "distractors": [
+            "are",
+            "has",
+            "be"
+          ],
+          "explain": "**The number of** nói về một con số nên đi với động từ số ít. **A number of** nghĩa là “một số, nhiều” nên đi với động từ số nhiều."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Bây giờ hãy soi **danh từ**. Chạm vào **những câu** có danh từ sai dạng.",
+          "segments": [
+            {
+              "text": "The school gives new pupils plenty of advice.",
+              "feedback": "“Advice” không đếm được nên không thêm -s."
+            },
+            {
+              "text": "It also publishes many useful informations online.",
+              "correct": true,
+              "feedback": "“Information” không đếm được. Viết “a lot of useful information”."
+            },
+            {
+              "text": "Each family receives two free tickets.",
+              "feedback": "“Each” đi với danh từ số ít, và “two tickets” có -s, đều đúng."
+            },
+            {
+              "text": "However, several parent never reply.",
+              "correct": true,
+              "feedback": "“Several” cần danh từ số nhiều: “several parents”."
+            },
+            {
+              "text": "Some of them are simply too busy.",
+              "feedback": "Câu này không có danh từ nào sai dạng."
+            }
+          ],
+          "explain": "Sau *many, several, two, some of the*, danh từ đếm được cần dạng **số nhiều**. Các từ *information, advice, equipment, research* thì không thêm *-s*."
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép chủ ngữ với phần còn lại của câu.",
+          "pairs": [
+            [
+              "Each of the rooms",
+              "has its own window."
+            ],
+            [
+              "Both rooms",
+              "have their own windows."
+            ],
+            [
+              "The furniture",
+              "is made of recycled wood."
+            ],
+            [
+              "There",
+              "are two lamps by the door."
+            ]
+          ],
+          "explain": "**Each** luôn là số ít, **both** luôn là số nhiều. *Furniture* không đếm được nên đi với *is*. Sau *there*, động từ theo danh từ đứng phía sau."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Câu này có **hai** động từ cần chia. Phương án nào đúng cả hai?",
+          "options": [
+            {
+              "text": "People who lives near the airport suffer from noise.",
+              "feedback": "“Who” thay cho “people” (số nhiều) nên phải là “who live”."
+            },
+            {
+              "text": "People who live near the airport suffers from noise.",
+              "feedback": "Chủ ngữ chính là “people”, không phải “airport”, nên phải là “suffer”."
+            },
+            {
+              "text": "People who lives near the airport suffers from noise.",
+              "feedback": "“People” là số nhiều nên cả hai động từ đều không có -s."
+            },
+            {
+              "text": "People who live near the airport suffer from noise.",
+              "correct": true,
+              "feedback": "Cả “live” và “suffer” đều khớp với “people”."
+            }
+          ],
+          "explain": "Động từ sau *who, which, that* theo **danh từ đứng trước nó**. *People* với nghĩa “mọi người” là số nhiều dù không có *-s*."
+        },
+        {
+          "kind": "info",
+          "title": "Một lượt soát chỉ cho -s",
+          "body": "Đừng cố tìm mọi lỗi cùng lúc. Khi viết xong, hãy dành một lượt đọc **chỉ để soát -s**.\n\nGạch chân mỗi động từ hiện tại, tìm chủ ngữ của nó, rồi kiểm tra. Sau đó nhìn các danh từ đi sau *many, some, these* và các con số.",
+          "example": "These machines save time. / This machine saves time."
+        },
+        {
+          "kind": "write",
+          "prompt": "Viết hai câu về **thói quen của một người bạn quen** và **thói quen của một nhóm người**. Ví dụ: chị gái bạn và đồng nghiệp của chị. Dùng ít nhất một từ như *usually*, *often* hoặc *every day*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 12 từ",
+              "type": "min_words",
+              "value": 12
+            },
+            {
+              "label": "Có từ chỉ mức độ thường xuyên, ví dụ usually, often, every",
+              "type": "includes_any",
+              "value": [
+                "always",
+                "usually",
+                "often",
+                "sometimes",
+                "rarely",
+                "seldom",
+                "never",
+                "every",
+                "normally",
+                "generally",
+                "regularly",
+                "frequently",
+                "occasionally",
+                "once",
+                "twice",
+                "daily",
+                "mostly",
+                "hardly ever"
+              ]
+            }
+          ],
+          "sample": "My sister usually takes the bus to work because she hates driving. Her colleagues often share a taxi instead.",
+          "explain": "Ứng dụng không tự chấm được phần chia động từ. Hãy tự soát: câu về một người có động từ thêm *-s* chưa, câu về nhóm người có bỏ *-s* chưa?"
+        }
+      ]
+    },
+    {
+      "id": "gra-articles",
+      "title": "Mạo từ a, an, the",
+      "goal": "Bạn quyết định được khi nào dùng a, an, the và khi nào không dùng mạo từ.",
+      "minutes": 9,
+      "criterion": "gra",
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Cùng là từ *film*, vì sao câu đầu dùng *a* còn câu sau dùng *the*?",
+          "passage": "I saw a film last night. The film was about a chef.",
+          "options": [
+            {
+              "text": "Vì “film” ở câu đầu là danh từ không đếm được",
+              "feedback": "“Film” đếm được ở cả hai câu: one film, two films."
+            },
+            {
+              "text": "Vì đến câu sau, người đọc đã biết đó là phim nào",
+              "correct": true,
+              "feedback": "Lần đầu là phim nào đó, lần sau là đúng bộ phim vừa nhắc."
+            },
+            {
+              "text": "Vì “film” ở câu sau đứng ở đầu câu",
+              "feedback": "Vị trí trong câu không quyết định mạo từ. “A film” cũng có thể đứng đầu câu."
+            },
+            {
+              "text": "Vì câu sau nói về quá khứ",
+              "feedback": "Cả hai câu đều ở quá khứ, mà mạo từ vẫn khác nhau."
+            }
+          ],
+          "explain": "**A/an** giới thiệu một thứ mới, **the** chỉ thứ mà người đọc đã xác định được. Tiếng Việt không có mạo từ, nên bạn cần tập thói quen tự hỏi điều này."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Chọn *a* hay *an*? Hãy **đọc thành tiếng** từ đứng ngay sau.",
+          "template": "Each class lasts ___ hour, and every pupil must wear ___ uniform.",
+          "answers": [
+            "an",
+            "a"
+          ],
+          "distractors": [
+            "these",
+            "much"
+          ],
+          "explain": "Chọn theo **âm**, không theo chữ cái. *Hour* có *h* câm nên bắt đầu bằng nguyên âm, còn *uniform* bắt đầu bằng âm /j/ như *you*."
+        },
+        {
+          "kind": "info",
+          "title": "Ba câu hỏi để chọn mạo từ",
+          "body": "**1. Người đọc có biết cụ thể là cái nào không?** Có thì dùng *the*.\n\n**2. Nếu không, danh từ có đếm được và là số ít không?** Có thì dùng *a* hoặc *an*.\n\n**3. Còn lại**, tức là số nhiều hoặc không đếm được khi nói chung, thì không dùng mạo từ.",
+          "example": "Trees clean the air. / A tree fell on my car. / The tree was very old."
+        },
+        {
+          "kind": "tap",
+          "prompt": "Danh từ đếm được số ít gần như không bao giờ đứng một mình. Chạm vào **những câu** thiếu mạo từ.",
+          "segments": [
+            {
+              "text": "Small village near my home has one school.",
+              "correct": true,
+              "feedback": "“Village” là số ít đếm được nên cần “A small village”."
+            },
+            {
+              "text": "The school has only forty pupils.",
+              "feedback": "“The school” là ngôi trường vừa nhắc, còn “forty pupils” là số nhiều."
+            },
+            {
+              "text": "Last year it got new teacher.",
+              "correct": true,
+              "feedback": "“Teacher” là số ít đếm được nên cần “a new teacher”."
+            },
+            {
+              "text": "Children now learn music and sport.",
+              "feedback": "“Children” nói chung, “music” và “sport” không đếm được ở đây, nên không cần mạo từ."
+            },
+            {
+              "text": "Parents are pleased with the change.",
+              "feedback": "“Parents” nói chung, còn “the change” là thay đổi vừa nhắc."
+            }
+          ],
+          "explain": "Thấy một danh từ **đếm được, số ít** đứng trơ trọi, bạn hãy dừng lại: gần như chắc chắn nó cần *a, an, the* hoặc một từ như *my, this*."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Bạn muốn nói về **giáo dục nói chung**. Câu nào đúng?",
+          "options": [
+            {
+              "text": "The education helps the people escape the poverty.",
+              "feedback": "“The” khiến người đọc hỏi “nền giáo dục nào, những người nào?” trong khi bạn đang nói chung."
+            },
+            {
+              "text": "An education helps people escape a poverty.",
+              "feedback": "“Poverty” không đếm được nên không đi với “a”."
+            },
+            {
+              "text": "The education helps people escape poverty.",
+              "feedback": "“The education” chỉ một nền giáo dục cụ thể mà câu chưa hề nhắc tới."
+            },
+            {
+              "text": "Education helps people escape poverty.",
+              "correct": true,
+              "feedback": "Cả ba danh từ đều nói chung, không cần mạo từ nào."
+            }
+          ],
+          "explain": "Khi **nói chung**, danh từ không đếm được và danh từ số nhiều đứng một mình, không có *the*."
+        },
+        {
+          "kind": "match",
+          "prompt": "Ghép mỗi cụm với lý do chọn mạo từ.",
+          "pairs": [
+            [
+              "the sun",
+              "Vật duy nhất, ai cũng biết"
+            ],
+            [
+              "the tallest building",
+              "So sánh nhất (superlative)"
+            ],
+            [
+              "She is an engineer",
+              "Nói nghề nghiệp của một người"
+            ],
+            [
+              "Water is precious",
+              "Không đếm được, nói chung"
+            ],
+            [
+              "Cars cause pollution",
+              "Số nhiều, nói chung"
+            ]
+          ],
+          "explain": "Hai trường hợp hay quên: **nghề nghiệp** số ít cần *a* hoặc *an*, và **so sánh nhất** thường cần *the*."
+        },
+        {
+          "kind": "fill",
+          "prompt": "Câu đầu nói về ô nhiễm nói chung. Câu sau nói về một đợt ô nhiễm cụ thể. Chọn cụm phù hợp.",
+          "template": "___ affects people in every country. However, ___ that followed last year's flood was caused by broken pipes.",
+          "answers": [
+            "Pollution",
+            "the pollution"
+          ],
+          "distractors": [
+            "A pollution",
+            "a pollution"
+          ],
+          "explain": "Cùng một từ có thể có hoặc không có *the*. Phần *that followed last year's flood* cho biết **chính xác đợt nào**, nên cần *the*."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Chọn cách sửa tốt nhất cho câu dưới đây.",
+          "passage": "Government should build the houses for homeless.",
+          "options": [
+            {
+              "text": "The government should build houses for the homeless.",
+              "correct": true,
+              "feedback": "“The government” là chính phủ của nước đang nói tới, “houses” nói chung, và “the homeless” là nhóm người vô gia cư."
+            },
+            {
+              "text": "The government should build houses for homeless.",
+              "feedback": "“Homeless” là tính từ. Muốn chỉ cả nhóm người thì cần “the homeless” hoặc “homeless people”."
+            },
+            {
+              "text": "Government should build a houses for the homeless.",
+              "feedback": "“A” không đi với danh từ số nhiều “houses”, và “Government” ở đây cần “The”."
+            },
+            {
+              "text": "A government should build the house for homeless.",
+              "feedback": "“The house” chỉ một ngôi nhà cụ thể, và “homeless” vẫn thiếu “the”."
+            }
+          ],
+          "explain": "**The + tính từ** chỉ cả một nhóm người: *the homeless, the elderly, the poor*. Động từ theo sau chia ở số nhiều."
+        },
+        {
+          "kind": "order",
+          "prompt": "Bạn gặp một danh từ và chưa biết dùng mạo từ nào. Hãy xếp các bước suy nghĩ theo thứ tự.",
+          "items": [
+            "Tìm danh từ chính của cụm.",
+            "Người đọc đã biết cụ thể là cái nào chưa? Nếu rồi, dùng the.",
+            "Nếu chưa, danh từ đó có đếm được và là số ít không? Nếu có, dùng a hoặc an.",
+            "Nếu cũng không phải, để danh từ đứng một mình."
+          ],
+          "explain": "Bốn bước này xử lý được phần lớn trường hợp. Tên riêng và một số cụm cố định có quy tắc riêng, bạn học dần theo cụm."
+        },
+        {
+          "kind": "write",
+          "prompt": "Tả một **địa điểm gần nhà bạn** trong hai câu. Câu đầu giới thiệu nó bằng *a* hoặc *an*, câu sau nhắc lại nó bằng *the*.",
+          "checks": [
+            {
+              "label": "Có ít nhất 12 từ",
+              "type": "min_words",
+              "value": 12
+            },
+            {
+              "label": "Có a hoặc an",
+              "type": "includes_any",
+              "value": [
+                "a",
+                "an"
+              ]
+            },
+            {
+              "label": "Có the",
+              "type": "includes_any",
+              "value": [
+                "the"
+              ]
+            }
+          ],
+          "sample": "There is a small market near my house. The market opens at five in the morning and sells fresh fish.",
+          "explain": "Hãy tự soát từng danh từ trong câu của bạn: có danh từ đếm được số ít nào đang đứng một mình không?"
+        }
+      ]
+    }
+  ]
+}
