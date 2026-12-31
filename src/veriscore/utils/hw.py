@@ -38,7 +38,9 @@ def detect_hardware(device: str = "auto", precision: str = "auto") -> HardwareIn
     if device == "cuda":
         props = torch.cuda.get_device_properties(0)
         name, vram = props.name, props.total_memory / 1024**3
-        bf16 = torch.cuda.is_bf16_supported()
+        # is_bf16_supported() also accepts GPUs that only emulate bf16. On a T4 a bf16 matrix
+        # product took about nine times as long as fp16, so only native support counts.
+        bf16 = props.major >= 8
     if precision == "auto":
         precision = ("bf16" if bf16 else "fp16") if device == "cuda" else "fp32"
     elif precision == "bf16" and not bf16:
